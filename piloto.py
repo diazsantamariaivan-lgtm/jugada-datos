@@ -10,7 +10,7 @@ Todo es dinero ficticio: no compra nada de verdad.
 import json, os, re, random, secrets, sys, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 
-VERSION = '1.4.0'
+VERSION = '1.5.0'
 CAPITAL = 1000.0
 TZ = ZoneInfo('Europe/Madrid')
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -341,6 +341,29 @@ def main():
         estado['errores'].append(f'Fútbol: {type(e).__name__}: {e}')
         resumen_f = []
 
+    # 4b. estudio del historial completo de los sorteos (se baja poco a poco la primera vez)
+    estudio = leer('historial_estudio.json', {})
+    try:
+        import historial
+        for jid, g in JUEGOS.items():
+            H = leer(f'historial/{jid}.json', {})
+            if not H.get('completo') or len(H.get('sorteos', [])) < 100:
+                H = historial.descargar_historial(jid, g, descargar, H, max_peticiones=40)
+            sor = {x[0]: x for x in H.get('sorteos', [])}
+            for f, r in resultados.get(jid, {}).items():  # sumar los sorteos nuevos
+                sor[f] = [f, r['nums'], r['extra']]
+            H['sorteos'] = sorted(sor.values())
+            escribir(f'historial/{jid}.json', H)
+            if len(H['sorteos']) >= 300:
+                e = historial.estudiar(jid, g, H['sorteos'])
+                e['completo'] = H.get('completo', False)
+                estudio[jid] = e
+        estudio['actualizado'] = estado['actualizado']
+        escribir('historial_estudio.json', estudio)
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        estado['errores'].append(f'Historial: {type(e).__name__}: {e}')
+
     # 5. «Qué jugar»: la mejor jugada de cada juego
     try:
         import recomendaciones as rec
@@ -353,12 +376,20 @@ def main():
     except Exception as e:
         import traceback; traceback.print_exc()
         estado['errores'].append(f'Qué jugar: {type(e).__name__}: {e}')
-    # muestras de la Quiniela y el Quinigol de la próxima jornada (para el boleto oficial)
-    for jq in ('LAQU', 'QGOL'):
-        try:
-            escribir(f'muestras/{jq}_futuros.json', descargar(jq, hoy, hoy + dt.timedelta(days=10), celebrados=False))
-        except Exception:
-            pass
+    # Quiniela y Quinigol oficiales de la semana, rellenados solos
+    try:
+        import quiniela
+        jq = {}
+        for g in ('LAQU', 'QGOL'):
+            try:
+                jq[g] = descargar(g, hoy - dt.timedelta(days=1), hoy + dt.timedelta(days=10), celebrados=False)
+            except Exception:
+                jq[g] = []
+        pr = leer('predicciones.json', {})
+        escribir('quiniela.json', quiniela.preparar(jq['LAQU'], jq['QGOL'], pr.get('partidos', []) + pr.get('recientes', []), ahora))
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        estado['errores'].append(f'Quiniela: {type(e).__name__}: {e}')
 
     escribir('resultados.json', resultados)
     escribir('carteras.json', carteras)

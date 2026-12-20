@@ -332,7 +332,16 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
                              'marcadores': marc, 'signo': SIGNO[SEL[k]], 'prob_signo': round(pf[k], 4),
                              'cuotas_max': c_['max'], 'valor': [round(c_['max'][i] * pf[i] - 1, 4) if c_['max'][i] else None for i in range(3)]})
     predicciones.sort(key=lambda x: (x['fecha'], x['hora']))
-    escribir('predicciones.json', {'actualizado': ahora.isoformat(timespec='minutes'), 'partidos': predicciones})
+    # partidos de los últimos 8 días con la probabilidad que tenían antes de jugarse (para completar la jornada)
+    recientes = []
+    for m in con_cuotas:
+        if 0 <= (hoy - m['fecha_d']).days <= 8:
+            pf = m.get('pf') or m['c']['p']; k = max(range(3), key=lambda i: pf[i])
+            recientes.append({'liga': LIGAS[m['div']], 'div': m['div'], 'fecha': m['fecha'], 'hora': '',
+                              'partido': f"{m['local']} - {m['visit']}", 'p': [round(x, 4) for x in pf],
+                              'signo': SIGNO[SEL[k]], 'prob_signo': round(pf[k], 4), 'goles': None,
+                              'resultado': SIGNO[SEL[m['o']]], 'marcador': f"{m['gl']}-{m['gv']}", 'valor': [None, None, None]})
+    escribir('predicciones.json', {'actualizado': ahora.isoformat(timespec='minutes'), 'partidos': predicciones, 'recientes': recientes})
     for r in prox:
         div = (r.get('Div') or '').strip(); fe = fecha_iso(r.get('Date'))
         if div not in LIGAS or not fe:
