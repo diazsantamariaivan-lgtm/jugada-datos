@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T22:19+01:00",
+ "actualizado": "2026-12-20T22:28+01:00",
  "sorteos": [
   {
    "jid": "ELGR",
@@ -18,7 +18,7 @@
     3
    ],
    "pop": 0.75,
-   "menos_gente": 1.3,
+   "menos_gente": 1.31,
    "prob_primera": 3.162045337406048e-08,
    "devuelve": 0.696,
    "mejor_estrategia": null
@@ -64,7 +64,7 @@
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.33,
+   "menos_gente": 1.31,
    "prob_primera": 7.151123842018516e-09,
    "devuelve": 0.419,
    "mejor_estrategia": {

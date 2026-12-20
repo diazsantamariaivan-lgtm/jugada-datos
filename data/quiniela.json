@@ -1,0 +1,495 @@
+{
+ "actualizado": "2026-12-20T22:28+01:00",
+ "quiniela": {
+  "jornada": "31",
+  "temporada": "2026-2027",
+  "fecha": "2026-12-20",
+  "bote": "1300000",
+  "partidos": [
+   {
+    "pos": 1,
+    "local": "Sevilla",
+    "visitante": "Racing Santander",
+    "fecha": "2026-12-19 14:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "4 - 0",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 2,
+    "local": "Valencia",
+    "visitante": "Espanyol",
+    "fecha": "2026-12-19 16:15",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "0 - 2",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 3,
+    "local": "Osasuna",
+    "visitante": "Villarreal",
+    "fecha": "2026-12-19 18:30",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "1 - 3",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 4,
+    "local": "Barcelona",
+    "visitante": "Real Sociedad",
+    "fecha": "2026-12-19 21:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "3 - 0",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 5,
+    "local": "Rayo Vallecano",
+    "visitante": "Málaga",
+    "fecha": "2026-12-20 14:00",
+    "p": [
+     0.6257,
+     0.2174,
+     0.1569
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     2.12,
+     0.76
+    ],
+    "resultado": "1",
+    "marcador": "3 - 2",
+    "signo": "1",
+    "prob": 0.6257
+   },
+   {
+    "pos": 6,
+    "local": "Celta",
+    "visitante": "At. Madrid",
+    "fecha": "2026-12-20 16:15",
+    "p": [
+     0.2076,
+     0.269,
+     0.5234
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.09,
+     1.49
+    ],
+    "resultado": "2",
+    "marcador": "0 - 2",
+    "signo": "2",
+    "prob": 0.5234
+   },
+   {
+    "pos": 7,
+    "local": "Alavés",
+    "visitante": "Elche",
+    "fecha": "2026-12-20 18:30",
+    "p": [
+     0.5528,
+     0.2595,
+     0.1877
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.68,
+     1.11
+    ],
+    "resultado": "1",
+    "marcador": "2 - 0",
+    "signo": "1",
+    "prob": 0.5528
+   },
+   {
+    "pos": 8,
+    "local": "Deportivo",
+    "visitante": "Real Madrid",
+    "fecha": "2026-12-20 21:00",
+    "p": [
+     0.0615,
+     0.1154,
+     0.8231
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     0.75,
+     2.09
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "2",
+    "prob": 0.8231
+   },
+   {
+    "pos": 9,
+    "local": "Burgos",
+    "visitante": "Girona",
+    "fecha": "2026-12-19 18:30",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "3 - 1",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 10,
+    "local": "Castellón",
+    "visitante": "Granada",
+    "fecha": "2026-12-20 21:00",
+    "p": [
+     0.7059,
+     0.1843,
+     0.1099
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.82,
+     0.6
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.7059
+   },
+   {
+    "pos": 11,
+    "local": "Ceuta",
+    "visitante": "Eibar",
+    "fecha": "2026-12-19 16:15",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "0 - 2",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 12,
+    "local": "Sabadell",
+    "visitante": "Las Palmas",
+    "fecha": "2026-12-19 14:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "2 - 1",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 13,
+    "local": "Sporting",
+    "visitante": "Leganés",
+    "fecha": "2026-12-20 18:30",
+    "p": [
+     0.4832,
+     0.2889,
+     0.2279
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.46,
+     0.82
+    ],
+    "resultado": "1",
+    "marcador": "3 - 0",
+    "signo": "1",
+    "prob": 0.4832
+   },
+   {
+    "pos": 14,
+    "local": "Tenerife",
+    "visitante": "R. Oviedo",
+    "fecha": "2026-12-20 16:15",
+    "p": [
+     0.4184,
+     0.3146,
+     0.267
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.44,
+     1.16
+    ],
+    "resultado": "X",
+    "marcador": "0 - 0",
+    "signo": "1",
+    "prob": 0.4184
+   },
+   {
+    "pos": 15,
+    "local": "Athletic Club",
+    "visitante": "Betis",
+    "fecha": "2026-12-21 21:00",
+    "p": [
+     0.5146,
+     0.2525,
+     0.233
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.53,
+     1.37
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.5146
+   }
+  ],
+  "sin_datos": 7,
+  "columna": "11111212111111",
+  "p14_columna": 7.9463902414853e-05,
+  "boletos": {
+   "2": {
+    "apuestas": 2,
+    "coste": 1.5,
+    "marcas": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X"
+    ],
+    "p14": 0.00013921376785393702
+   },
+   "8": {
+    "apuestas": 6,
+    "coste": 4.5,
+    "marcas": [
+     "1X",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X2"
+    ],
+    "p14": 0.0003080977733314355
+   },
+   "16": {
+    "apuestas": 9,
+    "coste": 6.75,
+    "marcas": [
+     "1X2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X2"
+    ],
+    "p14": 0.00042205174428963774
+   },
+   "32": {
+    "apuestas": 27,
+    "coste": 20.25,
+    "marcas": [
+     "1X2",
+     "1X2",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X2"
+    ],
+    "p14": 0.0009378927650880838
+   }
+  },
+  "pleno15": [
+   {
+    "r": "1-1",
+    "p": 0.1153
+   },
+   {
+    "r": "2-1",
+    "p": 0.0882
+   },
+   {
+    "r": "1-0",
+    "p": 0.0842
+   }
+  ]
+ },
+ "quinigol": {
+  "jornada": "33",
+  "fecha": "2026-12-20",
+  "bote": "25000",
+  "partidos": [
+   {
+    "pos": 1,
+    "local": "Sevilla",
+    "visitante": "Racing Santander",
+    "fecha": "2026-12-19 14:00",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "M-0"
+   },
+   {
+    "pos": 2,
+    "local": "Valencia",
+    "visitante": "Espanyol",
+    "fecha": "2026-12-19 16:15",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "0-2"
+   },
+   {
+    "pos": 3,
+    "local": "Osasuna",
+    "visitante": "Villarreal",
+    "fecha": "2026-12-19 18:30",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "1-M"
+   },
+   {
+    "pos": 4,
+    "local": "Barcelona",
+    "visitante": "Real Sociedad",
+    "fecha": "2026-12-19 21:00",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "M-0"
+   },
+   {
+    "pos": 5,
+    "local": "Celta",
+    "visitante": "At. Madrid",
+    "fecha": "2026-12-20 16:15",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "1-1",
+      "p": 0.1231
+     },
+     {
+      "r": "0-1",
+      "p": 0.1129
+     },
+     {
+      "r": "1-2",
+      "p": 0.0917
+     }
+    ],
+    "resultado": "0-2"
+   },
+   {
+    "pos": 6,
+    "local": "Deportivo",
+    "visitante": "Real Madrid",
+    "fecha": "2026-12-20 21:00",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "0-M",
+      "p": 0.1642
+     },
+     {
+      "r": "0-2",
+      "p": 0.1276
+     },
+     {
+      "r": "1-M",
+      "p": 0.1232
+     }
+    ],
+    "resultado": null
+   }
+  ]
+ }
+}
