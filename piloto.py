@@ -10,7 +10,7 @@ Todo es dinero ficticio: no compra nada de verdad.
 import json, os, re, random, secrets, sys, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 
-VERSION = '1.3.0'
+VERSION = '1.4.0'
 CAPITAL = 1000.0
 TZ = ZoneInfo('Europe/Madrid')
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -39,7 +39,7 @@ def leer(nombre, defecto):
         return defecto
 
 def escribir(nombre, obj):
-    os.makedirs(DATA, exist_ok=True)
+    os.makedirs(os.path.dirname(os.path.join(DATA, nombre)), exist_ok=True)
     tmp = os.path.join(DATA, nombre + '.tmp')
     with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
@@ -195,6 +195,13 @@ def combinacion(est, g, hist, cartera):
         return elegir(g, orden[:12]), extra
     return elegir(g, todos), extra
 
+def pPrimera(g):
+    return 1 / (comb(g['N'], g['k']) * (comb(g['EN'], g['ek']) if g['ek'] else 1))
+
+def comb(n, k):
+    from math import comb as c
+    return c(n, k)
+
 # ---------------- avisos ----------------
 def avisar(texto):
     tema = os.environ.get('NTFY_TEMA', '').strip()
@@ -216,10 +223,16 @@ def main():
     estado = {'version': VERSION, 'actualizado': ahora.isoformat(timespec='minutes'), 'fuentes': {}, 'errores': []}
 
     # 1. resultados
+    crudos, futuros = {}, {}
     for jid in JUEGOS:
+        try:
+            futuros[jid] = descargar(jid, hoy, hoy + dt.timedelta(days=8), celebrados=False)
+        except Exception:
+            futuros[jid] = []
         dias = 10 if resultados.get(jid) else 70
         try:
             lista = descargar(jid, hoy - dt.timedelta(days=dias), hoy)
+            crudos[jid] = lista
             nuevos = 0
             for it in lista:
                 p = parsear(jid, it)
@@ -327,6 +340,25 @@ def main():
         import traceback; traceback.print_exc()
         estado['errores'].append(f'Fútbol: {type(e).__name__}: {e}')
         resumen_f = []
+
+    # 5. «Qué jugar»: la mejor jugada de cada juego
+    try:
+        import recomendaciones as rec
+        previo = leer('jugar.json', {}).get('sorteos', [])
+        jugar = {'actualizado': estado['actualizado'],
+                 'sorteos': rec.sorteos(JUEGOS, futuros, crudos, previo, popularidad, combinacion, carteras['carteras'], pPrimera),
+                 'nacional': rec.nacional(resultados.get('LNAC_proximos', [])),
+                 'futbol': rec.futbol(leer('predicciones.json', {}).get('partidos', []))}
+        escribir('jugar.json', jugar)
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        estado['errores'].append(f'Qué jugar: {type(e).__name__}: {e}')
+    # muestras de la Quiniela y el Quinigol de la próxima jornada (para el boleto oficial)
+    for jq in ('LAQU', 'QGOL'):
+        try:
+            escribir(f'muestras/{jq}_futuros.json', descargar(jq, hoy, hoy + dt.timedelta(days=10), celebrados=False))
+        except Exception:
+            pass
 
     escribir('resultados.json', resultados)
     escribir('carteras.json', carteras)

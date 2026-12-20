@@ -60,7 +60,7 @@ td.n,th.n{text-align:right;font-family:var(--mono);white-space:nowrap}
 .partido .t>span:last-child{white-space:nowrap}
 .g3{display:grid;grid-template-columns:60px 1fr 1fr 1fr;gap:4px;align-items:center;font-size:12px;color:var(--gris)}
 nav{position:fixed;bottom:0;left:0;right:0;background:var(--tinta);display:flex;z-index:6;padding-bottom:env(safe-area-inset-bottom)}
-nav button{flex:1;background:none;border-radius:0;font-size:11px;font-weight:600;padding:8px 2px;min-height:60px;color:#aeb7c1;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button{flex:1;min-width:0;background:none;border-radius:0;font-size:10px;letter-spacing:-.2px;font-weight:600;padding:8px 2px;min-height:60px;color:#aeb7c1;display:flex;flex-direction:column;align-items:center;gap:2px}
 nav button b{font-size:19px;line-height:1}
 nav button.on{color:#fff;box-shadow:inset 0 3px 0 var(--naranja)}
 .aviso{border-left:4px solid var(--naranja);background:#fbf1e4;padding:10px;border-radius:4px;font-size:14px;margin:8px 0}
@@ -89,7 +89,7 @@ nav button.on{color:#fff;box-shadow:inset 0 3px 0 var(--naranja)}
 <script>
 "use strict";
 /* ============ CONSTANTES ============ */
-const VER = '1.3.0';
+const VER = '1.4.0';
 const ICONO_APP = 'data:image/png;base64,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';
 const DATOS_DEF = 'https://raw.githubusercontent.com/diazsantamariaivan-lgtm/jugada-datos/main/data/';
 const KEY = 'lajugada_v1';
@@ -106,7 +106,7 @@ const JUEGOS = {
   lototurf:    {n:'Lototurf',     k:6,N:31, ek:1,EN:12,precio:1,   R:0.55, f1:0.50, ventas:1000000,  bote:1500000, sorteosAno:52, extraTxt:'caballo 1-12'},
   nacional:    {n:'Lotería Nacional', decimo:true, precio:6, R:0.70}
 };
-function pPrimera(g){ return 1/(comb(g.N,g.k)*(g.ek?comb(g.EN,g.ek):1)); }
+function pPrimera(g){ return 1/(comb(g.N,g.k)*(g.ek?comb(g.EN,g.ek):1)*(g.n==='La Primitiva'?10:1)); } // Primitiva: el bote es para 6 aciertos + reintegro
 
 /* ============ ESTADO ============ */
 function estadoInicial(){
@@ -262,7 +262,7 @@ function reparto(lambda){ return lambda<1e-9 ? 1 : (1-Math.exp(-lambda))/lambda;
 
 /* ============ NAVEGACIÓN ============ */
 const VISTAS = [
-  ['hoy','◉','Hoy'],['piloto','✈','Piloto'],['sorteos','●','Sorteos'],['quiniela','▦','Quiniela'],['deportes','⚑','Deportes'],
+  ['hoy','◉','Hoy'],['jugar','★','Qué jugar'],['piloto','✈','Piloto'],['sorteos','●','Sorteos'],['quiniela','▦','Quiniela'],['deportes','⚑','Deportes'],
   ['diario','☰','Diario'],['ajustes','⚙','Ajustes']
 ];
 let vista='hoy', subSorteo='primitiva', subQ='quiniela', subP='pred', ordenPred='prob', ligaPred='';
@@ -270,7 +270,7 @@ function pintarNav(){
   document.getElementById('nav').innerHTML = VISTAS.map(([id,ic,t])=>`<button data-v="${id}" class="${vista===id?'on':''}"><b>${ic}</b>${t}</button>`).join('');
 }
 document.getElementById('nav').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; vista=b.dataset.v; render(); window.scrollTo(0,0); });
-function render(){ pintarNav(); pintarSaldo(); const f = {hoy:vHoy,piloto:vPiloto,sorteos:vSorteos,quiniela:vQuiniela,deportes:vDeportes,lab:vLab,diario:vDiario,ajustes:vAjustes}[vista]; document.getElementById('app').innerHTML = f(); enlazar(); }
+function render(){ pintarNav(); pintarSaldo(); const f = {jugar:vJugar,hoy:vHoy,piloto:vPiloto,sorteos:vSorteos,quiniela:vQuiniela,deportes:vDeportes,lab:vLab,diario:vDiario,ajustes:vAjustes}[vista]; document.getElementById('app').innerHTML = f(); enlazar(); }
 
 /* ============ VISTA: HOY ============ */
 function rankingSorteos(){
@@ -718,6 +718,12 @@ function accion(act,b){
       if(imp>0 && confirm('¿Lo apunto también en tu gasto real ('+fmtE(imp)+')?')){ const ap={tipo:'real', juego:'Lotería Nacional', importe:imp, desc:d.numero+' · '+fmtF(fecha), fecha:hoy()}; if(registrar(ap)) d.diarioId=ap.id; }
       d.cant=cant; S.decimos=S.decimos||[]; S.decimos.push(d);
       const n=comprobarDecimos(); guardar(); render(); toast(n?'Décimo guardado y comprobado':'Décimo guardado'); break; }
+    case 'jgFic': case 'jgReal': {
+      const x=((S.piloto||{}).jugar||{}).sorteos.find(y=>y.jid===b.dataset.j); if(!x) break;
+      const ap={tipo:act==='jgReal'?'real':'ficticia', juego:x.nombre, importe:x.precio, desc:'Qué jugar · '+x.nums.join(' ')+(x.extra.length?' + '+x.extra.join(' '):'')+' · sorteo '+fmtF(x.fecha), sorteo:{jid:x.jid, nums:x.nums, extra:x.extra, fecha:x.fecha}};
+      if(registrar(ap)) render(); break; }
+    case 'irDecimos': vista='sorteos'; subSorteo='nacional'; render(); window.scrollTo(0,0); break;
+    case 'irQuiniela': vista='piloto'; subP='quiniela'; render(); window.scrollTo(0,0); break;
     case 'dcDel': if(confirm('¿Borrar este décimo?')){ S.decimos=(S.decimos||[]).filter(x=>x.id!==b.dataset.id); guardar(); render(); } break;
     case 'guardarURL': { let u=val('aURL').trim(); if(u && !/^https:\/\//.test(u)){ toast('Tiene que empezar por https://'); break; } if(u && !u.endsWith('/')) u+='/'; S.ajustes.datosURL=u||DATOS_DEF; guardar(); toast('Guardado'); break; }
     case 'pilotoAct': actualizarPiloto(true); break;
@@ -818,12 +824,12 @@ async function actualizarPiloto(manual){
   try{
     const get = async f => { const r=await fetch(base+f+'?t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw new Error(f+' '+r.status); return r.json(); };
     const [carteras, estado, resultados] = await Promise.all([get('carteras.json'), get('estado.json'), get('resultados.json')]);
-    let aprend=null, pred=null; try{ aprend=await get('aprendizaje.json'); }catch(e){} try{ pred=await get('predicciones.json'); }catch(e){}
-    S.piloto={leido:Date.now(), carteras, estado, resultados, aprend, pred};
+    let aprend=null, pred=null, jugar=null; try{ aprend=await get('aprendizaje.json'); }catch(e){} try{ pred=await get('predicciones.json'); }catch(e){} try{ jugar=await get('jugar.json'); }catch(e){}
+    S.piloto={leido:Date.now(), carteras, estado, resultados, aprend, pred, jugar};
     const n=comprobarMisSorteos()+comprobarDecimos(); guardar();
     if(manual) toast('Piloto actualizado'+(n?' · '+n+' apuestas tuyas comprobadas':''));
     else if(n) toast(n+' apuestas tuyas comprobadas solas');
-    if(vista==='piloto'||vista==='hoy') render();
+    if(vista==='piloto'||vista==='hoy'||vista==='jugar'||vista==='sorteos') render();
   }catch(e){ console.warn(e); if(manual) toast('No se pudo leer el piloto: ¿está creado el repositorio?'); }
 }
 const roiDep = c => c.apostado_res ? (c.ganado - c.apostado_res)/c.apostado_res : 0;
@@ -923,6 +929,37 @@ function vPiloto(){
       <p>${c.usa_modelo?'<span class="ver">La mezcla mejora a las cuotas: el cerebro está usando su propia opinión.</span>':'<span class="amb">Todavía no mejora a las cuotas, así que usa las cuotas corregidas. Volverá a examinarse cada día.</span>'}</p>
       <p class="muted">Pesos aprendidos: cuotas ${fmtN((c.pesos||{}).cuotas,2)} · modelo propio ${fmtN((c.pesos||{}).modelo,2)}. Error: cuanto más bajo, mejor.</p></div>`; })()}`;
   }
+  return h;
+}
+
+/* ============ QUÉ JUGAR ============ */
+const NOMBRE_SUB = {LAPR:'primitiva', BONO:'bonoloto', EMIL:'euromillones', ELGR:'gordo'};
+function vJugar(){
+  const J=S.piloto&&S.piloto.jugar;
+  if(!J) return `<div class="card"><h2>Qué jugar</h2><p>El piloto lo estudia todo cada día y aquí te deja la mejor jugada de cada juego. Aún no hay datos.</p><button data-act="pilotoAct">Buscar datos ahora</button></div>`;
+  const sor=J.sorteos||[], F=J.futbol||{}, LN=J.nacional||[];
+  const mejor=sor[0];
+  let h=`<div class="card"><h2>Qué jugar</h2><p class="muted">Estudiado por el piloto el ${esc(fmtFH(J.actualizado))}.</p>
+    ${mejor?`<p>Si esta semana juegas a un sorteo, el que más devuelve por euro es <b>${esc(mejor.nombre)}</b> (${fmtP(mejor.devuelve,0)}).</p>`:''}
+    <div class="aviso">En los sorteos todas las combinaciones tienen la misma probabilidad. Estas están elegidas para que, si tocan, cobres más (menos gente con la misma). En el fútbol sí hay probabilidades distintas: ahí van los pronósticos más probables.</div></div>`;
+  h+=sor.map(x=>`<div class="card"><h2>${esc(x.nombre)}</h2>
+    <p class="muted">Sorteo del ${esc(fmtF(x.fecha))} · ${fmtE(x.precio)} la apuesta${x.bote?' · bote '+fmtE(x.bote):''}</p>
+    <div class="bolas">${x.nums.map(n=>`<span class="bola">${n}</span>`).join('')}${(x.extra||[]).map(n=>`<span class="bola e">${n}</span>`).join('')}</div>
+    <p>Si toca, repartirías con unas <b>${fmtN(x.menos_gente,1)} veces menos</b> gente que una combinación típica.</p>
+    <p class="muted">Primer premio: ${unoEntre(x.prob_primera)} (igual para cualquier combinación) · devuelve unos <b>${fmtP(x.devuelve,0)}</b> de cada euro${x.devuelve>=1?' (bote muy alto)':''}.</p>
+    ${x.mejor_estrategia?`<p class="muted">En las carteras del piloto, la que menos pierde ahora: ${esc(NOMBRE_EST[x.mejor_estrategia.nombre]||x.mejor_estrategia.nombre)} (devuelto ${fmtP(x.mejor_estrategia.devuelto,0)} en ${x.mejor_estrategia.apuestas} apuestas: con tan pocas, es suerte).</p>`:''}
+    <div class="row"><button class="sec" data-act="jgFic" data-j="${esc(x.jid)}">Jugar ficticia</button><button data-act="jgReal" data-j="${esc(x.jid)}">Anotar real</button></div></div>`).join('');
+  if(LN.length) h+=`<div class="card"><h2>Lotería Nacional</h2><p class="muted">Aquí el número no importa nada: los premios son fijos y no se reparten. Juega el que te guste.</p>
+    <table style="font-size:13px"><tr><th>Sorteo</th><th class="n">Décimo</th><th class="n">Cobrar algo</th></tr>${LN.slice(0,5).map(s=>`<tr><td>${esc(fmtF(s.fecha))}<br><span class="muted">${esc(s.nombre.replace(/^SORTEO (EXTRAORDINARIO )?(DE )?/i,''))}</span></td><td class="n">${fmtE(s.precio)}</td><td class="n">≈ ${fmtP(s.prob_algo,0)}</td></tr>`).join('')}</table>
+    <p class="muted">De media vuelve el 70 % de lo jugado, casi siempre como reintegro.</p><button class="sec peq" data-act="irDecimos">Apuntar mis décimos</button></div>`;
+  const mp=F.mas_probables||[], cv=F.con_valor||[];
+  h+=`<div class="card"><h2>Fútbol: lo más probable</h2><p class="muted">Según el cerebro, de los próximos 7 días. Ni el 80 % es seguro: falla 1 de cada 5.</p>
+    <table style="font-size:13px">${mp.map(m=>`<tr><td>${esc(m.partido)}<br><span class="muted">${esc(m.liga)} · ${esc(fmtF(m.fecha))}</span></td><td class="n"><b>${esc(m.signo)}</b></td><td class="n">${fmtP(m.prob_signo,0)}</td></tr>`).join('')||'<tr><td class="muted">Sin partidos con cuotas estos días.</td></tr>'}</table></div>`;
+  if(cv.length) h+=`<div class="card"><h2>Fútbol: apuestas con valor</h2><p class="muted">Donde la mejor cuota paga más de lo que dice la probabilidad. No son las más probables: son las que, repetidas muchas veces, salen a cuenta.</p>
+    <table style="font-size:13px">${cv.map(m=>{ const v=Math.max(...m.valor.map(x=>x??-9)), i=m.valor.indexOf(v); return `<tr><td>${esc(m.partido)}<br><span class="muted">${esc(m.liga)} · ${esc(fmtF(m.fecha))}</span></td><td class="n">${SIG[i]} @ ${fmtN(m.cuotas_max[i],2)}</td><td class="n ver">+${fmtP(v,1)}</td></tr>`; }).join('')}</table></div>`;
+  const Q=((S.piloto.carteras||{}).futbol||{}).quinielas||[]; const q=Q.filter(x=>x.estado==='pendiente').slice(-1)[0];
+  h+=`<div class="card"><h2>Quiniela</h2>${q?`<p>Hay una quiniela de práctica preparada con 8 apuestas (14 aciertos: ${unoEntre(q.p14)}).</p><button class="sec peq" data-act="irQuiniela">Verla</button>`:'<p class="muted">Cuando salgan las cuotas de la próxima jornada, aquí tendrás el boleto.</p>'}
+    <p class="muted">Próximamente: el boleto de la jornada oficial de la Quiniela, rellenado solo.</p></div>`;
   return h;
 }
 
