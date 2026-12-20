@@ -1,0 +1,109 @@
+[
+ {
+  "fecha_sorteo": "2026-12-20 00:00:00",
+  "dia_semana": "domingo",
+  "id_sorteo": "1332207086",
+  "game_id": "QGOL",
+  "anyo": "2026",
+  "numero": 86,
+  "premio_bote": "25000",
+  "cdc": "13322",
+  "apuestas": "0",
+  "recaudacion": null,
+  "combinacion": null,
+  "premios": "0",
+  "fondo_bote": "1629480",
+  "escrutinio": [],
+  "partidos": [
+   {
+    "posicion": 1,
+    "idLocal": 17,
+    "local": "Sevilla",
+    "idVisitante": 4641,
+    "visitante": "Racing Santander",
+    "signo": "M-0",
+    "marcador": "4 - 0",
+    "fecha": "19-12-2026",
+    "hora": "14:00",
+    "fecha_completa": "2026-12-19 14:00:00"
+   },
+   {
+    "posicion": 2,
+    "idLocal": 19,
+    "local": "Valencia",
+    "idVisitante": 9,
+    "visitante": "Espanyol",
+    "signo": "0-2",
+    "marcador": "0 - 2",
+    "fecha": "19-12-2026",
+    "hora": "16:15",
+    "fecha_completa": "2026-12-19 16:15:00"
+   },
+   {
+    "posicion": 3,
+    "idLocal": 2,
+    "local": "Osasuna",
+    "idVisitante": 20,
+    "visitante": "Villarreal",
+    "signo": "1-M",
+    "marcador": "1 - 3",
+    "fecha": "19-12-2026",
+    "hora": "18:30",
+    "fecha_completa": "2026-12-19 18:30:00"
+   },
+   {
+    "posicion": 4,
+    "idLocal": 4,
+    "local": "Barcelona",
+    "idVisitante": 125,
+    "visitante": "Real Sociedad",
+    "signo": "M-0",
+    "marcador": "3 - 0",
+    "fecha": "19-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-19 21:00:00"
+   },
+   {
+    "posicion": 5,
+    "idLocal": 111,
+    "local": "Celta",
+    "idVisitante": 3,
+    "visitante": "At. Madrid",
+    "signo": "0-2",
+    "marcador": "0 - 2",
+    "fecha": "20-12-2026",
+    "hora": "16:15",
+    "fecha_completa": "2026-12-20 16:15:00"
+   },
+   {
+    "posicion": 6,
+    "idLocal": 7,
+    "local": "Deportivo",
+    "idVisitante": 12,
+    "visitante": "Real Madrid",
+    "signo": null,
+    "marcador": null,
+    "fecha": "20-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-20 21:00:00"
+   }
+  ],
+  "temporada": "2026-2027",
+  "jornada": "33",
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Bote Automatico",
+     "tituloContenido": "El Quinigol: bote de 25.000€",
+     "urlContenido": "/el-quinigol/botes/el-quinigol-bote-de-25-000euro-20-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [],
+   "imagenes": [],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  }
+ }
+]
