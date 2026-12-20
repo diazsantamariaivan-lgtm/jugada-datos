@@ -1,0 +1,30 @@
+name: Piloto automatico La Jugada
+on:
+  schedule:
+    - cron: '47 22 * * *'   # cada noche (~23:47 en invierno, ~00:47 en verano): resultados y apuestas de mañana
+    - cron: '13 9 * * *'    # cada mañana: premios que se publicaron tarde y apuestas de hoy
+  workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
+permissions:
+  contents: write
+concurrency:
+  group: piloto
+  cancel-in-progress: false
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ejecutar piloto
+        env:
+          NTFY_TEMA: ${{ secrets.NTFY_TEMA }}
+        run: python piloto.py
+      - name: Guardar datos
+        run: |
+          git config user.name "piloto-la-jugada"
+          git config user.email "piloto@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Piloto $(date -u +%Y-%m-%d_%H:%M)"
+          git push

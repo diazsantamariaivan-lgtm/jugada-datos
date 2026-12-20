@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b2733">
+<title>La Jugada</title>
+<link rel="icon" id="favicon">
+<link rel="manifest" id="manifest">
+<style>
+:root{
+  --papel:#f3eee3; --tinta:#1b2733; --gris:#6b7480; --linea:#d9d1bf;
+  --blanco:#fffdf8; --naranja:#e8730c; --verde:#2f7d4f; --rojo:#b23a2e; --ambar:#b7861c;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{background-image:linear-gradient(var(--linea) 1px,transparent 1px);background-size:100% 28px;background-attachment:fixed;padding-bottom:84px}
+header{position:sticky;top:0;z-index:5;background:var(--tinta);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top))}
+header svg{width:22px;height:30px;flex:none}
+header h1{font-size:19px;margin:0;letter-spacing:.5px}
+header small{color:#c9cfd6;font-size:12px;display:block;margin-top:-2px}
+header .sp{flex:1}
+.pill{font-family:var(--mono);font-size:13px;background:#2b3a48;border-radius:20px;padding:4px 10px;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:12px}
+.card{position:relative;background:var(--blanco);border:1px solid var(--linea);border-radius:6px;padding:14px;margin:0 0 12px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.card::after{content:"";position:absolute;top:-1px;right:-1px;width:16px;height:16px;background:linear-gradient(225deg,var(--papel) 50%,var(--naranja) 50%);border-top-right-radius:6px}
+h2{font-size:17px;margin:0 0 8px}
+h3{font-size:15px;margin:12px 0 6px}
+p{margin:6px 0}
+.muted{color:var(--gris);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>*{flex:1 1 120px;min-width:0}
+label{font-size:13px;color:var(--gris);display:block;margin-bottom:2px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid #bfb6a3;border-radius:5px;background:#fff;color:var(--tinta);min-height:44px}
+input.n{font-family:var(--mono);text-align:center;padding:8px 4px}
+button{font:inherit;font-weight:600;border:0;border-radius:6px;padding:12px 14px;min-height:46px;background:var(--tinta);color:#fff;cursor:pointer}
+button.sec{background:#e7e0d0;color:var(--tinta)}
+button.nar{background:var(--naranja)}
+button.ok{background:var(--verde)}
+button.mal{background:var(--rojo)}
+button.peq{padding:6px 10px;min-height:36px;font-size:14px}
+.big{font-family:var(--mono);font-size:26px;font-weight:700}
+.ver{color:var(--verde)} .roj{color:var(--rojo)} .amb{color:var(--ambar)}
+.bar{height:12px;background:#e7e0d0;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--verde)}
+.bar.alto i{background:var(--rojo)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:6px 4px;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top}
+td.n,th.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:#e7e0d0;margin:1px}
+.tag.v{background:#d7ecdf;color:var(--verde)} .tag.r{background:#f3d9d5;color:var(--rojo)} .tag.a{background:#f5e8c6;color:#7d5b0c}
+.bolas{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.bola{width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid var(--tinta);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:700}
+.bola.e{border-color:var(--naranja);color:var(--naranja)}
+.boleto td.s{width:34px;text-align:center;font-family:var(--mono);font-weight:700;border:1px solid var(--linea)}
+.boleto td.s.on{background:var(--tinta);color:#fff}
+.partido{border:1px solid var(--linea);border-radius:5px;padding:8px;margin:6px 0;background:#fff}
+.partido .t{font-weight:600;font-size:14px;margin-bottom:4px;display:flex;justify-content:space-between;gap:8px}
+.partido .t>span:last-child{white-space:nowrap}
+.g3{display:grid;grid-template-columns:60px 1fr 1fr 1fr;gap:4px;align-items:center;font-size:12px;color:var(--gris)}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--tinta);display:flex;z-index:6;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border-radius:0;font-size:11px;font-weight:600;padding:8px 2px;min-height:60px;color:#aeb7c1;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button b{font-size:19px;line-height:1}
+nav button.on{color:#fff;box-shadow:inset 0 3px 0 var(--naranja)}
+.aviso{border-left:4px solid var(--naranja);background:#fbf1e4;padding:10px;border-radius:4px;font-size:14px;margin:8px 0}
+.aviso.r{border-color:var(--rojo);background:#f8e6e3}
+.sub{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px}
+.sub button{flex:none;background:#e7e0d0;color:var(--tinta);min-height:40px;padding:8px 12px;font-size:14px}
+.sub button.on{background:var(--tinta);color:#fff}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;z-index:9;opacity:0;transition:.25s;pointer-events:none}
+.toast.on{opacity:1}
+.right{text-align:right}
+@media (min-width:700px){ nav{max-width:760px;margin:0 auto;border-radius:10px 10px 0 0} }
+@media print{nav,header,button{display:none!important} body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 100 140" aria-hidden="true"><path d="M10,12 H64 L90,38 V128 H10 Z" fill="#fff"/><path d="M64,12 V38 H90 Z" fill="#e8730c"/><path d="M24,62H76M24,82H76M24,102H62" stroke="#1b2733" stroke-width="7"/></svg>
+  <div><h1>La Jugada</h1><small>Loterías y apuestas, con cabeza</small></div>
+  <div class="sp"></div>
+  <span class="pill" id="pillSaldo"></span>
+</header>
+<main id="app"></main>
+<nav id="nav"></nav>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+/* ============ CONSTANTES ============ */
+const VER = '1.1.0';
+const DATOS_DEF = 'https://raw.githubusercontent.com/diazsantamariaivan-lgtm/jugada-datos/main/data/';
+const KEY = 'lajugada_v1';
+const MARCA_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140"><rect width="100" height="140" fill="#1b2733"/><path d="M10,12 H64 L90,38 V128 H10 Z" fill="#fff"/><path d="M64,12 V38 H90 Z" fill="#e8730c"/><path d="M24,62H76M24,82H76M24,102H62" stroke="#1b2733" stroke-width="7"/></svg>';
+
+function comb(n,k){ if(k<0||k>n) return 0; let r=1; for(let i=1;i<=k;i++) r=r*(n-k+i)/i; return Math.round(r); }
+
+/* Juegos de sorteo. Precio y % a premios editables en Ajustes. Ventas = nº de apuestas estimado por sorteo (para calcular con cuánta gente repartirías). */
+const JUEGOS = {
+  primitiva:   {n:'La Primitiva', k:6,N:49, ek:0,EN:0, precio:1,   R:0.55, f1:0.45, ventas:6000000,  bote:5000000, sorteosAno:156, extraTxt:'reintegro 0-9'},
+  bonoloto:    {n:'Bonoloto',     k:6,N:49, ek:0,EN:0, precio:0.5, R:0.55, f1:0.45, ventas:8000000,  bote:1000000, sorteosAno:364, extraTxt:'reintegro 0-9'},
+  euromillones:{n:'Euromillones', k:5,N:50, ek:2,EN:12,precio:2.5, R:0.55, f1:0.50, ventas:25000000, bote:17000000,sorteosAno:104, extraTxt:'2 estrellas de 12'},
+  gordo:       {n:'El Gordo de la Primitiva', k:5,N:54, ek:1,EN:10, precio:1.5, R:0.55, f1:0.50, ventas:2500000, bote:5000000, sorteosAno:52, extraTxt:'número clave 0-9'},
+  lototurf:    {n:'Lototurf',     k:6,N:31, ek:1,EN:12,precio:1,   R:0.55, f1:0.50, ventas:1000000,  bote:1500000, sorteosAno:52, extraTxt:'caballo 1-12'},
+  nacional:    {n:'Lotería Nacional', decimo:true, precio:6, R:0.70}
+};
+function pPrimera(g){ return 1/(comb(g.N,g.k)*(g.ek?comb(g.EN,g.ek):1)); }
+
+/* ============ ESTADO ============ */
+function estadoInicial(){
+  return {
+    version: VER,
+    ajustes: {limiteMes:20, saldoFicticioInicial:500, kellyFrac:0.25, kellyMax:0.05, juegos:{}, datosURL:DATOS_DEF},
+    piloto: null,       // copia de lo que hace el piloto automático en GitHub
+    diario: [],          // apuestas (reales y ficticias)
+    aprendizaje: [],     // {id,fecha,juego,probs[],outcome}
+    quiniela: nuevaJornada(),
+    deporte: {evento:'', salidas:[{n:'1',c:''},{n:'X',c:''},{n:'2',c:''}], importe:10},
+    lab: null
+  };
+}
+function nuevaJornada(){
+  const p=[]; for(let i=0;i<15;i++) p.push({l:'',v:'',c:['','',''],pop:['','','']});
+  return {jornada:'', partidos:p, presupuesto:3, k:0.5, goles:2.6, quinigol:[0,1,2,3,4,5].map(()=>({l:'',v:'',c:['','',''],goles:''}))};
+}
+let S;
+function cargar(){
+  try{
+    const raw = localStorage.getItem(KEY);
+    if(!raw){ S = estadoInicial(); return; }
+    const d = JSON.parse(raw);
+    const base = estadoInicial();
+    S = Object.assign(base, d);
+    S.ajustes = Object.assign(estadoInicial().ajustes, d.ajustes||{});
+    if(!S.quiniela || !S.quiniela.partidos) S.quiniela = nuevaJornada();
+    if(!S.quiniela.quinigol) S.quiniela.quinigol = nuevaJornada().quinigol;
+    if(d.version && d.version !== VER){
+      try{ localStorage.setItem(KEY+'_respaldo_'+d.version, raw); }catch(e){}
+      S.version = VER;
+    }
+  }catch(e){ console.error(e); S = estadoInicial(); }
+}
+function guardar(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){ toast('No se pudo guardar'); } pintarSaldo(); }
+function J(id){ const base = JUEGOS[id]; const a = (S.ajustes.juegos||{})[id]||{}; return Object.assign({}, base, a); }
+
+/* ============ UTILIDADES ============ */
+const fmtE = v => (isFinite(v)?v:0).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const fmtN = (v,d=0) => (isFinite(v)?v:0).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtP = (v,d=1) => fmtN(v*100,d)+' %';
+const num = s => { if(s===null||s===undefined) return NaN; s=String(s).trim().replace(/\s/g,''); if(s.includes(',')&&s.includes('.')) s=s.replace(/\./g,''); return parseFloat(s.replace(',','.')); };
+const hoy = () => new Date().toISOString().slice(0,10);
+const fmtF = iso => { if(!iso) return ''; const [y,m,d]=iso.slice(0,10).split('-'); return d+'/'+m+'/'+y; };
+const uid = () => Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+function esc(s){ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function unoEntre(p){ return p>0 ? '1 entre '+fmtN(Math.round(1/p)) : '—'; }
+function toast(t){ const el=document.getElementById('toast'); el.textContent=t; el.classList.add('on'); clearTimeout(toast._t); toast._t=setTimeout(()=>el.classList.remove('on'),2200); }
+function rnd(n){ const a=new Uint32Array(1); crypto.getRandomValues(a); return a[0]%n; }
+
+/* ============ DINERO Y LÍMITES ============ */
+function gastoRealMes(){
+  const m = hoy().slice(0,7);
+  return S.diario.filter(a=>a.tipo==='real' && a.fecha.slice(0,7)===m).reduce((s,a)=>s+(+a.importe||0),0);
+}
+function premiosRealesMes(){
+  const m = hoy().slice(0,7);
+  return S.diario.filter(a=>a.tipo==='real' && a.fecha.slice(0,7)===m).reduce((s,a)=>s+(+a.premio||0),0);
+}
+function saldoFicticio(){
+  return S.ajustes.saldoFicticioInicial + S.diario.filter(a=>a.tipo==='ficticia').reduce((s,a)=>s-(+a.importe||0)+(+a.premio||0),0);
+}
+function totales(tipo){
+  const L = S.diario.filter(a=>a.tipo===tipo);
+  const ap = L.reduce((s,a)=>s+(+a.importe||0),0), pr = L.reduce((s,a)=>s+(+a.premio||0),0);
+  return {n:L.length, ap, pr, neto:pr-ap, dev: ap? pr/ap : 0};
+}
+function pintarSaldo(){ document.getElementById('pillSaldo').textContent = 'Ficticio '+fmtE(saldoFicticio()); }
+
+function registrar(ap){
+  ap.id = ap.id||uid(); ap.fecha = ap.fecha||hoy(); ap.estado = ap.estado||'pendiente'; ap.premio = ap.premio||0;
+  if(ap.tipo==='real'){
+    const g = gastoRealMes(), lim = S.ajustes.limiteMes;
+    if(g + ap.importe > lim){
+      if(!confirm('Con esta apuesta gastas '+fmtE(g+ap.importe)+' este mes y tu límite es '+fmtE(lim)+'.\n\n¿Seguro que quieres pasarte del límite que te pusiste?')) return false;
+    }
+  } else if(ap.importe > saldoFicticio()){
+    toast('No queda saldo ficticio suficiente'); return false;
+  }
+  S.diario.unshift(ap); guardar(); toast(ap.tipo==='real'?'Apuesta real anotada':'Apuesta ficticia hecha'); return true;
+}
+
+/* ============ APRENDIZAJE: CALIBRACIÓN ============ */
+/* La app ajusta un factor α sobre sus probabilidades (p^α normalizado) para que lo que dice 60 % ocurra de verdad un 60 %. */
+function ajustar(probs, a){ const q = probs.map(p=>Math.pow(Math.max(p,1e-6),a)); const s=q.reduce((x,y)=>x+y,0); return q.map(x=>x/s); }
+function alfaPiloto(){ const a=S.piloto&&S.piloto.aprend; return (a && a.partidos>=200 && a.alfa>0) ? a.alfa : 1; }
+function alfa(){
+  const R = S.aprendizaje; if(R.length<30) return alfaPiloto();
+  let mejor=1, ll=-Infinity;
+  for(let a=0.3;a<=1.6001;a+=0.05){
+    let s=0; for(const r of R){ const q=ajustar(r.probs,a); s+=Math.log(Math.max(q[r.outcome],1e-9)); }
+    if(s>ll){ ll=s; mejor=+a.toFixed(2); }
+  }
+  return mejor;
+}
+function brier(R, a){
+  if(!R.length) return NaN; let s=0;
+  for(const r of R){ const q=ajustar(r.probs,a); q.forEach((p,i)=>{ s+=Math.pow(p-(i===r.outcome?1:0),2); }); }
+  return s/R.length;
+}
+function anotarAprendizaje(juego, probs, outcome){ S.aprendizaje.push({id:uid(), fecha:hoy(), juego, probs:probs.map(x=>+x.toFixed(5)), outcome}); }
+
+/* ============ PROBABILIDADES DESDE CUOTAS ============ */
+function probsDeCuotas(cs){
+  const c = cs.map(num); if(c.some(x=>!(x>1))) return null;
+  const imp = c.map(x=>1/x), s = imp.reduce((a,b)=>a+b,0);
+  return {p: imp.map(x=>x/s), margen: s-1};
+}
+/* Poisson para goles (Quinigol / Pleno al 15) */
+function poisson(l,k){ let f=1; for(let i=2;i<=k;i++) f*=i; return Math.exp(-l)*Math.pow(l,k)/f; }
+function golesCubos(l){ const p0=poisson(l,0),p1=poisson(l,1),p2=poisson(l,2); return [p0,p1,p2,Math.max(0,1-p0-p1-p2)]; }
+function lambdas(p, total){
+  const s = Math.min(0.8, Math.max(0.2, 0.5 + 0.55*(p[0]-p[2])));
+  return [total*s, total*(1-s)];
+}
+const GL = ['0','1','2','M'];
+function resultadosProbables(p, total, n=3){
+  const [lh,la] = lambdas(p,total); const H=golesCubos(lh), A=golesCubos(la); const out=[];
+  for(let i=0;i<4;i++) for(let j=0;j<4;j++) out.push({r:GL[i]+'-'+GL[j], p:H[i]*A[j]});
+  return out.sort((a,b)=>b.p-a.p).slice(0,n);
+}
+
+/* ============ POPULARIDAD DE UNA COMBINACIÓN ============ */
+/* Factor >1 = combinación que juega mucha gente (si toca, repartes más). <1 = poco jugada. Estimación orientativa. */
+function popularidad(nums, N){
+  const a=[...nums].sort((x,y)=>x-y); let f=1; const motivos=[];
+  const bajos=a.filter(x=>x<=31).length;
+  if(bajos===a.length){ f*=1.9; motivos.push('todos ≤ 31 (parecen fechas)'); }
+  else if(bajos>=a.length-1){ f*=1.3; motivos.push('casi todos ≤ 31'); }
+  else if(N>31 && a.filter(x=>x>31).length>=2){ f*=0.75; motivos.push('varios números altos (> 31): poco jugados'); }
+  let run=1,maxRun=1; for(let i=1;i<a.length;i++){ run = a[i]===a[i-1]+1 ? run+1 : 1; maxRun=Math.max(maxRun,run); }
+  if(maxRun>=3){ f*=1.6; motivos.push(maxRun+' seguidos'); }
+  const dif=a.slice(1).map((x,i)=>x-a[i]); if(new Set(dif).size===1){ f*=3; motivos.push('patrón regular'); }
+  const term=a.map(x=>x%10); if(new Set(term).size<=a.length-3){ f*=1.3; motivos.push('terminaciones repetidas'); }
+  const dec=a.map(x=>Math.floor((x-1)/10)); if(new Set(dec).size<=2){ f*=1.3; motivos.push('todos en 1-2 decenas'); }
+  const fav=[3,7,9,11,13,17,21,23]; const nf=a.filter(x=>fav.includes(x)).length; if(nf>=3){ f*=1.25; motivos.push('números "de la suerte"'); }
+  if(!motivos.length) motivos.push('sin patrones típicos');
+  return {f:+f.toFixed(2), motivos};
+}
+function generarAntipopular(g){
+  for(let t=0;t<500;t++){
+    const s=new Set(); while(s.size<g.k) s.add(1+rnd(g.N));
+    const a=[...s].sort((x,y)=>x-y); const pp=popularidad(a,g.N);
+    if(pp.f<=0.8 || t>450){
+      const e=new Set(); while(e.size<g.ek) e.add((g.EN===10?0:1)+rnd(g.EN));
+      return {nums:a, extra:[...e].sort((x,y)=>x-y), pop:pp};
+    }
+  }
+}
+function reparto(lambda){ return lambda<1e-9 ? 1 : (1-Math.exp(-lambda))/lambda; }
+
+/* ============ NAVEGACIÓN ============ */
+const VISTAS = [
+  ['hoy','◉','Hoy'],['piloto','✈','Piloto'],['sorteos','●','Sorteos'],['quiniela','▦','Quiniela'],['deportes','⚑','Deportes'],
+  ['diario','☰','Diario'],['ajustes','⚙','Ajustes']
+];
+let vista='hoy', subSorteo='primitiva', subQ='quiniela', subP='resumen';
+function pintarNav(){
+  document.getElementById('nav').innerHTML = VISTAS.map(([id,ic,t])=>`<button data-v="${id}" class="${vista===id?'on':''}"><b>${ic}</b>${t}</button>`).join('');
+}
+document.getElementById('nav').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; vista=b.dataset.v; render(); window.scrollTo(0,0); });
+function render(){ pintarNav(); pintarSaldo(); const f = {hoy:vHoy,piloto:vPiloto,sorteos:vSorteos,quiniela:vQuiniela,deportes:vDeportes,lab:vLab,diario:vDiario,ajustes:vAjustes}[vista]; document.getElementById('app').innerHTML = f(); enlazar(); }
+
+/* ============ VISTA: HOY ============ */
+function rankingSorteos(){
+  return ['primitiva','bonoloto','euromillones','gordo','lototurf','nacional'].map(id=>{
+    const g=J(id);
+    if(g.decimo) return {id,n:g.n,dev:g.R,extra:0,p:null};
+    const p=pPrimera(g), lam=g.ventas*p, extra = p*g.bote*reparto(lam)/g.precio;
+    return {id,n:g.n,dev:g.R*(1-g.f1)+extra,extra,p};
+  }).sort((a,b)=>b.dev-a.dev);
+}
+function vHoy(){
+  const g=gastoRealMes(), lim=S.ajustes.limiteMes, pct=Math.min(1,g/lim||0);
+  const tr=totales('real'), tf=totales('ficticia'), a=alfa();
+  const rk=rankingSorteos();
+  return `
+  <div class="card"><h2>Tu gasto real este mes</h2>
+    <div class="row"><div class="big ${g>lim?'roj':''}">${fmtE(g)}</div><div class="right muted">límite ${fmtE(lim)}<br>premios cobrados ${fmtE(premiosRealesMes())}</div></div>
+    <div class="bar ${pct>=.8?'alto':''}"><i style="width:${pct*100}%"></i></div>
+    ${g>lim?'<div class="aviso r">Te has pasado del límite que te pusiste. Lo sensato es parar hasta el mes que viene.</div>':''}
+  </div>
+  <div class="card"><h2>Resultados acumulados</h2>
+    <table><tr><th></th><th class="n">Apostado</th><th class="n">Ganado</th><th class="n">Neto</th><th class="n">Devuelto</th></tr>
+    <tr><td>Real</td><td class="n">${fmtE(tr.ap)}</td><td class="n">${fmtE(tr.pr)}</td><td class="n ${tr.neto<0?'roj':'ver'}">${fmtE(tr.neto)}</td><td class="n">${fmtP(tr.dev,0)}</td></tr>
+    <tr><td>Ficticio</td><td class="n">${fmtE(tf.ap)}</td><td class="n">${fmtE(tf.pr)}</td><td class="n ${tf.neto<0?'roj':'ver'}">${fmtE(tf.neto)}</td><td class="n">${fmtP(tf.dev,0)}</td></tr></table>
+  </div>
+  <div class="card"><h2>¿Qué sorteo devuelve más por euro ahora?</h2>
+    <p class="muted">Según los botes que tengas puestos en Sorteos. Por debajo de 100 % significa que, de media, pierdes.</p>
+    <table>${rk.map((r,i)=>`<tr><td>${i+1}. ${esc(r.n)}</td><td class="n ${r.dev>=1?'ver':''}">${fmtP(r.dev,0)}</td></tr>`).join('')}</table>
+    <p class="muted">Si alguno pasa del 100 % es por un bote muy acumulado, y aun así lo normal es no cobrar nada.</p>
+  </div>
+  ${tarjetaPilotoHoy()}
+  <div class="card"><h2>Lo que la app ha aprendido</h2>
+    <p>${S.aprendizaje.length} pronósticos tuyos resueltos. ${S.aprendizaje.length<30?(alfaPiloto()!==1?'Mientras tanto usa lo que ha aprendido el piloto: α = <b>'+fmtN(alfaPiloto(),2)+'</b>.':'Necesita al menos 30 para empezar a corregirse.'):'Factor de corrección α = <b>'+fmtN(a,2)+'</b> '+(a<0.97?'(las cuotas se pasaban de seguras: las suaviza)':a>1.03?'(los favoritos ganan más de lo que dicen las cuotas: los refuerza)':'(las cuotas están bien calibradas)')}</p>
+  </div>
+  <div class="aviso">Los sorteos son puro azar: ningún programa puede adivinar números. La app te ayuda a no repartir el premio, a elegir cuándo compensa y a apostar con valor donde sí hay información (fútbol y caballos). Si el juego deja de ser un rato divertido: <b>jugarbien.es</b>.</div>`;
+}
+
+/* ============ VISTA: SORTEOS ============ */
+function vSorteos(){
+  const ids=['primitiva','bonoloto','euromillones','gordo','lototurf','nacional'];
+  const g=J(subSorteo);
+  let h=`<div class="sub">${ids.map(id=>`<button data-sub="${id}" class="${id===subSorteo?'on':''}">${esc(JUEGOS[id].n)}</button>`).join('')}</div>`;
+  if(g.decimo){
+    return h+`<div class="card"><h2>Lotería Nacional</h2>
+      <p>Aquí <b>el número que elijas no cambia nada</b>: los premios son fijos por décimo y no se reparten entre acertantes. Da igual que sea un 13, una fecha o el número de la administración de moda.</p>
+      <p>Destina el <b>70 %</b> a premios: de cada 6 € de un décimo de sábado, unos 4,20 € vuelven de media. Es el juego que menos pierde por euro.</p>
+      <div class="row"><div><label>Precio del décimo (€)</label><input id="lnPrecio" class="n" value="${fmtN(g.precio,2)}"></div><div><label>Nº de décimos</label><input id="lnN" class="n" value="1"></div></div>
+      <div class="row" style="margin-top:8px"><button class="sec" data-act="lnFicticia">Apuesta ficticia</button><button data-act="lnReal">Anotar real</button></div>
+      <p class="muted">Premios de más de 40.000 € tributan un 20 % en lo que pasa de esa cantidad.</p></div>`;
+  }
+  const p=pPrimera(g), lam=g.ventas*p, rep=reparto(lam), extra=p*g.bote*rep/g.precio, men=g.R*(1-g.f1);
+  const ult = S._ultimaComb && S._ultimaComb.juego===subSorteo ? S._ultimaComb : null;
+  h+=`<div class="card"><h2>${esc(g.n)}</h2>
+    <p>${g.k} números del 1 al ${g.N}${g.ek?' + '+esc(g.extraTxt):' + '+esc(g.extraTxt)} · ${fmtE(g.precio)} la apuesta</p>
+    <p>Probabilidad de primera categoría: <b>${unoEntre(p)}</b></p>
+    <div class="row"><div><label>Bote anunciado (€)</label><input id="sBote" class="n" value="${fmtN(g.bote)}"></div>
+    <div><label>Apuestas que se juegan (aprox.)</label><input id="sVentas" class="n" value="${fmtN(g.ventas)}"></div></div>
+    <h3>Cuánto devuelve cada euro</h3>
+    <table><tr><td>Premios menores (aprox.)</td><td class="n">${fmtP(men,0)}</td></tr>
+    <tr><td>Primera categoría, según el bote</td><td class="n">${fmtP(extra,1)}</td></tr>
+    <tr><td><b>Total estimado</b></td><td class="n ${men+extra>=1?'ver':'roj'}"><b>${fmtP(men+extra,0)}</b></td></tr></table>
+    <p class="muted">Estimación orientativa: cuanto más acumulado está el bote, más sube. Si tocase, de media compartirías con ${fmtN(lam,2)} acertantes más.</p>
+  </div>
+  <div class="card"><h2>Combinación poco jugada</h2>
+    <p class="muted">No sube la probabilidad de que te toque (eso es imposible), pero si toca repartes con menos gente.</p>
+    <button class="nar" data-act="generar">Generar combinación</button>
+    ${ult?`<div class="bolas">${ult.nums.map(n=>`<span class="bola">${n}</span>`).join('')}${ult.extra.map(n=>`<span class="bola e">${n}</span>`).join('')}</div>
+      <p>Popularidad: <b>${fmtN(ult.pop.f,2)}</b> (${ult.pop.f<1?'<span class="ver">menos jugada que la media</span>':'<span class="roj">más jugada que la media</span>'}) · ${esc(ult.pop.motivos.join(', '))}</p>
+      <div class="row"><div><label>Nº de apuestas</label><input id="sNap" class="n" value="1"></div></div>
+      <div class="row" style="margin-top:8px"><button class="sec" data-act="sFicticia">Apuesta ficticia</button><button data-act="sReal">Anotar real</button></div>`:''}
+  </div>
+  <div class="card"><h2>Revisar mi combinación</h2>
+    <label>Escribe tus ${g.k} números separados por espacios</label>
+    <input id="miComb" placeholder="ej. 4 15 22 33 41 47">
+    <button class="sec" data-act="revisar" style="margin-top:8px">Revisar</button>
+    <div id="revRes"></div>
+  </div>`;
+  return h;
+}
+
+/* ============ VISTA: QUINIELA ============ */
+function probsPartido(m){
+  const pc = probsDeCuotas(m.c);
+  let p = pc ? pc.p : null;
+  if(!p){ const pp = m.pop.map(num); if(pp.every(x=>x>=0) && pp.reduce((a,b)=>a+b,0)>0){ const s=pp.reduce((a,b)=>a+b,0); p=pp.map(x=>x/s); } }
+  if(!p) p=[0.45,0.28,0.27];
+  p = ajustar(p, alfa());
+  let pop = m.pop.map(num); const ps=pop.reduce((a,b)=>a+(b>0?b:0),0);
+  pop = (pop.every(x=>x>0) && ps>0) ? pop.map(x=>x/ps) : p.slice();
+  return {p, pop, conCuotas:!!pc};
+}
+const SIG=['1','X','2'];
+function planQuiniela(q){
+  const precio = 0.75;
+  const maxCols = Math.max(2, Math.floor((num(q.presupuesto)||1.5)/precio+1e-9));
+  const M = q.partidos.slice(0,14).map(probsPartido);
+  const k = q.k;
+  const orden = M.map(m=>{
+    const sc = m.p.map((p,i)=>({i, s: p*Math.pow(p/Math.max(m.pop[i],0.01),k)}));
+    return sc.sort((a,b)=>b.s-a.s).map(x=>x.i);
+  });
+  const nivel = M.map(()=>1); let cols=1;
+  while(true){
+    let best=-1, bg=0;
+    for(let j=0;j<14;j++){
+      if(nivel[j]>=3) continue;
+      const mult = (nivel[j]+1)/nivel[j];
+      if(cols*mult > maxCols+1e-9) continue;
+      const cub = orden[j].slice(0,nivel[j]).reduce((s,i)=>s+M[j].p[i],0);
+      const nue = cub + M[j].p[orden[j][nivel[j]]];
+      const g = Math.log(nue/cub)/Math.log(mult);
+      if(g>bg){ bg=g; best=j; }
+    }
+    if(best<0) break;
+    cols *= (nivel[best]+1)/nivel[best]; nivel[best]++;
+  }
+  cols = Math.round(cols);
+  if(cols<2){ // jugada mínima: 2 apuestas -> se juega doble en el partido más dudoso
+    let j=0,min=9; M.forEach((m,i)=>{ const c=m.p[orden[i][0]]; if(c<min){min=c;j=i;} }); nivel[j]=2; cols=2;
+  }
+  const marcas = M.map((m,j)=>orden[j].slice(0,nivel[j]));
+  const p14 = M.reduce((s,m,j)=>s*marcas[j].reduce((a,i)=>a+m.p[i],0),1);
+  const pFav = M.reduce((s,m)=>s*Math.max(...m.p),1);
+  // Competencia: cuánta gente juega lo mismo (signo principal) frente a jugar todos los favoritos populares
+  const popElegida = M.reduce((s,m,j)=>s*m.pop[orden[j][0]],1);
+  const popFav = M.reduce((s,m)=>s*Math.max(...m.pop),1);
+  const pl = probsPartido(q.partidos[14]);
+  const pleno = resultadosProbables(pl.p, num(q.goles)||2.6, 3);
+  return {M, marcas, cols, coste:cols*precio, p14, pFav, ratioReparto: popFav/popElegida, pleno, sinCuotas: M.filter(m=>!m.conCuotas).length};
+}
+function vQuiniela(){
+  const q=S.quiniela;
+  let h=`<div class="sub"><button data-subq="quiniela" class="${subQ==='quiniela'?'on':''}">Quiniela</button><button data-subq="quinigol" class="${subQ==='quinigol'?'on':''}">Quinigol</button></div>`;
+  if(subQ==='quinigol') return h+vQuinigol();
+  const pl=planQuiniela(q);
+  h+=`<div class="card"><h2>Jornada</h2>
+    <div class="row"><div><label>Nombre de la jornada</label><input id="qJor" value="${esc(q.jornada)}" placeholder="J. 25 · 21/12"></div>
+    <div><label>Presupuesto (€)</label><input id="qPres" class="n" value="${esc(q.presupuesto)}"></div></div>
+    <label style="margin-top:8px">Estilo: ${q.k<0.25?'ir a lo seguro':q.k>0.75?'buscar premio gordo (sorpresas)':'equilibrado'}</label>
+    <input type="range" id="qK" min="0" max="1" step="0.05" value="${q.k}">
+    <p class="muted">Pon las cuotas 1-X-2 de cualquier casa de apuestas y, si puedes, el % que juega la gente (lo publica Loterías como "estimación de apuestas"). Sin cuotas, la app no tiene en qué basarse.</p>
+  </div>`;
+  h+=`<div class="card"><h2>Partidos</h2>${q.partidos.map((m,i)=>`
+    <div class="partido"><div class="t"><span>${i===14?'Pleno al 15':(i+1)+'.'}</span>${i<14?`<span class="muted">${(()=>{const pp=probsPartido(m);return pp.conCuotas?'1 '+fmtP(pp.p[0],0)+' · X '+fmtP(pp.p[1],0)+' · 2 '+fmtP(pp.p[2],0):'sin cuotas';})()}</span>`:''}</div>
+      <div class="row"><input data-q="${i}" data-f="l" value="${esc(m.l)}" placeholder="Local"><input data-q="${i}" data-f="v" value="${esc(m.v)}" placeholder="Visitante"></div>
+      <div class="g3" style="margin-top:4px"><span>Cuotas</span>${[0,1,2].map(s=>`<input class="n" data-q="${i}" data-f="c${s}" value="${esc(m.c[s])}" placeholder="${SIG[s]}" inputmode="decimal">`).join('')}
+      <span>% gente</span>${[0,1,2].map(s=>`<input class="n" data-q="${i}" data-f="p${s}" value="${esc(m.pop[s])}" placeholder="${SIG[s]}" inputmode="decimal">`).join('')}</div>
+    </div>`).join('')}
+    <label>Goles esperados en el pleno al 15</label><input id="qGoles" class="n" value="${esc(q.goles)}">
+  </div>`;
+  h+=`<div class="card"><h2>Boleto propuesto</h2>
+    ${pl.sinCuotas?`<div class="aviso">Faltan cuotas en ${pl.sinCuotas} partidos: ahí la app va a ciegas.</div>`:''}
+    <table class="boleto">${pl.M.map((m,j)=>`<tr><td>${j+1}. ${esc((q.partidos[j].l||'Local')+' - '+(q.partidos[j].v||'Visitante'))}</td>${[0,1,2].map(s=>`<td class="s ${pl.marcas[j].includes(s)?'on':''}">${SIG[s]}</td>`).join('')}</tr>`).join('')}
+    <tr><td>P15 ${esc((q.partidos[14].l||'')+' - '+(q.partidos[14].v||''))}</td><td colspan="3" class="s on">${esc(pl.pleno[0].r)}</td></tr></table>
+    <p><b>${pl.cols} apuestas · ${fmtE(pl.coste)}</b></p>
+    <p>Probabilidad de 14: <b>${unoEntre(pl.p14)}</b> <span class="muted">(con una sola columna de favoritos: ${unoEntre(pl.pFav)})</span></p>
+    <p>${pl.ratioReparto>1.1?'Si aciertas, repartes con unas <b>'+fmtN(pl.ratioReparto,1)+' veces menos</b> gente que quien juega todo favoritos.':pl.ratioReparto<0.9?'Ojo: tu boleto se parece a lo que juega la mayoría; si aciertas, repartes con mucha gente.':'Pon el % que juega la gente para saber con cuántos repartirías.'}</p>
+    <p class="muted">Pleno al 15 más probables: ${pl.pleno.map(r=>esc(r.r)+' ('+fmtP(r.p,0)+')').join(' · ')}</p>
+    <div class="row"><button class="sec" data-act="qFicticia">Jugar ficticia</button><button data-act="qReal">Anotar real</button></div>
+    <button class="sec peq" data-act="qNueva" style="margin-top:8px">Vaciar jornada</button>
+  </div>`;
+  return h;
+}
+function vQuinigol(){
+  const q=S.quiniela; const T=num(q.goles)||2.6;
+  return `<div class="card"><h2>Quinigol</h2><p class="muted">6 partidos, goles de cada equipo: 0, 1, 2 o M (3 o más). Con las cuotas 1-X-2 calcula los marcadores más probables.</p>
+  ${q.quinigol.map((m,i)=>{ const pc=probsDeCuotas(m.c); const p=pc?ajustar(pc.p,alfa()):null; const r=p?resultadosProbables(p, num(m.goles)||T, 3):null;
+    return `<div class="partido"><div class="t"><span>${i+1}.</span><span class="muted">${r?r.map(x=>esc(x.r)+' '+fmtP(x.p,0)).join(' · '):'sin cuotas'}</span></div>
+    <div class="row"><input data-g="${i}" data-f="l" value="${esc(m.l)}" placeholder="Local"><input data-g="${i}" data-f="v" value="${esc(m.v)}" placeholder="Visitante"></div>
+    <div class="g3" style="margin-top:4px"><span>Cuotas</span>${[0,1,2].map(s=>`<input class="n" data-g="${i}" data-f="c${s}" value="${esc(m.c[s])}" placeholder="${SIG[s]}" inputmode="decimal">`).join('')}
+    <span>Goles esp.</span><input class="n" data-g="${i}" data-f="goles" value="${esc(m.goles)}" placeholder="${fmtN(T,1)}"><span></span><span></span></div></div>`;}).join('')}
+  <div class="row" style="margin-top:8px"><button class="sec" data-act="qgFicticia">Jugar ficticia (1 €)</button><button data-act="qgReal">Anotar real (1 €)</button></div>
+  <p class="muted">Acertar los 6 marcadores es muy difícil aunque elijas los más probables: multiplica las probabilidades y lo verás.</p></div>`;
+}
+
+/* ============ VISTA: DEPORTES / CABALLOS ============ */
+function analizarDeporte(d){
+  const filas = d.salidas.map(s=>({n:s.n, cs:String(s.c||'').split(/[\s;\/]+/).map(num).filter(x=>x>1)}));
+  if(filas.some(f=>!f.cs.length) || filas.length<2) return null;
+  const media = filas.map(f=>f.cs.reduce((a,b)=>a+b,0)/f.cs.length);
+  const imp = media.map(x=>1/x), s=imp.reduce((a,b)=>a+b,0);
+  const pBase = imp.map(x=>x/s); const p = ajustar(pBase, alfa());
+  const banca = Math.max(0,saldoFicticio());
+  return filas.map((f,i)=>{
+    const mejor=Math.max(...f.cs), valor = mejor*p[i]-1, b=mejor-1;
+    const kelly = Math.max(0,(b*p[i]-(1-p[i]))/b) * S.ajustes.kellyFrac;
+    const stake = Math.min(kelly, S.ajustes.kellyMax)*banca;
+    return {n:f.n, mejor, p:p[i], pBase:pBase[i], valor, stake};
+  }).concat([]).map(x=>Object.assign(x,{margen:s-1}));
+}
+function vDeportes(){
+  const d=S.deporte; const A=analizarDeporte(d);
+  return `<div class="card"><h2>Apuesta deportiva o carrera</h2>
+    <p class="muted">Las apuestas con cuota fija las dan casas privadas con licencia (.es), no Loterías del Estado. Sirve también para caballos (Lototurf, Quíntuple Plus): un renglón por caballo.</p>
+    <label>Evento</label><input id="dEv" value="${esc(d.evento)}" placeholder="Racing - Sporting">
+    <h3>Resultados posibles</h3><p class="muted">En cada uno, las cuotas de varias casas separadas por espacio (ej. 2,10 2,05 2,15). Con más casas, mejor estima.</p>
+    ${d.salidas.map((s,i)=>`<div class="row" style="margin:4px 0"><input style="flex:0 0 90px" data-d="${i}" data-f="n" value="${esc(s.n)}"><input data-d="${i}" data-f="c" value="${esc(s.c)}" placeholder="cuotas" inputmode="decimal"><button class="sec peq" style="flex:0 0 44px" data-act="dQuitar" data-i="${i}">✕</button></div>`).join('')}
+    <div class="row"><button class="sec peq" data-act="dMas">+ Añadir resultado</button><button class="sec peq" data-act="dVaciar">Vaciar</button></div>
+  </div>
+  ${A?`<div class="card"><h2>Análisis</h2>
+    <p class="muted">Margen medio de las casas: ${fmtP(A[0].margen,1)}. Probabilidad "justa" = cuotas sin ese margen${alfa()!==1?' y corregida con lo aprendido':''}.</p>
+    <table style="font-size:13px"><tr><th>Salida</th><th class="n">Prob.</th><th class="n">Cuota</th><th class="n">Valor</th><th class="n">Importe</th></tr>
+    ${A.map((x,i)=>`<tr><td>${esc(x.n)}</td><td class="n">${fmtP(x.p,1)}</td><td class="n">${fmtN(x.mejor,2)}</td><td class="n ${x.valor>0.02?'ver':x.valor<0?'roj':''}">${x.valor>0?'+':''}${fmtP(x.valor,1)}</td><td class="n">${x.stake>0.5?fmtE(x.stake):'—'}</td></tr>`).join('')}</table>
+    ${A.some(x=>x.valor>0.02)?`<div class="aviso">Hay valor: la mejor cuota paga más de lo que dice la probabilidad. Importe sugerido: ¼ de Kelly sobre tu saldo ficticio, máximo ${fmtP(S.ajustes.kellyMax,0)}.</div>`:`<div class="aviso r">Ninguna salida tiene valor. Lo sensato es no apostar.</div>`}
+    <div class="row"><div><label>Elegir resultado</label><select id="dPick">${A.map((x,i)=>`<option value="${i}" ${x.valor===Math.max(...A.map(y=>y.valor))?'selected':''}>${esc(x.n)} @ ${fmtN(x.mejor,2)}</option>`).join('')}</select></div>
+    <div><label>Importe (€)</label><input id="dImp" class="n" value="${fmtN(Math.max(1,Math.round(Math.max(...A.map(x=>x.stake))||num(d.importe)||10)),0)}"></div></div>
+    <div class="row" style="margin-top:8px"><button class="sec" data-act="dFicticia">Apuesta ficticia</button><button data-act="dReal">Anotar real</button></div>
+  </div>`:'<div class="card muted">Rellena las cuotas de todos los resultados para ver el análisis.</div>'}`;
+}
+
+/* ============ VISTA: LABORATORIO ============ */
+const PREMIOS_TIPICOS = {primitiva:{3:8,4:70,5:2500}, bonoloto:{3:4,4:40,5:1500}};
+function combinacionEstrategia(est, g, hist){
+  const pick = arr => { const s=new Set(); while(s.size<g.k) s.add(arr[rnd(arr.length)]); return [...s].sort((a,b)=>a-b); };
+  const todos=[...Array(g.N)].map((_,i)=>i+1);
+  if(est==='aleatoria') return pick(todos);
+  if(est==='cumple') return pick(todos.filter(x=>x<=31));
+  if(est==='antipop') return generarAntipopular(g).nums;
+  if(est==='calientes'||est==='frias'){
+    const orden=todos.slice().sort((a,b)=>est==='calientes'?hist[b]-hist[a]:hist[a]-hist[b]);
+    return pick(orden.slice(0,12));
+  }
+  return null;
+}
+function simular(juego, anos, apuestas, bote){
+  const g=J(juego), base=PREMIOS_TIPICOS[juego], sorteos=Math.round(g.sorteosAno*anos);
+  const ests=[['aleatoria','Al azar'],['fija','Siempre la misma'],['calientes','Números calientes'],['frias','Números fríos'],['cumple','Fechas (≤ 31)'],['antipop','Poco jugada (la app)']];
+  const R = ests.map(([id,n])=>({id,n,ap:0,gan:0,c:{3:0,4:0,5:0,6:0},reint:0, fija:null}));
+  const hist=new Array(g.N+1).fill(0);
+  for(let t=0;t<sorteos;t++){
+    const s=new Set(); while(s.size<g.k) s.add(1+rnd(g.N)); const reintegro=rnd(10);
+    for(const r of R){
+      for(let a=0;a<apuestas;a++){
+        let c;
+        if(r.id==='fija'){ if(!r.fija) r.fija=combinacionEstrategia('aleatoria',g,hist); c=r.fija; }
+        else c=combinacionEstrategia(r.id,g,hist);
+        r.ap+=g.precio;
+        const pop=popularidad(c,g.N).f;
+        const ac=c.filter(x=>s.has(x)).length;
+        if(ac>=3){ r.c[ac]++; r.gan += ac===3 ? base[3] : ac===6 ? bote*reparto(g.ventas*pPrimera(g)*pop) : base[ac]/pop; }
+        else if(rnd(10)===reintegro){ r.reint++; r.gan+=g.precio; }
+      }
+    }
+    s.forEach(x=>hist[x]++);
+  }
+  return {juego,anos,apuestas,sorteos,R};
+}
+function vLab(){
+  const L=S.lab;
+  const R=S.aprendizaje, a=alfa();
+  const cubos=[[0,.2],[.2,.4],[.4,.6],[.6,.8],[.8,1.01]].map(([lo,hi])=>{ let n=0,pr=0,ok=0; R.forEach(r=>{ const q=ajustar(r.probs,1); q.forEach((p,i)=>{ if(p>=lo&&p<hi){ n++; pr+=p; if(i===r.outcome) ok++; } }); }); return {lo,hi,n,pr:n?pr/n:0,real:n?ok/n:0}; });
+  // Estrategias en deportes ya resueltas
+  const dep=S.diario.filter(x=>x.deporte && x.estado!=='pendiente');
+  const roi = f => { const L=dep.filter(f); const ap=L.reduce((s,x)=>s+x.importe,0), pr=L.reduce((s,x)=>s+(+x.premio||0),0); return {n:L.length, r: ap?(pr-ap)/ap:0}; };
+  const conValor=roi(x=>x.deporte.valor>0.02), sinValor=roi(x=>!(x.deporte.valor>0.02));
+  return `<div class="card"><h2>Prueba de estrategias en sorteos</h2>
+    <p class="muted">Juega miles de sorteos de mentira, totalmente al azar, con varias estrategias a la vez. Así ves con tus ojos qué funciona y qué no.</p>
+    <div class="row"><div><label>Juego</label><select id="lJuego"><option value="primitiva">La Primitiva</option><option value="bonoloto">Bonoloto</option></select></div>
+    <div><label>Años</label><input id="lAnos" class="n" value="20"></div><div><label>Apuestas por sorteo</label><input id="lAp" class="n" value="2"></div></div>
+    <button class="nar" data-act="simular" style="margin-top:8px;width:100%">Simular</button>
+    ${L?`<h3>${esc(J(L.juego).n)} · ${fmtN(L.sorteos)} sorteos (${L.anos} años)</h3>
+    <table><tr><th>Estrategia</th><th class="n">3</th><th class="n">4</th><th class="n">5+</th><th class="n">Apostado</th><th class="n">Neto</th></tr>
+    ${L.R.map(r=>`<tr><td>${esc(r.n)}</td><td class="n">${r.c[3]}</td><td class="n">${r.c[4]}</td><td class="n">${r.c[5]+r.c[6]}</td><td class="n">${fmtE(r.ap)}</td><td class="n ${r.gan-r.ap<0?'roj':'ver'}">${fmtE(r.gan-r.ap)}</td></tr>`).join('')}</table>
+    <div class="aviso">Fíjate: todas aciertan más o menos lo mismo (las diferencias son suerte, prueba a repetir). Los números "calientes" o "fríos" no sirven. Lo único que cambia es cuánto cobras cuando aciertas 4 o más: las fechas cobran menos porque las juega mucha gente.</div>
+    <p class="muted">Premios usados (orientativos): 3 aciertos fijo, 4 y 5 según cuánta gente juega esa combinación.</p>`:''}
+  </div>
+  <div class="card"><h2>Aprendizaje en fútbol y caballos</h2>
+    <p>${R.length} pronósticos resueltos. Factor α = <b>${fmtN(a,2)}</b>${R.length<30?' (empieza a corregir a partir de 30)':''}.</p>
+    ${R.length?`<p>Acierto medido (Brier, cuanto más bajo mejor): sin corregir ${fmtN(brier(R,1),3)} · corregido ${fmtN(brier(R,a),3)}</p>
+    <h3>¿Dicen la verdad las probabilidades?</h3>
+    <table><tr><th>Cuando dice</th><th class="n">Casos</th><th class="n">Media dicha</th><th class="n">Pasó de verdad</th></tr>
+    ${cubos.filter(c=>c.n).map(c=>`<tr><td>${fmtN(c.lo*100)}-${fmtN(Math.min(c.hi,1)*100)} %</td><td class="n">${c.n}</td><td class="n">${fmtP(c.pr,0)}</td><td class="n">${fmtP(c.real,0)}</td></tr>`).join('')}</table>`:'<p class="muted">Cuando metas resultados en el Diario, aquí verás si las cuotas aciertan lo que prometen.</p>'}
+    <h3>Apuestas deportivas resueltas</h3>
+    <table><tr><td>Con valor (> 2 %)</td><td class="n">${conValor.n} apuestas</td><td class="n ${conValor.r<0?'roj':'ver'}">${fmtP(conValor.r,1)}</td></tr>
+    <tr><td>Sin valor</td><td class="n">${sinValor.n} apuestas</td><td class="n ${sinValor.r<0?'roj':'ver'}">${fmtP(sinValor.r,1)}</td></tr></table>
+    <p class="muted">Con pocas apuestas, estos porcentajes son sobre todo suerte. Hacen falta cientos para sacar conclusiones.</p>
+  </div>`;
+}
+
+/* ============ VISTA: DIARIO ============ */
+let filtroDiario='pendiente';
+function vDiario(){
+  const L=S.diario.filter(a=>filtroDiario==='todas'||(filtroDiario==='pendiente'?a.estado==='pendiente':a.estado!=='pendiente'));
+  return `<div class="sub">${[['pendiente','Pendientes'],['resueltas','Resueltas'],['todas','Todas']].map(([id,t])=>`<button data-fd="${id}" class="${filtroDiario===id?'on':''}">${t}</button>`).join('')}</div>
+  ${L.length?L.map(a=>`<div class="card">
+    <div class="row"><div><b>${esc(a.juego)}</b> <span class="tag ${a.tipo==='real'?'a':''}">${a.tipo==='real'?'Real':'Ficticia'}</span>
+      <span class="tag ${a.estado==='ganada'?'v':a.estado==='perdida'?'r':''}">${a.estado}</span><br><span class="muted">${fmtF(a.fecha)} · ${esc(a.desc)}</span></div>
+      <div class="right"><span class="big" style="font-size:18px">${fmtE(a.importe)}</span>${a.premio?`<br><span class="ver">+${fmtE(a.premio)}</span>`:''}</div></div>
+    ${a.estado==='pendiente'?resolverHTML(a):''}
+    <div class="row" style="margin-top:6px"><button class="sec peq" data-act="borrar" data-id="${a.id}" style="flex:0 0 auto">Borrar</button></div>
+  </div>`).join(''):'<div class="card muted">No hay apuestas aquí.</div>'}`;
+}
+function resolverHTML(a){
+  if(a.quiniela) return `<label>Resultados de los 14 partidos (ej. 1X2112X...)</label><div class="row"><input id="r_${a.id}" placeholder="14 signos"><input id="rp_${a.id}" class="n" placeholder="Premio €" inputmode="decimal" style="flex:0 0 110px"></div><button class="peq" data-act="resQ" data-id="${a.id}" style="margin-top:6px">Comprobar</button>`;
+  if(a.deporte) return `<label>¿Qué pasó?</label><div class="row"><select id="r_${a.id}">${a.deporte.salidas.map((s,i)=>`<option value="${i}">${esc(s)}</option>`).join('')}<option value="-1">Anulada (devuelven)</option></select><button class="peq" data-act="resD" data-id="${a.id}" style="flex:0 0 auto">Resolver</button></div>`;
+  return `<div class="row"><input id="rp_${a.id}" class="n" placeholder="Premio €" inputmode="decimal"><button class="ok peq" data-act="gan" data-id="${a.id}">Ganada</button><button class="mal peq" data-act="per" data-id="${a.id}">Perdida</button></div>`;
+}
+
+/* ============ VISTA: AJUSTES ============ */
+function vAjustes(){
+  const A=S.ajustes;
+  return `<div class="card"><h2>Límites</h2>
+    <div class="row"><div><label>Límite de gasto real al mes (€)</label><input id="aLim" class="n" value="${fmtN(A.limiteMes,2)}"></div>
+    <div><label>Saldo ficticio inicial (€)</label><input id="aFic" class="n" value="${fmtN(A.saldoFicticioInicial,2)}"></div></div>
+    <div class="row"><div><label>Fracción de Kelly</label><input id="aKf" class="n" value="${fmtN(A.kellyFrac,2)}"></div><div><label>Máximo por apuesta (% del saldo)</label><input id="aKm" class="n" value="${fmtN(A.kellyMax*100,0)}"></div></div>
+    <button data-act="guardarAj" style="margin-top:8px">Guardar</button>
+  </div>
+  <div class="card"><h2>Precios y % a premios</h2><p class="muted">Compruébalos de vez en cuando en loteriasyapuestas.es; si cambian, cámbialos aquí.</p>
+    <table><tr><th>Juego</th><th class="n">Precio €</th><th class="n">% premios</th></tr>
+    ${Object.keys(JUEGOS).map(id=>{const g=J(id);return `<tr><td>${esc(g.n)}</td><td><input class="n" data-aj="${id}" data-f="precio" value="${fmtN(g.precio,2)}"></td><td><input class="n" data-aj="${id}" data-f="R" value="${fmtN(g.R*100,0)}"></td></tr>`;}).join('')}</table>
+    <p class="muted">La Quiniela cuesta 0,75 € la apuesta (mínimo 2) y reparte el 55 %.</p>
+  </div>
+  <div class="card"><h2>Piloto automático</h2>
+    <label>Dirección de los datos del piloto (tu repositorio jugada-datos)</label>
+    <input id="aURL" value="${esc(A.datosURL||DATOS_DEF)}">
+    <div class="row" style="margin-top:8px"><button data-act="guardarURL">Guardar</button><button class="sec" data-act="pilotoAct">Actualizar ahora</button></div>
+  </div>
+  <div class="card"><h2>Copia de seguridad</h2>
+    <div class="row"><button data-act="expXlsx">Exportar a Excel</button><button class="sec" data-act="impXlsx">Importar Excel</button></div>
+    <input type="file" id="fXlsx" accept=".xlsx" hidden>
+    <h3>Conectar con otras apps</h3>
+    <div class="row"><button class="sec" data-act="expApp">Enviar a otra app</button><button class="sec" data-act="impApp">Recibir de otra app</button></div>
+    <input type="file" id="fApp" accept=".json" hidden>
+  </div>
+  <div class="card"><h2>Juego responsable</h2>
+    <p>Si juegas más de lo que querías, persigues pérdidas o lo escondes: <b>jugarbien.es</b> (Ministerio de Consumo). También puedes pedir la autoexclusión en el registro RGIAJ para que no te dejen jugar online.</p>
+  </div>
+  <div class="card"><p class="muted">La Jugada · versión ${VER}</p><button class="mal peq" data-act="reset">Borrar todos los datos</button></div>`;
+}
+
+/* ============ EVENTOS ============ */
+function val(id){ const el=document.getElementById(id); return el?el.value:''; }
+function enlazar(){
+  const app=document.getElementById('app');
+  app.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{subSorteo=b.dataset.sub;render();});
+  app.querySelectorAll('[data-subq]').forEach(b=>b.onclick=()=>{subQ=b.dataset.subq;render();});
+  app.querySelectorAll('[data-subp]').forEach(b=>b.onclick=()=>{subP=b.dataset.subp;render();});
+  app.querySelectorAll('[data-fd]').forEach(b=>b.onclick=()=>{filtroDiario=b.dataset.fd;render();});
+  // Sorteos: bote / ventas
+  const sb=document.getElementById('sBote'), sv=document.getElementById('sVentas');
+  if(sb) sb.onchange=()=>{ setJ(subSorteo,'bote',num(sb.value)); render(); };
+  if(sv) sv.onchange=()=>{ setJ(subSorteo,'ventas',num(sv.value)); render(); };
+  // Quiniela
+  app.querySelectorAll('[data-q]').forEach(el=>el.onchange=()=>{
+    const m=S.quiniela.partidos[+el.dataset.q], f=el.dataset.f;
+    if(f==='l'||f==='v') m[f]=el.value; else if(f[0]==='c') m.c[+f[1]]=el.value; else m.pop[+f[1]]=el.value;
+    guardar(); render();
+  });
+  app.querySelectorAll('[data-g]').forEach(el=>el.onchange=()=>{
+    const m=S.quiniela.quinigol[+el.dataset.g], f=el.dataset.f;
+    if(f[0]==='c') m.c[+f[1]]=el.value; else m[f]=el.value; guardar(); render();
+  });
+  const qj=document.getElementById('qJor'); if(qj) qj.onchange=()=>{S.quiniela.jornada=qj.value;guardar();};
+  const qp=document.getElementById('qPres'); if(qp) qp.onchange=()=>{S.quiniela.presupuesto=qp.value;guardar();render();};
+  const qk=document.getElementById('qK'); if(qk) qk.onchange=()=>{S.quiniela.k=+qk.value;guardar();render();};
+  const qg=document.getElementById('qGoles'); if(qg) qg.onchange=()=>{S.quiniela.goles=qg.value;guardar();render();};
+  // Deportes
+  const de=document.getElementById('dEv'); if(de) de.onchange=()=>{S.deporte.evento=de.value;guardar();};
+  app.querySelectorAll('[data-d]').forEach(el=>el.onchange=()=>{ S.deporte.salidas[+el.dataset.d][el.dataset.f]=el.value; guardar(); render(); });
+  // Ajustes de juegos
+  app.querySelectorAll('[data-aj]').forEach(el=>el.onchange=()=>{ const v=num(el.value); if(!(v>0)) return; setJ(el.dataset.aj, el.dataset.f, el.dataset.f==='R'?v/100:v); toast('Guardado'); });
+  // Archivos
+  const fx=document.getElementById('fXlsx'); if(fx) fx.onchange=()=>importarXlsx(fx.files[0]);
+  const fa=document.getElementById('fApp'); if(fa) fa.onchange=()=>importarApp(fa.files[0]);
+  app.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>accion(b.dataset.act,b));
+}
+function setJ(id,f,v){ if(!isFinite(v)) return; S.ajustes.juegos[id]=S.ajustes.juegos[id]||{}; S.ajustes.juegos[id][f]=v; guardar(); }
+
+function accion(act,b){
+  const g=J(subSorteo);
+  switch(act){
+    case 'generar': { const c=generarAntipopular(g); S._ultimaComb={juego:subSorteo,...c}; render(); break; }
+    case 'sFicticia': case 'sReal': {
+      const c=S._ultimaComb; const n=Math.max(1,Math.round(num(val('sNap'))||1));
+      const jid=JID[subSorteo], fs=jid?proximoSorteo(jid):null;
+      const ap={tipo:act==='sReal'?'real':'ficticia', juego:g.n, importe:+(n*g.precio).toFixed(2), desc:n+' ap. · '+c.nums.join(' ')+(c.extra.length?' + '+c.extra.join(' '):'')+(fs?' · sorteo '+fmtF(fs):'')};
+      if(jid && n===1) ap.sorteo={jid, nums:c.nums, extra:c.extra, fecha:fs};
+      if(registrar(ap)) render();
+      break; }
+    case 'lnFicticia': case 'lnReal': {
+      const pr=num(val('lnPrecio'))||g.precio, n=Math.max(1,Math.round(num(val('lnN'))||1));
+      if(registrar({tipo:act==='lnReal'?'real':'ficticia', juego:'Lotería Nacional', importe:+(pr*n).toFixed(2), desc:n+' décimo(s)'})) render(); break; }
+    case 'revisar': {
+      const nums=val('miComb').split(/[\s,;]+/).map(x=>parseInt(x)).filter(x=>x>=1&&x<=g.N);
+      const out=document.getElementById('revRes');
+      if(new Set(nums).size!==g.k){ out.innerHTML='<p class="roj">Tienen que ser '+g.k+' números distintos del 1 al '+g.N+'.</p>'; break; }
+      const pp=popularidad(nums,g.N);
+      out.innerHTML=`<p>Popularidad <b>${fmtN(pp.f,2)}</b>: ${esc(pp.motivos.join(', '))}. ${pp.f>1.2?'Si tocase, la compartirías con bastante gente.':pp.f<1?'Buena elección para no repartir.':'Normal.'}</p><p class="muted">Su probabilidad de tocar es exactamente la misma que cualquier otra.</p>`;
+      break; }
+    case 'qFicticia': case 'qReal': {
+      const q=S.quiniela, pl=planQuiniela(q);
+      const ap={tipo:act==='qReal'?'real':'ficticia', juego:'La Quiniela', importe:+pl.coste.toFixed(2),
+        desc:(q.jornada||'Jornada')+' · '+pl.cols+' apuestas · '+pl.marcas.map(m=>m.map(i=>SIG[i]).join('')).join(' '),
+        quiniela:{marcas:pl.marcas, probs:pl.M.map(m=>m.p.map(x=>+x.toFixed(4))), partidos:q.partidos.slice(0,14).map(p=>p.l+' - '+p.v)}};
+      if(registrar(ap)) render(); break; }
+    case 'qgFicticia': case 'qgReal': {
+      const q=S.quiniela; const desc=q.quinigol.map(m=>{const pc=probsDeCuotas(m.c);return pc?resultadosProbables(ajustar(pc.p,alfa()),num(m.goles)||num(q.goles)||2.6,1)[0].r:'?';}).join(' ');
+      if(registrar({tipo:act==='qgReal'?'real':'ficticia', juego:'Quinigol', importe:1, desc:'Marcadores: '+desc})) render(); break; }
+    case 'qNueva': if(confirm('¿Vaciar todos los partidos de la jornada?')){ S.quiniela=nuevaJornada(); guardar(); render(); } break;
+    case 'dMas': S.deporte.salidas.push({n:'Opción '+(S.deporte.salidas.length+1),c:''}); guardar(); render(); break;
+    case 'dQuitar': if(S.deporte.salidas.length>2){ S.deporte.salidas.splice(+b.dataset.i,1); guardar(); render(); } break;
+    case 'dVaciar': S.deporte={evento:'',salidas:[{n:'1',c:''},{n:'X',c:''},{n:'2',c:''}],importe:10}; guardar(); render(); break;
+    case 'dFicticia': case 'dReal': {
+      const A=analizarDeporte(S.deporte); if(!A) break; const i=+val('dPick'), imp=num(val('dImp'));
+      if(!(imp>0)){ toast('Pon un importe'); break; }
+      const x=A[i];
+      const ap={tipo:act==='dReal'?'real':'ficticia', juego:'Apuesta deportiva', importe:+imp.toFixed(2),
+        desc:(S.deporte.evento||'Evento')+' · '+x.n+' @ '+fmtN(x.mejor,2)+' · prob. '+fmtP(x.p,0),
+        deporte:{salidas:A.map(y=>y.n), probs:A.map(y=>+y.pBase.toFixed(4)), pick:i, cuota:x.mejor, valor:+x.valor.toFixed(4)}};
+      if(registrar(ap)) render(); break; }
+    case 'simular': {
+      const j=val('lJuego'), an=Math.min(50,Math.max(1,num(val('lAnos'))||20)), ap=Math.min(10,Math.max(1,num(val('lAp'))||2));
+      b.textContent='Simulando…'; b.disabled=true;
+      setTimeout(()=>{ S.lab=simular(j,an,ap,J(j).bote); guardar(); render(); },30); break; }
+    case 'gan': case 'per': {
+      const a=S.diario.find(x=>x.id===b.dataset.id); a.estado=act==='gan'?'ganada':'perdida'; a.premio=act==='gan'?(num(val('rp_'+a.id))||0):0; guardar(); render(); break; }
+    case 'resQ': {
+      const a=S.diario.find(x=>x.id===b.dataset.id); const r=val('r_'+a.id).toUpperCase().replace(/[^1X2]/g,'');
+      if(r.length!==14){ toast('Tienen que ser 14 signos (1, X o 2)'); break; }
+      let ac=0; r.split('').forEach((s,j)=>{ const o=SIG.indexOf(s); if(a.quiniela.marcas[j].includes(o)) ac++; anotarAprendizaje('Quiniela', a.quiniela.probs[j], o); });
+      a.premio=num(val('rp_'+a.id))||0; a.estado=a.premio>0?'ganada':'perdida'; a.desc+=' · '+ac+'/14 partidos cubiertos';
+      guardar(); toast(ac+' de 14 partidos cubiertos'); render(); break; }
+    case 'resD': {
+      const a=S.diario.find(x=>x.id===b.dataset.id); const o=+val('r_'+a.id);
+      if(o<0){ a.estado='ganada'; a.premio=a.importe; a.desc+=' · anulada'; }
+      else { anotarAprendizaje('Deportes', a.deporte.probs, o); const ok=o===a.deporte.pick; a.estado=ok?'ganada':'perdida'; a.premio=ok?+(a.importe*a.deporte.cuota).toFixed(2):0; }
+      guardar(); render(); break; }
+    case 'borrar': if(confirm('¿Borrar esta apuesta?')){ S.diario=S.diario.filter(x=>x.id!==b.dataset.id); guardar(); render(); } break;
+    case 'guardarAj': {
+      const L=num(val('aLim')), F=num(val('aFic')), kf=num(val('aKf')), km=num(val('aKm'));
+      if(L>=0) S.ajustes.limiteMes=L; if(F>=0) S.ajustes.saldoFicticioInicial=F;
+      if(kf>0&&kf<=1) S.ajustes.kellyFrac=kf; if(km>0&&km<=100) S.ajustes.kellyMax=km/100;
+      guardar(); toast('Ajustes guardados'); render(); break; }
+    case 'guardarURL': { let u=val('aURL').trim(); if(u && !/^https:\/\//.test(u)){ toast('Tiene que empezar por https://'); break; } if(u && !u.endsWith('/')) u+='/'; S.ajustes.datosURL=u||DATOS_DEF; guardar(); toast('Guardado'); break; }
+    case 'pilotoAct': actualizarPiloto(true); break;
+    case 'verPiloto': vista='piloto'; subP='resumen'; render(); break;
+    case 'expXlsx': exportarXlsx(); break;
+    case 'impXlsx': document.getElementById('fXlsx').click(); break;
+    case 'expApp': exportarApp(); break;
+    case 'impApp': document.getElementById('fApp').click(); break;
+    case 'reset': if(confirm('Se borra TODO (diario, aprendizaje, ajustes). ¿Seguro? Haz antes una copia en Excel.')){ localStorage.setItem(KEY+'_respaldo_borrado', JSON.stringify(S)); S=estadoInicial(); guardar(); render(); } break;
+  }
+}
+
+/* ============ EXCEL E INTERCAMBIO ============ */
+function cargarXLSX(){ return window.XLSX ? Promise.resolve() : new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js'; s.onload=ok; s.onerror=()=>ko(new Error('Sin conexión para cargar Excel')); document.head.appendChild(s); }); }
+function descargar(blob,nombre){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=nombre; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500); }
+async function exportarXlsx(){
+  try{ await cargarXLSX(); }catch(e){ toast(e.message); return; }
+  const wb=XLSX.utils.book_new();
+  const d=S.diario.map(a=>({id:a.id, fecha:fmtF(a.fecha), juego:a.juego, tipo:a.tipo, descripcion:a.desc, importe:a.importe, estado:a.estado, premio:a.premio, detalle:JSON.stringify({quiniela:a.quiniela||null,deporte:a.deporte||null})}));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(d.length?d:[{id:'',fecha:'',juego:'',tipo:'',descripcion:'',importe:'',estado:'',premio:'',detalle:''}]), 'Diario');
+  const ap=S.aprendizaje.map(r=>({id:r.id, fecha:fmtF(r.fecha), juego:r.juego, probabilidades:r.probs.join(';'), resultado:r.outcome}));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(ap.length?ap:[{id:'',fecha:'',juego:'',probabilidades:'',resultado:''}]), 'Aprendizaje');
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet([{clave:'ajustes', valor:JSON.stringify(S.ajustes)},{clave:'quiniela', valor:JSON.stringify(S.quiniela)},{clave:'version', valor:VER}]), 'Ajustes');
+  XLSX.writeFile(wb, 'la_jugada_copia_'+hoy()+'.xlsx'); toast('Copia exportada');
+}
+const isoDe = f => { const m=String(f||'').match(/^(\d{2})\/(\d{2})\/(\d{4})$/); return m? m[3]+'-'+m[2]+'-'+m[1] : String(f||hoy()).slice(0,10); };
+function fusionarDiario(lista){ let n=0; lista.forEach(a=>{ if(!a.id || S.diario.some(x=>x.id===a.id)) return; S.diario.push(a); n++; }); S.diario.sort((a,b)=>b.fecha.localeCompare(a.fecha)); return n; }
+async function importarXlsx(file){
+  if(!file) return; try{ await cargarXLSX(); }catch(e){ toast(e.message); return; }
+  try{
+    localStorage.setItem(KEY+'_respaldo_import', JSON.stringify(S));
+    const wb=XLSX.read(await file.arrayBuffer());
+    const d=XLSX.utils.sheet_to_json(wb.Sheets['Diario']||{}).filter(r=>r.id).map(r=>{ let det={}; try{det=JSON.parse(r.detalle||'{}')}catch(e){} const a={id:String(r.id), fecha:isoDe(r.fecha), juego:r.juego, tipo:r.tipo, desc:r.descripcion||'', importe:+r.importe||0, estado:r.estado||'pendiente', premio:+r.premio||0}; if(det.quiniela) a.quiniela=det.quiniela; if(det.deporte) a.deporte=det.deporte; return a; });
+    const n=fusionarDiario(d);
+    let m=0; XLSX.utils.sheet_to_json(wb.Sheets['Aprendizaje']||{}).filter(r=>r.id).forEach(r=>{ if(S.aprendizaje.some(x=>x.id===String(r.id))) return; S.aprendizaje.push({id:String(r.id), fecha:isoDe(r.fecha), juego:r.juego, probs:String(r.probabilidades).split(';').map(Number), outcome:+r.resultado}); m++; });
+    XLSX.utils.sheet_to_json(wb.Sheets['Ajustes']||{}).forEach(r=>{ try{ if(r.clave==='ajustes') S.ajustes=Object.assign(S.ajustes, JSON.parse(r.valor)); if(r.clave==='quiniela') S.quiniela=Object.assign(nuevaJornada(), JSON.parse(r.valor)); }catch(e){} });
+    guardar(); render(); toast('Importadas '+n+' apuestas y '+m+' pronósticos');
+  }catch(e){ console.error(e); toast('No se pudo leer el Excel'); }
+}
+function exportarApp(){
+  const pkg={app:'la_jugada', version:VER, tipo:'diario', fecha:new Date().toISOString(), datos:{diario:S.diario, aprendizaje:S.aprendizaje}};
+  descargar(new Blob([JSON.stringify(pkg,null,1)],{type:'application/json'}), 'la_jugada_intercambio_'+hoy()+'.json');
+}
+async function importarApp(file){
+  if(!file) return;
+  try{ const pkg=JSON.parse(await file.text());
+    if(!pkg || !pkg.datos){ toast('Archivo no reconocido'); return; }
+    localStorage.setItem(KEY+'_respaldo_import', JSON.stringify(S));
+    const n=fusionarDiario((pkg.datos.diario||[]).filter(a=>a&&a.id&&a.fecha&&typeof a.importe==='number'));
+    let m=0; (pkg.datos.aprendizaje||[]).forEach(r=>{ if(r&&r.id&&Array.isArray(r.probs)&&!S.aprendizaje.some(x=>x.id===r.id)){ S.aprendizaje.push(r); m++; } });
+    guardar(); render(); toast('Recibidas '+n+' apuestas y '+m+' pronósticos de '+String(pkg.app||'otra app'));
+  }catch(e){ toast('No se pudo leer el archivo'); }
+}
+
+/* ============ PILOTO AUTOMÁTICO (lee lo que hace GitHub cada día) ============ */
+const JID = {primitiva:'LAPR', bonoloto:'BONO', euromillones:'EMIL', gordo:'ELGR'};
+const DIAS_SORTEO = {BONO:[0,1,2,3,4,5,6], LAPR:[0,3,5], EMIL:[1,4], ELGR:[6]}; // 0 = lunes
+const NOMBRE_JID = {BONO:'Bonoloto', LAPR:'La Primitiva', EMIL:'Euromillones', ELGR:'El Gordo'};
+const NOMBRE_EST = {azar:'Al azar', fija:'Siempre la misma', fechas:'Fechas (≤ 31)', antipop:'Poco jugada', calientes:'Calientes', frias:'Frías'};
+function isoLocal(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function proximoSorteo(jid){
+  const d=new Date(); if(d.getHours()>=20) d.setDate(d.getDate()+1);
+  for(let i=0;i<8;i++){ const wd=(d.getDay()+6)%7; if(DIAS_SORTEO[jid].includes(wd)) return isoLocal(d); d.setDate(d.getDate()+1); }
+  return isoLocal(d);
+}
+function categoriasSorteo(jid, t, r){
+  const m=t.nums.filter(x=>r.nums.includes(x)).length, out=[];
+  if(jid==='LAPR'||jid==='BONO'){
+    const rein = t.reint!=null && r.reint!=null && t.reint===r.reint;
+    if(m===6) out.push(jid==='LAPR'&&rein?'E':'6'); else if(m===5) out.push(t.nums.includes(r.comp)?'5C':'5'); else if(m>=3) out.push(String(m));
+    if(rein && !out.includes('E')) out.push('R');
+  } else if(jid==='EMIL'){
+    const e=t.extra.filter(x=>r.extra.includes(x)).length, k=m+'+'+e;
+    if(['5+2','5+1','5+0','4+2','4+1','3+2','4+0','2+2','3+1','3+0','1+2','2+1','2+0'].includes(k)) out.push(k);
+  } else if(jid==='ELGR'){
+    const e = (t.extra[0]===r.extra[0])?1:0; if(m>=2) out.push(m+'+'+e); else if(e) out.push('R');
+  }
+  return out;
+}
+function comprobarMisSorteos(){
+  const R=S.piloto&&S.piloto.resultados; if(!R) return 0; let n=0;
+  for(const a of S.diario){
+    if(a.estado!=='pendiente' || !a.sorteo) continue;
+    const r=(R[a.sorteo.jid]||{})[a.sorteo.fecha]; if(!r) continue;
+    const cats=categoriasSorteo(a.sorteo.jid, a.sorteo, r);
+    if(cats.some(k=>!(k in (r.premios||{})))) continue; // premios aún sin publicar
+    a.premio=+cats.reduce((s,k)=>s+(r.premios[k]||0),0).toFixed(2); a.estado=a.premio>0?'ganada':'perdida';
+    a.desc+=' · '+(cats.length?cats.join(', '):'sin premio'); n++;
+  }
+  return n;
+}
+async function actualizarPiloto(manual){
+  const base=S.ajustes.datosURL||DATOS_DEF;
+  if(!manual && S.piloto && Date.now()-S.piloto.leido < 30*60*1000) return;
+  try{
+    const get = async f => { const r=await fetch(base+f+'?t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw new Error(f+' '+r.status); return r.json(); };
+    const [carteras, estado, resultados] = await Promise.all([get('carteras.json'), get('estado.json'), get('resultados.json')]);
+    let aprend=null; try{ aprend=await get('aprendizaje.json'); }catch(e){}
+    S.piloto={leido:Date.now(), carteras, estado, resultados, aprend};
+    const n=comprobarMisSorteos(); guardar();
+    if(manual) toast('Piloto actualizado'+(n?' · '+n+' apuestas tuyas comprobadas':''));
+    else if(n) toast(n+' apuestas tuyas comprobadas solas');
+    if(vista==='piloto'||vista==='hoy') render();
+  }catch(e){ console.warn(e); if(manual) toast('No se pudo leer el piloto: ¿está creado el repositorio?'); }
+}
+const roiDep = c => c.apostado_res ? (c.ganado - c.apostado_res)/c.apostado_res : 0;
+const totalDep = c => c.saldo + (c.apuestas||[]).filter(a=>a.estado==='pendiente').reduce((s,a)=>s+a.importe,0) - c.inicial;
+function tarjetaPilotoHoy(){
+  const P=S.piloto;
+  if(!P) return `<div class="card"><h2>Piloto automático</h2><p class="muted">Aún no hay datos. Cuando montes el repositorio <b>jugada-datos</b> en tu GitHub, el piloto jugará solo cada día y aquí verás cómo va.</p><button class="sec peq" data-act="pilotoAct">Buscar datos ahora</button></div>`;
+  const C=P.carteras||{}, sor=C.carteras||[], F=(C.futbol||{}).carteras||[];
+  const sNet=sor.reduce((s,c)=>s+c.ganado-c.apostado,0), fNet=F.reduce((s,c)=>s+totalDep(c),0);
+  const err=(P.estado&&P.estado.errores)||[];
+  return `<div class="card"><h2>Piloto automático</h2>
+    <p class="muted">Última pasada: ${esc(fmtFH((P.estado||{}).actualizado))}</p>
+    <table><tr><td>Sorteos (${sor.length} carteras)</td><td class="n ${sNet<0?'roj':'ver'}">${fmtE(sNet)}</td></tr>
+    <tr><td>Deportes (${F.filter(c=>c.activa).length} activas)</td><td class="n ${fNet<0?'roj':'ver'}">${fmtE(fNet)}</td></tr></table>
+    ${err.length?`<div class="aviso r">${esc(err[0])}</div>`:''}
+    <button class="sec peq" data-act="verPiloto" style="margin-top:6px">Ver el piloto</button></div>`;
+}
+function fmtFH(iso){ if(!iso) return '—'; return fmtF(iso)+' '+String(iso).slice(11,16); }
+function vPiloto(){
+  const subs=[['resumen','Resumen'],['sorteos','Sorteos'],['deportes','Deportes'],['quiniela','Quiniela'],['aprende','Aprendizaje'],['lab','Laboratorio']];
+  let h=`<div class="sub">${subs.map(([id,t])=>`<button data-subp="${id}" class="${subP===id?'on':''}">${t}</button>`).join('')}</div>`;
+  if(subP==='lab') return h+vLab();
+  const P=S.piloto;
+  if(!P) return h+`<div class="card"><h2>Sin datos del piloto</h2><p>El piloto vive en tu GitHub y juega solo cada día, aunque tengas la app cerrada. Cuando esté montado, aquí verás todo.</p><button data-act="pilotoAct">Buscar datos ahora</button></div>`;
+  const C=P.carteras||{}, E=P.estado||{}, A=P.aprend||{}, F=C.futbol||{carteras:[],quinielas:[]};
+  if(subP==='resumen'){
+    const err=E.errores||[];
+    return h+`<div class="card"><h2>Estado</h2><p>Última pasada: <b>${esc(fmtFH(E.actualizado))}</b> · leído ${esc(new Date(P.leido).toLocaleString('es-ES'))}</p>
+      <table>${Object.entries(E.fuentes||{}).map(([k,v])=>`<tr><td>${esc(NOMBRE_JID[k]||'Fútbol')}</td><td class="n ${v.ok?'ver':'roj'}">${v.ok?'✔ datos al día':'✖ sin datos'}</td></tr>`).join('')}</table>
+      ${err.map(e=>`<div class="aviso r">${esc(e)}</div>`).join('')}
+      <button class="sec peq" data-act="pilotoAct" style="margin-top:6px">Actualizar</button></div>`+tarjetaPilotoHoy().replace('<h2>Piloto automático</h2>','<h2>Dinero ficticio</h2>').replace(/<button[^>]*verPiloto[^>]*>.*?<\/button>/,'');
+  }
+  if(subP==='sorteos'){
+    const sor=C.carteras||[]; const R=P.resultados||{};
+    return h+Object.keys(NOMBRE_JID).map(jid=>{
+      const L=sor.filter(c=>c.juego===jid); if(!L.length) return '';
+      const ult=Object.values(R[jid]||{}).sort((a,b)=>a.fecha<b.fecha?1:-1)[0];
+      return `<div class="card"><h2>${esc(NOMBRE_JID[jid])}</h2>
+      ${ult?`<p class="muted">Último sorteo ${esc(fmtF(ult.fecha))}</p><div class="bolas">${ult.nums.map(n=>`<span class="bola">${n}</span>`).join('')}${(ult.extra||[]).map(n=>`<span class="bola e">${n}</span>`).join('')}</div>`:''}
+      <table><tr><th>Estrategia</th><th class="n">Apuestas</th><th class="n">Apostado</th><th class="n">Neto</th></tr>
+      ${L.slice().sort((a,b)=>(b.ganado-b.apostado)-(a.ganado-a.apostado)).map(c=>`<tr><td>${esc(NOMBRE_EST[c.estrategia]||c.nombre)}</td><td class="n">${c.n}</td><td class="n">${fmtE(c.apostado)}</td><td class="n ${c.ganado-c.apostado<0?'roj':'ver'}">${fmtE(c.ganado-c.apostado)}</td></tr>`).join('')}</table></div>`;
+    }).join('')+`<div class="aviso">En los sorteos no se retira ninguna estrategia: sirven de comparación. Verás que todas pierden más o menos lo mismo, porque es puro azar.</div>`;
+  }
+  if(subP==='deportes'){
+    const act=(F.carteras||[]).filter(c=>c.activa).sort((a,b)=>roiDep(b)-roiDep(a));
+    const ret=(F.carteras||[]).filter(c=>!c.activa).sort((a,b)=>(b.retirada||'').localeCompare(a.retirada||''));
+    const pend=act.flatMap(c=>(c.apuestas||[]).filter(a=>a.estado==='pendiente').map(a=>({...a,est:c.nombre}))).sort((a,b)=>(a.fecha+a.hora).localeCompare(b.fecha+b.hora));
+    const vistos=new Set(); const pendU=pend.filter(a=>{ const k=a.clave+a.signo; if(vistos.has(k)) return false; vistos.add(k); return true; });
+    return h+`<div class="card"><h2>Estrategias activas</h2><p class="muted">Cada una empezó con ${fmtE(1000)} ficticios. Las que pierden se retiran solas cada semana y nace una variante nueva de la mejor, probada antes con la temporada pasada.</p>
+      ${act.map(c=>`<div class="partido"><div class="t"><span>${esc(c.nombre)}</span><span class="${totalDep(c)<0?'roj':'ver'}">${fmtE(totalDep(c))}</span></div>
+      <div class="muted">${c.resueltas} resueltas · acierto ${c.resueltas?fmtP(c.aciertos/c.resueltas,0):'—'} · rentab. ${fmtP(roiDep(c),1)} · temporada pasada ${c.backtest?fmtP(c.backtest.roi,1):'—'} · desde ${esc(fmtF(c.nacida))}</div></div>`).join('')}</div>
+    <div class="card"><h2>Próximas apuestas (${pendU.length})</h2>
+      <table style="font-size:13px"><tr><th>Partido</th><th>Signo</th><th class="n">Cuota</th><th class="n">Valor</th></tr>
+      ${pendU.slice(0,40).map(a=>`<tr><td>${esc(a.partido)}<br><span class="muted">${esc(a.liga)} · ${esc(fmtF(a.fecha))} ${esc(a.hora||'')}</span></td><td>${esc(a.signo)}</td><td class="n">${fmtN(a.cuota,2)}</td><td class="n ver">+${fmtP(a.valor,1)}</td></tr>`).join('')}</table></div>
+    ${ret.length?`<div class="card"><h2>Retiradas</h2>${ret.slice(0,15).map(c=>`<p><b>${esc(c.nombre)}</b><br><span class="muted">${esc(fmtF(c.retirada))}: ${esc(c.motivo||'')} · ${fmtE(totalDep(c))}</span></p>`).join('')}</div>`:''}`;
+  }
+  if(subP==='quiniela'){
+    const Q=(F.quinielas||[]).slice().reverse();
+    if(!Q.length) return h+`<div class="card muted">Todavía no hay Quiniela de práctica: se hace sola cuando salen las cuotas de 14 partidos de Primera y Segunda.</div>`;
+    return h+Q.slice(0,8).map(q=>`<div class="card"><h2>Quiniela de práctica · ${esc(fmtF(q.creada))}</h2>
+      <p class="muted">${q.estado==='pendiente'?'Pendiente de resultados':q.estado==='resuelta'?'Resuelta':'Incompleta (partidos aplazados)'} · probabilidad de 14 del boleto de la app: ${unoEntre(q.p14)}</p>
+      <table class="boleto">${q.partidos.map((m,j)=>`<tr><td>${j+1}. ${esc(m.partido)}</td>${[0,1,2].map(s=>{ const b=q.boletos['La app (8 apuestas)']||Object.values(q.boletos)[0]; return `<td class="s ${b[j].includes(s)?'on':''}">${SIG[s]}</td>`; }).join('')}<td class="s">${q.signos?esc(q.signos[j]):''}</td></tr>`).join('')}</table>
+      ${Object.keys(q.aciertos||{}).length?`<p>${Object.entries(q.aciertos).map(([k,v])=>esc(k)+': <b>'+v+'/14</b>').join(' · ')}</p>`:''}</div>`).join('')+`<p class="muted">Es una quiniela de práctica con partidos de Primera y Segunda, no la jornada oficial. Sirve para medir si el método acierta más que jugar a favoritos.</p>`;
+  }
+  if(subP==='aprende'){
+    return h+`<div class="card"><h2>Lo que ha aprendido solo</h2>
+      <p>Ha estudiado <b>${fmtN(A.partidos||0)}</b> partidos ya jugados.</p>
+      <p>Factor de corrección α = <b>${fmtN(A.alfa||1,2)}</b> ${A.alfa<0.98?'(las cuotas exageran al favorito)':A.alfa>1.02?'(las cuotas se quedan cortas con el favorito: el favorito gana más de lo que dicen)':'(las cuotas están bien calibradas)'}</p>
+      ${A.log_loss_cuotas?`<p class="muted">Error de las cuotas ${fmtN(A.log_loss_cuotas,4)} → corregido ${fmtN(A.log_loss_corregido,4)} (más bajo es mejor)</p>`:''}
+      <h3>Por liga</h3><table>${Object.entries(A.alfa_liga||{}).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">${fmtN(v,2)}</td></tr>`).join('')}</table>
+      <h3>¿Dicen la verdad las cuotas?</h3><table><tr><th>Cuando dicen</th><th class="n">Casos</th><th class="n">Media</th><th class="n">Pasó</th></tr>
+      ${(A.tramos||[]).map(t=>`<tr><td>${esc(t.tramo)}</td><td class="n">${fmtN(t.casos)}</td><td class="n">${fmtP(t.dicen,0)}</td><td class="n">${fmtP(t.pasa,0)}</td></tr>`).join('')}</table>
+      <p class="muted">Las pantallas de Quiniela y Deportes usan esta corrección mientras tú no tengas 30 pronósticos propios.</p></div>`;
+  }
+  return h;
+}
+
+/* ============ ARRANQUE ============ */
+(function(){
+  const ico='data:image/svg+xml,'+encodeURIComponent(MARCA_SVG);
+  document.getElementById('favicon').href=ico;
+  const man={name:'La Jugada',short_name:'La Jugada',start_url:location.href.split('#')[0],display:'standalone',background_color:'#f3eee3',theme_color:'#1b2733',icons:[{src:ico,sizes:'any',type:'image/svg+xml'}]};
+  try{ document.getElementById('manifest').href=URL.createObjectURL(new Blob([JSON.stringify(man)],{type:'application/manifest+json'})); }catch(e){}
+  cargar(); render();
+  actualizarPiloto(false);
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden) actualizarPiloto(false); });
+})();
+</script>
+</body>
+</html>
