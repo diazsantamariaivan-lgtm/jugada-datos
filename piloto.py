@@ -10,7 +10,7 @@ Todo es dinero ficticio: no compra nada de verdad.
 import json, os, re, random, secrets, sys, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 
-VERSION = '1.2.0'
+VERSION = '1.3.0'
 CAPITAL = 1000.0
 TZ = ZoneInfo('Europe/Madrid')
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -46,11 +46,11 @@ def escribir(nombre, obj):
     os.replace(tmp, os.path.join(DATA, nombre))
 
 # ---------------- resultados ----------------
-def descargar(jid, desde, hasta):
+def descargar(jid, desde, hasta, celebrados=True):
     if os.environ.get('JUGADA_MOCK'):  # solo para pruebas
         with open(os.environ['JUGADA_MOCK'], encoding='utf-8') as f:
-            return json.load(f).get(jid, [])
-    q = urllib.parse.urlencode({'game_id': jid, 'celebrados': 'true',
+            return json.load(f).get(jid if celebrados else jid + '_futuros', [])
+    q = urllib.parse.urlencode({'game_id': jid, 'celebrados': 'true' if celebrados else 'false',
                                 'fechaInicioInclusiva': desde.strftime('%Y%m%d'),
                                 'fechaFinInclusiva': hasta.strftime('%Y%m%d')})
     req = urllib.request.Request(URL + '?' + q, headers={
@@ -238,11 +238,14 @@ def main():
             resultados[jid] = dict(sorted(resultados[jid].items())[-150:])
 
     # 1b. Lotería Nacional (jueves, sábados, Navidad, El Niño...): se guarda tal cual llega para preparar la comprobación de décimos
+    ln, ln_fut = [], []
     try:
         ln = descargar('LNAC', hoy - dt.timedelta(days=40), hoy)
-        os.makedirs(os.path.join(DATA, 'muestras'), exist_ok=True)
-        escribir('muestras/LNAC.json', ln)
-        estado['fuentes']['LNAC'] = {'ok': True, 'recibidos': len(ln)}
+        try:
+            ln_fut = descargar('LNAC', hoy, hoy + dt.timedelta(days=20), celebrados=False)
+        except Exception:
+            ln_fut = []
+        estado['fuentes']['LNAC'] = {'ok': True, 'recibidos': len(ln), 'proximos': len(ln_fut)}
     except Exception as e:
         estado['fuentes']['LNAC'] = {'ok': False}
         estado['errores'].append(f'LNAC: no se pudieron bajar resultados ({type(e).__name__}: {e})')
@@ -308,6 +311,13 @@ def main():
 
     carteras['version'] = VERSION
     carteras['actualizado'] = estado['actualizado']
+
+    # 3b. Lotería Nacional: décimos ficticios
+    try:
+        import nacional
+        resumen += nacional.ejecutar(hoy, ln, ln_fut, carteras, resultados)
+    except Exception as e:
+        estado['errores'].append(f'Nacional: {type(e).__name__}: {e}')
 
     # 4. fútbol: apuestas deportivas y Quiniela de práctica que aprenden solas
     try:

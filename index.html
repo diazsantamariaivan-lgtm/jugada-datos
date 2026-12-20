@@ -77,7 +77,7 @@ nav button.on{color:#fff;box-shadow:inset 0 3px 0 var(--naranja)}
 </head>
 <body>
 <header>
-  <svg viewBox="0 0 100 140" aria-hidden="true"><path d="M10,12 H64 L90,38 V128 H10 Z" fill="#fff"/><path d="M64,12 V38 H90 Z" fill="#e8730c"/><path d="M24,62H76M24,82H76M24,102H62" stroke="#1b2733" stroke-width="7"/></svg>
+  <img id="logo" alt="" width="34" height="34" style="border-radius:8px;flex:none">
   <div><h1>La Jugada</h1><small>Loterías y apuestas, con cabeza</small></div>
   <div class="sp"></div>
   <span class="pill" id="pillSaldo"></span>
@@ -89,7 +89,8 @@ nav button.on{color:#fff;box-shadow:inset 0 3px 0 var(--naranja)}
 <script>
 "use strict";
 /* ============ CONSTANTES ============ */
-const VER = '1.2.2';
+const VER = '1.3.0';
+const ICONO_APP = 'data:image/png;base64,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';
 const DATOS_DEF = 'https://raw.githubusercontent.com/diazsantamariaivan-lgtm/jugada-datos/main/data/';
 const KEY = 'lajugada_v1';
 const MARCA_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140"><rect width="100" height="140" fill="#1b2733"/><path d="M10,12 H64 L90,38 V128 H10 Z" fill="#fff"/><path d="M64,12 V38 H90 Z" fill="#e8730c"/><path d="M24,62H76M24,82H76M24,102H62" stroke="#1b2733" stroke-width="7"/></svg>';
@@ -114,6 +115,7 @@ function estadoInicial(){
     ajustes: {limiteMes:20, saldoFicticioInicial:500, kellyFrac:0.25, kellyMax:0.05, juegos:{}, datosURL:DATOS_DEF},
     piloto: null,       // copia de lo que hace el piloto automático en GitHub
     diario: [],          // apuestas (reales y ficticias)
+    decimos: [],         // décimos de Lotería Nacional
     aprendizaje: [],     // {id,fecha,juego,probs[],outcome}
     quiniela: nuevaJornada(),
     deporte: {evento:'', salidas:[{n:'1',c:''},{n:'X',c:''},{n:'2',c:''}], importe:10},
@@ -312,7 +314,7 @@ function vSorteos(){
   const g=J(subSorteo);
   let h=`<div class="sub">${ids.map(id=>`<button data-sub="${id}" class="${id===subSorteo?'on':''}">${esc(JUEGOS[id].n)}</button>`).join('')}</div>`;
   if(g.decimo){
-    return h+`<div class="card"><h2>Lotería Nacional</h2>
+    return h+vDecimos()+`<div class="card"><h2>Lotería Nacional</h2>
       <p>Aquí <b>el número que elijas no cambia nada</b>: los premios son fijos por décimo y no se reparten entre acertantes. Da igual que sea un 13, una fecha o el número de la administración de moda.</p>
       <p>Destina el <b>70 %</b> a premios: de cada 6 € de un décimo de sábado, unos 4,20 € vuelven de media. Es el juego que menos pierde por euro.</p>
       <div class="row"><div><label>Precio del décimo (€)</label><input id="lnPrecio" class="n" value="${fmtN(g.precio,2)}"></div><div><label>Nº de décimos</label><input id="lnN" class="n" value="1"></div></div>
@@ -704,6 +706,19 @@ function accion(act,b){
       if(L>=0) S.ajustes.limiteMes=L; if(F>=0) S.ajustes.saldoFicticioInicial=F;
       if(kf>0&&kf<=1) S.ajustes.kellyFrac=kf; if(km>0&&km<=100) S.ajustes.kellyMax=km/100;
       guardar(); toast('Ajustes guardados'); render(); break; }
+    case 'dcAdd': {
+      const num=val('dcNum').replace(/\D/g,''); if(!num || num.length>5){ toast('Pon un número de hasta 5 cifras'); break; }
+      let fecha, precio; const sel=document.getElementById('dcSorteo');
+      if(sel){ [fecha,precio]=sel.value.split('|'); precio=+precio; } else { fecha=val('dcFecha'); precio=num2(val('dcPrecio')); }
+      if(!fecha){ toast('Elige el sorteo'); break; }
+      const cant=Math.max(1,Math.round(num2(val('dcCant'))||1)), parte=Math.min(100,Math.max(0.01,num2(val('dcParte'))||100));
+      const d={id:uid(), numero:num.padStart(5,'0'), fecha, cant, parte, nota:val('dcNota').trim(), estado:'pendiente', premio:0};
+      // también al diario como gasto real, si es para ti
+      const imp=+(precio*cant*parte/100).toFixed(2);
+      if(imp>0 && confirm('¿Lo apunto también en tu gasto real ('+fmtE(imp)+')?')){ const ap={tipo:'real', juego:'Lotería Nacional', importe:imp, desc:d.numero+' · '+fmtF(fecha), fecha:hoy()}; if(registrar(ap)) d.diarioId=ap.id; }
+      d.cant=cant; S.decimos=S.decimos||[]; S.decimos.push(d);
+      const n=comprobarDecimos(); guardar(); render(); toast(n?'Décimo guardado y comprobado':'Décimo guardado'); break; }
+    case 'dcDel': if(confirm('¿Borrar este décimo?')){ S.decimos=(S.decimos||[]).filter(x=>x.id!==b.dataset.id); guardar(); render(); } break;
     case 'guardarURL': { let u=val('aURL').trim(); if(u && !/^https:\/\//.test(u)){ toast('Tiene que empezar por https://'); break; } if(u && !u.endsWith('/')) u+='/'; S.ajustes.datosURL=u||DATOS_DEF; guardar(); toast('Guardado'); break; }
     case 'pilotoAct': actualizarPiloto(true); break;
     case 'verPiloto': vista='piloto'; subP='resumen'; render(); break;
@@ -725,6 +740,8 @@ async function exportarXlsx(){
   XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(d.length?d:[{id:'',fecha:'',juego:'',tipo:'',descripcion:'',importe:'',estado:'',premio:'',detalle:''}]), 'Diario');
   const ap=S.aprendizaje.map(r=>({id:r.id, fecha:fmtF(r.fecha), juego:r.juego, probabilidades:r.probs.join(';'), resultado:r.outcome}));
   XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(ap.length?ap:[{id:'',fecha:'',juego:'',probabilidades:'',resultado:''}]), 'Aprendizaje');
+  const dc=(S.decimos||[]).map(d=>({id:d.id, numero:d.numero, fecha:fmtF(d.fecha), decimos:d.cant, parte:d.parte, nota:d.nota||'', estado:d.estado, premio:d.premio||0}));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(dc.length?dc:[{id:'',numero:'',fecha:'',decimos:'',parte:'',nota:'',estado:'',premio:''}]), 'Decimos');
   XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet([{clave:'ajustes', valor:JSON.stringify(S.ajustes)},{clave:'quiniela', valor:JSON.stringify(S.quiniela)},{clave:'version', valor:VER}]), 'Ajustes');
   XLSX.writeFile(wb, 'la_jugada_copia_'+hoy()+'.xlsx'); toast('Copia exportada');
 }
@@ -738,6 +755,7 @@ async function importarXlsx(file){
     const d=XLSX.utils.sheet_to_json(wb.Sheets['Diario']||{}).filter(r=>r.id).map(r=>{ let det={}; try{det=JSON.parse(r.detalle||'{}')}catch(e){} const a={id:String(r.id), fecha:isoDe(r.fecha), juego:r.juego, tipo:r.tipo, desc:r.descripcion||'', importe:+r.importe||0, estado:r.estado||'pendiente', premio:+r.premio||0}; if(det.quiniela) a.quiniela=det.quiniela; if(det.deporte) a.deporte=det.deporte; return a; });
     const n=fusionarDiario(d);
     let m=0; XLSX.utils.sheet_to_json(wb.Sheets['Aprendizaje']||{}).filter(r=>r.id).forEach(r=>{ if(S.aprendizaje.some(x=>x.id===String(r.id))) return; S.aprendizaje.push({id:String(r.id), fecha:isoDe(r.fecha), juego:r.juego, probs:String(r.probabilidades).split(';').map(Number), outcome:+r.resultado}); m++; });
+    S.decimos=S.decimos||[]; XLSX.utils.sheet_to_json(wb.Sheets['Decimos']||{}).filter(r=>r.id&&r.numero).forEach(r=>{ if(S.decimos.some(x=>x.id===String(r.id))) return; S.decimos.push({id:String(r.id), numero:String(r.numero).padStart(5,'0'), fecha:isoDe(r.fecha), cant:+r.decimos||1, parte:+r.parte||100, nota:r.nota||'', estado:r.estado||'pendiente', premio:+r.premio||0}); });
     XLSX.utils.sheet_to_json(wb.Sheets['Ajustes']||{}).forEach(r=>{ try{ if(r.clave==='ajustes') S.ajustes=Object.assign(S.ajustes, JSON.parse(r.valor)); if(r.clave==='quiniela') S.quiniela=Object.assign(nuevaJornada(), JSON.parse(r.valor)); }catch(e){} });
     guardar(); render(); toast('Importadas '+n+' apuestas y '+m+' pronósticos');
   }catch(e){ console.error(e); toast('No se pudo leer el Excel'); }
@@ -802,7 +820,7 @@ async function actualizarPiloto(manual){
     const [carteras, estado, resultados] = await Promise.all([get('carteras.json'), get('estado.json'), get('resultados.json')]);
     let aprend=null, pred=null; try{ aprend=await get('aprendizaje.json'); }catch(e){} try{ pred=await get('predicciones.json'); }catch(e){}
     S.piloto={leido:Date.now(), carteras, estado, resultados, aprend, pred};
-    const n=comprobarMisSorteos(); guardar();
+    const n=comprobarMisSorteos()+comprobarDecimos(); guardar();
     if(manual) toast('Piloto actualizado'+(n?' · '+n+' apuestas tuyas comprobadas':''));
     else if(n) toast(n+' apuestas tuyas comprobadas solas');
     if(vista==='piloto'||vista==='hoy') render();
@@ -908,6 +926,69 @@ function vPiloto(){
   return h;
 }
 
+/* ============ LOTERÍA NACIONAL: MIS DÉCIMOS ============ */
+const num2 = v => num(v);
+function premioDecimo(num, r){
+  num=String(num).padStart(5,'0'); let total=0; const por=[]; const suma=(e,t)=>{ if(e>0){ total+=e; por.push(t+': '+fmtE(e)); } };
+  const mayores=[['1er premio',r.primero]].concat(r.segundo?[['2º premio',r.segundo]]:[], (r.terceros||[]).map(x=>['3er premio',x]), (r.cuartos||[]).map(x=>['4º premio',x]), (r.quintos||[]).map(x=>['5º premio',x]), (r.cinco||[]).map(x=>['Pedrea',x]));
+  let exacto=false; for(const [t,x] of mayores){ if(x && x.n===num){ suma(x.e,t); exacto=true; } }
+  if(r.navidad){
+    const n=+num, vec=x=>[(+x-1+100000)%100000,(+x+1)%100000].includes(n);
+    [['Aproximación al 1º',r.primero,2000],['Aproximación al 2º',r.segundo,1250]].concat((r.terceros||[]).slice(0,1).map(x=>['Aproximación al 3º',x,960])).forEach(([t,x,e])=>{ if(x&&vec(x.n)) suma(e,t); });
+    const nC=1+(r.segundo?1:0)+(r.terceros||[]).length; const nCen=nC+(r.cuartos||[]).length;
+    mayores.slice(0,nCen).forEach(([t,x])=>{ if(x&&x.n!==num&&x.n.slice(0,3)===num.slice(0,3)) suma(100,'Centena del '+t); });
+    mayores.slice(0,nC).forEach(([t,x])=>{ if(x&&x.n!==num&&x.n.slice(-2)===num.slice(-2)) suma(100,'Dos últimas cifras del '+t); });
+    if(!exacto && num.slice(-1)===r.primero.n.slice(-1) && num.slice(-2)!==r.primero.n.slice(-2)) suma(r.precio||20,'Reintegro');
+  } else {
+    [['cuatro','Terminación 4 cifras'],['tres','Terminación 3 cifras'],['dos','Terminación 2 cifras']].forEach(([k,t])=>(r[k]||[]).forEach(x=>{ if(num.endsWith(x.n)) suma(x.e,t); }));
+    if(!exacto){ const x=(r.reint||[]).find(x=>num.endsWith(x.n)); if(x) suma(x.e,'Reintegro'); }
+  }
+  return {e:Math.round(total*100)/100, por};
+}
+function netoHacienda(e){ return e>40000 ? e-(e-40000)*0.20 : e; }  // premios de más de 40.000 € por décimo: 20 % de lo que pasa
+function sorteosNacional(){
+  const P=S.piloto&&S.piloto.resultados||{}; const prox=(P.LNAC_proximos||[]);
+  const pas=Object.values(P.LNAC||{}).sort((a,b)=>b.fecha.localeCompare(a.fecha)).slice(0,10);
+  return {prox, pas};
+}
+function comprobarDecimos(){
+  const R=(S.piloto&&S.piloto.resultados||{}).LNAC||{}; let n=0;
+  for(const d of (S.decimos||[])){
+    if(d.estado!=='pendiente') continue; const r=R[d.fecha]; if(!r) continue;
+    const p=premioDecimo(d.numero, r); const frac=(+d.parte||100)/100*(+d.cant||1);
+    d.premioDecimo=p.e; d.premio=Math.round(p.e*frac*100)/100; d.neto=Math.round(netoHacienda(p.e)*frac*100)/100; d.detalle=p.por; d.lista=r.lista; d.estado='comprobado'; n++;
+    if(d.diarioId){ const a=S.diario.find(x=>x.id===d.diarioId); if(a&&a.estado==='pendiente'){ a.premio=d.neto; a.estado=d.neto>0?'ganada':'perdida'; } }
+  }
+  return n;
+}
+function vDecimos(){
+  S.decimos=S.decimos||[]; const {prox,pas}=sorteosNacional();
+  const opts=prox.map(x=>`<option value="${esc(x.fecha)}|${x.precio}">${esc(fmtF(x.fecha))} · ${esc(x.nombre)} · ${fmtE(x.precio)}</option>`).join('')+pas.map(x=>`<option value="${esc(x.fecha)}|${x.precio}">${esc(fmtF(x.fecha))} · ${esc(x.nombre)} (ya celebrado)</option>`).join('');
+  const L=S.decimos.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));
+  return `<div class="card"><h2>Mis décimos</h2>
+    <p class="muted">Apunta tus décimos y se comprueban solos en cuanto salgan los resultados, también Navidad y El Niño.</p>
+    ${opts?`<label>Sorteo</label><select id="dcSorteo">${opts}</select>`:`<div class="row"><div><label>Fecha del sorteo</label><input id="dcFecha" type="date"></div><div><label>Precio del décimo (€)</label><input id="dcPrecio" class="n" value="20"></div></div>`}
+    <div class="row" style="margin-top:6px"><div><label>Número</label><input id="dcNum" class="n" inputmode="numeric" maxlength="5" placeholder="00000"></div>
+    <div><label>Cuántos décimos</label><input id="dcCant" class="n" value="1" inputmode="numeric"></div>
+    <div><label>Tu parte (%)</label><input id="dcParte" class="n" value="100" inputmode="decimal"></div></div>
+    <label style="margin-top:6px">Nota (opcional)</label><input id="dcNota" placeholder="Del trabajo, de la peña…">
+    <div class="row" style="margin-top:8px"><button data-act="dcAdd">Guardar décimo</button><button class="sec" data-act="pilotoAct">Comprobar ahora</button></div>
+  </div>
+  ${L.length?`<div class="card"><h2>Tus décimos</h2>${L.map(d=>`<div class="partido"><div class="t"><span style="font-family:var(--mono);font-size:18px">${esc(d.numero)}</span><span class="${d.estado==='pendiente'?'':d.premio>0?'ver':'muted'}">${d.estado==='pendiente'?'Pendiente':d.premio>0?fmtE(d.premio):'Sin premio'}</span></div>
+    <div class="muted">${esc(fmtF(d.fecha))} · ${d.cant} déc. · tu parte ${fmtN(d.parte,0)} %${d.nota?' · '+esc(d.nota):''}</div>
+    ${d.detalle&&d.detalle.length?`<div class="muted">${d.detalle.map(esc).join(' · ')} (por décimo)</div>`:''}
+    ${d.premio>0&&d.neto!==d.premio?`<div class="muted">Después de Hacienda: <b>${fmtE(d.neto)}</b></div>`:''}
+    ${d.estado!=='pendiente'&&d.lista?`<a href="${esc(d.lista)}" target="_blank" rel="noopener" class="muted">Confirmar en la lista oficial</a>`:''}
+    <button class="sec peq" data-act="dcDel" data-id="${esc(d.id)}" style="margin-top:4px">Borrar</button></div>`).join('')}
+    <p class="muted">Importe = premio por décimo × décimos × tu parte. Es una comprobación automática: antes de cobrar, confírmalo siempre en la lista oficial o en la administración. El premio especial (serie y fracción) no se comprueba.</p></div>`:''}
+  ${tarjetaNacionalPiloto()}`;
+}
+function tarjetaNacionalPiloto(){
+  const C=(S.piloto&&S.piloto.carteras||{}).nacional||[]; if(!C.length) return '';
+  return `<div class="card"><h2>Décimos del piloto</h2><p class="muted">El piloto juega solo un décimo ficticio en cada sorteo, también Navidad y El Niño.</p>
+    <table>${C.map(c=>`<tr><td>${esc(c.nombre)}${c.fijo?' ('+esc(c.fijo)+')':''}</td><td class="n">${fmtE(c.apostado)}</td><td class="n ${c.ganado-c.apostado<0?'roj':'ver'}">${fmtE(c.ganado-c.apostado)}</td></tr>`).join('')}</table></div>`;
+}
+
 /* ============ ACTUALIZACIÓN AUTOMÁTICA ============ */
 async function comprobarVersion(){
   try{
@@ -920,7 +1001,7 @@ document.addEventListener('visibilitychange',()=>{ if(!document.hidden && locati
 
 /* ============ ARRANQUE ============ */
 (function(){
-  const ico='data:image/svg+xml,'+encodeURIComponent(MARCA_SVG);
+  const ico=ICONO_APP; document.getElementById('logo').src=ICONO_APP;
   document.getElementById('favicon').href=ico;
   const man={name:'La Jugada',short_name:'La Jugada',start_url:location.href.split('#')[0],display:'standalone',background_color:'#f3eee3',theme_color:'#1b2733',icons:[{src:ico,sizes:'any',type:'image/svg+xml'}]};
   const enWeb = location.protocol==='https:';

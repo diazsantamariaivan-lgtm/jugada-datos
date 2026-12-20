@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
   push:                     # arranca solo cuando se sube una mejora del programa
     branches: [main]
-    paths: ['piloto.py', 'futbol.py', 'modelo.py', '.github/workflows/piloto.yml']
+    paths: ['piloto.py', 'futbol.py', 'modelo.py', 'nacional.py', '.github/workflows/piloto.yml']
 permissions:
   contents: write
 concurrency:
