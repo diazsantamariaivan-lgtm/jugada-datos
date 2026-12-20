@@ -10,7 +10,7 @@ Todo es dinero ficticio: no compra nada de verdad.
 import json, os, re, random, secrets, sys, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 
-VERSION = '1.5.0'
+VERSION = '1.6.0'
 CAPITAL = 1000.0
 TZ = ZoneInfo('Europe/Madrid')
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -386,7 +386,15 @@ def main():
             except Exception:
                 jq[g] = []
         pr = leer('predicciones.json', {})
-        escribir('quiniela.json', quiniela.preparar(jq['LAQU'], jq['QGOL'], pr.get('partidos', []) + pr.get('recientes', []), ahora))
+        qj = quiniela.preparar(jq['LAQU'], jq['QGOL'], pr.get('partidos', []) + pr.get('recientes', []), ahora)
+        try:  # jornadas ya jugadas, con los premios oficiales, para comprobar las quinielas
+            hechas = descargar('LAQU', hoy - dt.timedelta(days=35), hoy)
+            if hechas:
+                escribir('muestras/LAQU.json', hechas[:2])
+            qj['resultados'] = quiniela.resultados(hechas)
+        except Exception as e:
+            estado['errores'].append(f'Quiniela (resultados): {type(e).__name__}: {e}')
+        escribir('quiniela.json', qj)
     except Exception as e:
         import traceback; traceback.print_exc()
         estado['errores'].append(f'Quiniela: {type(e).__name__}: {e}')

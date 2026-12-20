@@ -137,3 +137,40 @@ def preparar(laqu, qgol, preds, ahora):
                           'resultado': p.get('signo') if p.get('signo') not in (None, 'None') else None})
         out['quinigol'] = {'jornada': Q.get('jornada'), 'fecha': str(Q.get('fecha_sorteo', ''))[:10], 'bote': Q.get('premio_bote'), 'partidos': filas}
     return out
+
+def _num(x):
+    s = str(x or '').replace('€', '').strip()
+    if ',' in s and '.' in s:
+        s = s.replace('.', '').replace(',', '.')
+    else:
+        s = s.replace(',', '.')
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+def resultados(laqu):
+    """Jornadas ya jugadas: signos oficiales de los 14 partidos, pleno al 15 y premio de cada categoría."""
+    out = {}
+    for J in laqu or []:
+        P = sorted(J.get('partidos') or [], key=lambda x: int(x.get('posicion', 0)))
+        signos = [str(p.get('signo') or '').strip().upper() for p in P if int(p.get('posicion', 0)) <= 14]
+        if len(signos) != 14 or any(s not in SIG for s in signos):
+            continue
+        p15 = next((p for p in P if int(p.get('posicion', 0)) == 15), None)
+        pleno = re.sub(r'\s+', '', str(p15.get('signo') or '')).upper() if p15 else ''
+        premios = {}
+        for e in J.get('escrutinio') or []:
+            t = str(e.get('tipo') or '').lower(); v = _num(e.get('premio'))
+            if v is None:
+                continue
+            if 'pleno' in t or '15' in t:
+                premios['15'] = v
+            else:
+                m = re.search(r'(1[0-4])', t)
+                if m:
+                    premios[m.group(1)] = v
+        out[str(J.get('jornada'))] = {'jornada': str(J.get('jornada')), 'temporada': J.get('temporada'),
+                                      'fecha': str(J.get('fecha_sorteo', ''))[:10], 'signos': ''.join(signos),
+                                      'pleno': pleno, 'premios': premios, 'escrutinio_ok': bool(premios)}
+    return out
