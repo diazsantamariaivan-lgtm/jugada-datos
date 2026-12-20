@@ -4,6 +4,9 @@ on:
     - cron: '47 22 * * *'   # cada noche (~23:47 en invierno, ~00:47 en verano): resultados y apuestas de mañana
     - cron: '13 9 * * *'    # cada mañana: premios que se publicaron tarde y apuestas de hoy
   workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
+  push:                     # arranca solo cuando se sube una mejora del programa
+    branches: [main]
+    paths: ['piloto.py', 'futbol.py', 'modelo.py', '.github/workflows/piloto.yml']
 permissions:
   contents: write
 concurrency:
