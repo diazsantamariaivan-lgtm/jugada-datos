@@ -1,0 +1,5597 @@
+[
+ {
+  "fecha_sorteo": "2026-12-17 21:00:00",
+  "dia_semana": "jueves",
+  "id_sorteo": "1331909101",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DEL JUEVES",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "101",
+  "premio_bote": "0",
+  "cdc": "13319",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 300000,
+  "apertura": "2026-12-04 00:00:00",
+  "cierre": "2026-12-17 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "J",
+  "tipoSorteoGeneral": "J",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "12714",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 3000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "05444",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 600300,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "2422",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "2802",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "9309",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "9404",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "015",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "062",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "164",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "412",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "425",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "487",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "673",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "02",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "08",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "15",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "27",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "38",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "50",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "59",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "69",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "71",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "0",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "4",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "9",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S101.pdf",
+  "modelDraw": 88,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "30000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 12714
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "6003",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 5444
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "3",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 13,
+    "ordenCategoria": 14,
+    "resultado": 4
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DEL JUEVES del 17 de diciembre de 2026",
+     "urlContenido": null
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DEL JUEVES del 17 de diciembre de 2026",
+     "urlContenido": null
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 17 de diciembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-17-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 101 del 17/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL JUEVES 17 DE DICIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 101 del 17/12/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_JUEVES_17_12_26.pdf"
+    },
+    {
+     "tituloRelacion": "20261217 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 17/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S101.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s101_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 3.0
+ },
+ {
+  "fecha_sorteo": "2026-12-12 13:00:00",
+  "dia_semana": "sábado",
+  "id_sorteo": "1331409100",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DE LOTERÍA NACIONAL",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "100",
+  "premio_bote": "0",
+  "cdc": "13314",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 600000,
+  "apertura": "2026-11-29 00:00:00",
+  "cierre": "2026-12-12 12:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "X",
+  "tipoSorteoGeneral": "S",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "79584",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 6000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "75841",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 1200000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "4308",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "5406",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "6077",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "7060",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "068",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "140",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "152",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "179",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "284",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "371",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "603",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "794",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "840",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "926",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "17",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "19",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "23",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "30",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "38",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "47",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "72",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "72",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "89",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "2",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "4",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "9",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S100.pdf",
+  "modelDraw": 102,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "60000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 79584
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "12000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 75841
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "6",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 12,
+    "ordenCategoria": 13,
+    "resultado": 4
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 12 de diciembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-12-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 12 de diciembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-12-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 12 de diciembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-12-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 100 del 12/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL SABADO 12 DE DICIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 100 del 12/12/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_SABADO_12_12_26.pdf"
+    },
+    {
+     "tituloRelacion": "20261212 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 12/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S100.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s100_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 6.0
+ },
+ {
+  "fecha_sorteo": "2026-12-10 21:00:00",
+  "dia_semana": "jueves",
+  "id_sorteo": "1331209099",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DEL JUEVES",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "99",
+  "premio_bote": "0",
+  "cdc": "13312",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 300000,
+  "apertura": "2026-11-27 00:00:00",
+  "cierre": "2026-12-10 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "J",
+  "tipoSorteoGeneral": "J",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "88050",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 3000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "18952",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 600300,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "1154",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "5371",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8123",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8246",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "008",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "065",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "271",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "286",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "522",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "665",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "704",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "26",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "39",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "39",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "48",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "53",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "56",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "59",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "62",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "68",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "0",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "2",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "8",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S099.pdf",
+  "modelDraw": 88,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "30000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 88050
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "6003",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 18952
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "3",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 13,
+    "ordenCategoria": 14,
+    "resultado": 0
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 10 de diciembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-10-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DEL JUEVES del 10 de diciembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-del-jueves-del-10-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DEL JUEVES del 10 de diciembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-del-jueves-del-10-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 99 del 10/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL JUEVES 10 DE DICIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": "20261210 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 10/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S099.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 99 del 10/12/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_JUEVES_10_12_26.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s99_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 3.0
+ },
+ {
+  "fecha_sorteo": "2026-12-06 21:00:00",
+  "dia_semana": "domingo",
+  "id_sorteo": "1330809098",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO EXTRAORDINARIO \r\n\"DÍA DE LA CONSTITUCIÓN\"    ",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "98",
+  "premio_bote": "0",
+  "cdc": "13308",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": 15000000,
+  "primer_premio": 1300000,
+  "apertura": "2026-11-22 00:00:00",
+  "cierre": "2026-12-06 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "S",
+  "tipoSorteoGeneral": "S",
+  "premioEspecial": {
+   "numero": "46448",
+   "fraccion": 9,
+   "serie": 3,
+   "premio": 1500000000,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "fila": 12,
+   "orden": 1,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "46448",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 13000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "02323",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 3,
+   "prize": 2500000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "0589",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 37500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "2089",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 37500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "3813",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 37500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8513",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 37500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "9373",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 37500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "211",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "299",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "437",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "513",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "527",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "543",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "652",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "704",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "716",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "774",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "822",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "835",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "860",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "896",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "990",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "41",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "90",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "1",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 14,
+    "prize": 1500,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "8",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 14,
+    "prize": 1500,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "9",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 14,
+    "prize": 1500,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S098.pdf",
+  "modelDraw": 82,
+  "escrutinio": [
+   {
+    "tipo": "Premio Especial",
+    "categoria": 1,
+    "premio": "15000000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "Premio Especial",
+     "ca": "Premi Especial",
+     "en": "Special Prize",
+     "eu": "Sari Berezia",
+     "gl": "Premio Especial",
+     "va": "Premi Especial"
+    },
+    "categoriaLinea": 12,
+    "ordenCategoria": 1,
+    "resultado": 46448
+   },
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "130000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 46448
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "25000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 3,
+    "resultado": 2323
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "15",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 12,
+    "ordenCategoria": 14,
+    "resultado": 8
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO EXTRAORDINARIO \r\n\"DÍA DE LA CONSTITUCIÓN\"     del 06 de diciembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-extraordinario-dia-de-la-constitucion-del-06-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO EXTRAORDINARIO \r\n\"DÍA DE LA CONSTITUCIÓN\"     del 06 de diciembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-extraordinario-dia-de-la-constitucion-del-06-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 06 de diciembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-06-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": "20261206 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 06/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S098.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 98 del 06/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL DOMINGO 6 DE DICIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 98 del 06/12/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_DOMINGO_06_12_26.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s98_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 15.0
+ },
+ {
+  "fecha_sorteo": "2026-12-03 21:00:00",
+  "dia_semana": "jueves",
+  "id_sorteo": "1330509097",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DEL JUEVES",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "97",
+  "premio_bote": "0",
+  "cdc": "13305",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 300000,
+  "apertura": "2026-11-20 00:00:00",
+  "cierre": "2026-12-03 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "J",
+  "tipoSorteoGeneral": "J",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "53683",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 3000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "02746",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 600300,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "0693",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "7300",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8216",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8569",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "117",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "249",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "491",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "544",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "559",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "606",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "969",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "00",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "02",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "05",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "07",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "10",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "38",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "45",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "53",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "59",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "3",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "5",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "6",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S097.pdf",
+  "modelDraw": 88,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "30000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 53683
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "6003",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 2746
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "3",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 13,
+    "ordenCategoria": 14,
+    "resultado": 3
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 03 de diciembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-03-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DEL JUEVES del 03 de diciembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-del-jueves-del-03-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DEL JUEVES del 03 de diciembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-del-jueves-del-03-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 97 del 03/12/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_JUEVES_03_12_26.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 97 del 03/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL JUEVES 3 DE DICIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": "20261203 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 03/12/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S097.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s97_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 3.0
+ },
+ {
+  "fecha_sorteo": "2026-11-28 13:00:00",
+  "dia_semana": "sábado",
+  "id_sorteo": "1330009096",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DE LOTERÍA NACIONAL",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "96",
+  "premio_bote": "0",
+  "cdc": "13300",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 600000,
+  "apertura": "2026-11-15 00:00:00",
+  "cierre": "2026-11-28 12:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "X",
+  "tipoSorteoGeneral": "S",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "20578",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 6000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "89894",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 1200000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "0701",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "1545",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "4025",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "4649",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "268",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "574",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "602",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "641",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "656",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "712",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "780",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "835",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "946",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "976",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "23",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "23",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "28",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "34",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "48",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "57",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "57",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "71",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "99",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "1",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "6",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "8",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S096.pdf",
+  "modelDraw": 102,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "60000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 20578
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "12000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 89894
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "6",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 12,
+    "ordenCategoria": 13,
+    "resultado": 8
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 28 de noviembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-28-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 28 de noviembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-28-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 28 de noviembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-28-de-noviembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 96 del 28/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL SABADO 28 DE NOVIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": "20261128 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 28/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S096.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 96 del 28/11/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_SÁBADO_28_11_26.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s96_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 6.0
+ },
+ {
+  "fecha_sorteo": "2026-11-26 21:00:00",
+  "dia_semana": "jueves",
+  "id_sorteo": "1329809095",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DEL JUEVES",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "95",
+  "premio_bote": "0",
+  "cdc": "13298",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 300000,
+  "apertura": "2026-11-13 00:00:00",
+  "cierre": "2026-11-26 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "J",
+  "tipoSorteoGeneral": "J",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "76325",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 3000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "81897",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 600000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "1527",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "2217",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "2413",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "5758",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "022",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "173",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "305",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "346",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "703",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "954",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "956",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "23",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "35",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "38",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "50",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "51",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "52",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "77",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "81",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "95",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "1",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "3",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "5",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S095.pdf",
+  "modelDraw": 88,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "30000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 76325
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "6000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 81897
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "3",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 13,
+    "ordenCategoria": 14,
+    "resultado": 5
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DEL JUEVES del 26 de noviembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-del-jueves-del-26-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DEL JUEVES del 26 de noviembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-del-jueves-del-26-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 26 de noviembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-26-de-noviembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 95 del 26/11/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_JUEVES_26_11_26.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 95 del 25/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL JUEVES 26 DE NOVIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": "20261126 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 26/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S095.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s95_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 3.0
+ },
+ {
+  "fecha_sorteo": "2026-11-21 13:00:00",
+  "dia_semana": "sábado",
+  "id_sorteo": "1329309094",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DE LOTERÍA NACIONAL",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "94",
+  "premio_bote": "0",
+  "cdc": "13293",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 600000,
+  "apertura": "2026-11-08 00:00:00",
+  "cierre": "2026-11-21 12:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "X",
+  "tipoSorteoGeneral": "S",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "23641",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 6000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "26323",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 1200000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "3410",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "6111",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8460",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "9411",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "185",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "346",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "431",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "483",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "509",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "540",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "673",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "758",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "957",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "997",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "07",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "09",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "16",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "20",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "25",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "31",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "57",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "60",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "88",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "0",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "1",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "7",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S094.pdf",
+  "modelDraw": 102,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "60000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 23641
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "12000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 26323
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "6",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 12,
+    "ordenCategoria": 13,
+    "resultado": 1
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 21 de noviembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-21-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 21 de noviembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-21-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 21 de noviembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-21-de-noviembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 94 del 21/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL SABADO 21 DE NOVIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 94 del 21/11/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_SÁBADO_21_11_26.pdf"
+    },
+    {
+     "tituloRelacion": "20261121 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 21/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S094.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s94_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 6.0
+ },
+ {
+  "fecha_sorteo": "2026-11-19 21:00:00",
+  "dia_semana": "jueves",
+  "id_sorteo": "1329109093",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DEL JUEVES",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "93",
+  "premio_bote": "0",
+  "cdc": "13291",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 300000,
+  "apertura": "2026-11-06 00:00:00",
+  "cierre": "2026-11-19 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "J",
+  "tipoSorteoGeneral": "J",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "51664",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 3000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "68523",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 600000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "2316",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "4388",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "7198",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8580",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "017",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "379",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "448",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "545",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "684",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "725",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "904",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "25",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "27",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "28",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "55",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "70",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "72",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "78",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "82",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "87",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "0",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "4",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "6",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S093.pdf",
+  "modelDraw": 88,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "30000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 51664
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "6000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 68523
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "3",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 13,
+    "ordenCategoria": 14,
+    "resultado": 4
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DEL JUEVES del 19 de noviembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-del-jueves-del-19-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DEL JUEVES del 19 de noviembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-del-jueves-del-19-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 19 de noviembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-19-de-noviembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 93 del 19/11/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_JUEVES_19_11_26.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 93 del 19/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL JUEVES 19 DE NOVIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": "20261119 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 19/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S093.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s93_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 3.0
+ },
+ {
+  "fecha_sorteo": "2026-11-14 13:00:00",
+  "dia_semana": "sábado",
+  "id_sorteo": "1328609092",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DE LOTERÍA NACIONAL",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "92",
+  "premio_bote": "0",
+  "cdc": "13286",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 600000,
+  "apertura": "2026-11-01 00:00:00",
+  "cierre": "2026-11-14 12:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "X",
+  "tipoSorteoGeneral": "S",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "75409",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 6000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "38422",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 1200000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "2004",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "2888",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "4896",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8274",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 15000,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "249",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "491",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "594",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "624",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "640",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "655",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "781",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "824",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "863",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "924",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 3000,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "06",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "07",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "14",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "21",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "38",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "48",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "50",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "76",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "98",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1200,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "0",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "4",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "9",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 12,
+    "fila": 12,
+    "orden": 13,
+    "prize": 600,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S092.pdf",
+  "modelDraw": 102,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "60000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 75409
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "12000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 38422
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "6",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 12,
+    "ordenCategoria": 13,
+    "resultado": 9
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 14 de noviembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-14-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DE LOTERÍA NACIONAL del 14 de noviembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-de-loteria-nacional-del-14-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 14 de noviembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-14-de-noviembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 92 del 14/11/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_SÁBADO_14_11_26.pdf"
+    },
+    {
+     "tituloRelacion": "20261114 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 14/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S092.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 92 del 14/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL SABADO 14 DE NOVIEMBRE DE 2026.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s92_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 6.0
+ },
+ {
+  "fecha_sorteo": "2026-11-12 21:00:00",
+  "dia_semana": "jueves",
+  "id_sorteo": "1328409091",
+  "game_id": "LNAC",
+  "anyo": "2026",
+  "nombre": "SORTEO DEL JUEVES",
+  "lugar": "Madrid Sede Central",
+  "num_sorteo": "91",
+  "premio_bote": "0",
+  "cdc": "13284",
+  "apuestas": "0",
+  "recaudacion": "0",
+  "premio_especial": null,
+  "primer_premio": 300000,
+  "apertura": "2026-10-30 00:00:00",
+  "cierre": "2026-11-12 20:30:00",
+  "estado": "cerrado",
+  "premios": "0",
+  "fondo_bote": "0",
+  "tipoSorteo": "J",
+  "tipoSorteoGeneral": "J",
+  "premioEspecial": {
+   "numero": null,
+   "fraccion": null,
+   "serie": null,
+   "premio": null,
+   "literalPremio": null,
+   "fila": null,
+   "orden": null,
+   "showFolded": false
+  },
+  "primerPremio": {
+   "decimo": "39430",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "1er Premio",
+    "ca": "1r Premi",
+    "en": "1st Prize",
+    "eu": "1&#x00ba; Saria",
+    "gl": "1&#x00ba; Premio",
+    "va": "1r Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 1,
+   "prize": 3000000,
+   "prizeType": "G",
+   "showFolded": false
+  },
+  "segundoPremio": {
+   "decimo": "52774",
+   "tabla": null,
+   "alambre": null,
+   "literalPremio": {
+    "es": "2&#x00ba; Premio",
+    "ca": "2n Premi",
+    "en": "2&#x00ba; Prize",
+    "eu": "2&#x00ba; Saria",
+    "gl": "2&#x00ba; Premio",
+    "va": "2n Premi"
+   },
+   "ordenFila": 1,
+   "fila": 1,
+   "orden": 2,
+   "prize": 600000,
+   "prizeType": "Z",
+   "showFolded": false
+  },
+  "tercerosPremios": [],
+  "cuartosPremios": [],
+  "quintosPremios": [],
+  "extraccionesDeCincoCifras": [],
+  "extraccionesDeCuatroCifras": [
+   {
+    "decimo": "0639",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "0709",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "1372",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   },
+   {
+    "decimo": "8331",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 7500,
+    "prizeType": "P4",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeTresCifras": [
+   {
+    "decimo": "096",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "115",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "223",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "325",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "416",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "857",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   },
+   {
+    "decimo": "922",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 1500,
+    "prizeType": "P3",
+    "showFolded": false
+   }
+  ],
+  "extraccionesDeDosCifras": [
+   {
+    "decimo": "06",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "19",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "26",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "35",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "37",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "46",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "61",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "76",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   },
+   {
+    "decimo": "97",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": null,
+    "ordenFila": 0,
+    "fila": 0,
+    "orden": 0,
+    "prize": 600,
+    "prizeType": "P2",
+    "showFolded": false
+   }
+  ],
+  "reintegros": [
+   {
+    "decimo": "0",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "1",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   },
+   {
+    "decimo": "3",
+    "tabla": null,
+    "alambre": null,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "ordenFila": 13,
+    "fila": 13,
+    "orden": 14,
+    "prize": 300,
+    "prizeType": "1",
+    "showFolded": false
+   }
+  ],
+  "urlListadoOficial": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S091.pdf",
+  "modelDraw": 88,
+  "escrutinio": [
+   {
+    "tipo": "1er Premio",
+    "categoria": 2,
+    "premio": "30000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "1er Premio",
+     "ca": "1r Premi",
+     "en": "1st Prize",
+     "eu": "1&#x00ba; Saria",
+     "gl": "1&#x00ba; Premio",
+     "va": "1r Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 1,
+    "resultado": 39430
+   },
+   {
+    "tipo": "2&#x00ba; Premio",
+    "categoria": 3,
+    "premio": "6000",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": true,
+    "literalPremio": {
+     "es": "2&#x00ba; Premio",
+     "ca": "2n Premi",
+     "en": "2&#x00ba; Prize",
+     "eu": "2&#x00ba; Saria",
+     "gl": "2&#x00ba; Premio",
+     "va": "2n Premi"
+    },
+    "categoriaLinea": 1,
+    "ordenCategoria": 2,
+    "resultado": 52774
+   },
+   {
+    "tipo": "Reintegro",
+    "categoria": 7,
+    "premio": "3",
+    "ganadores": 1,
+    "mostrarCategoria": true,
+    "esPremioMayor": false,
+    "literalPremio": {
+     "es": "Reintegro",
+     "ca": "Reintegre",
+     "en": "Refund",
+     "eu": "Itzultzea",
+     "gl": "Reintegro",
+     "va": "Reintegrament"
+    },
+    "categoriaLinea": 13,
+    "ordenCategoria": 14,
+    "resultado": 0
+   }
+  ],
+  "mostrarVentas": false,
+  "mostrarConsignacion": false,
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Segundo Premio de Lotería Nacional del SORTEO DEL JUEVES del 12 de noviembre de 2026",
+     "urlContenido": "/premios/segundo-premio-de-loteria-nacional-del-sorteo-del-jueves-del-12-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico",
+     "tituloContenido": "Primer Premio de Lotería Nacional del SORTEO DEL JUEVES del 12 de noviembre de 2026",
+     "urlContenido": "/premios/primer-premio-de-loteria-nacional-del-sorteo-del-jueves-del-12-de-noviembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "Lotería Nacional: premios mayores del sorteo del 12 de noviembre de 2026",
+     "urlContenido": "/loteria-nacional/resultados/loteria-nacional-premios-mayores-del-sorteo-del-12-de-noviembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Dossier de Prensa del sorteo 91 del 12/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/Dossier de prensa/DOSSIER PRENSA SORTEO LOTERIA NACIONAL JUEVES 12 DE NOVIEMBRE DE 2026.pdf"
+    },
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa sorteo 91 del 12/11/2026 Lotería Nacional",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/notas de prensa/PREMIOS_MAYORES_DEL_SORTEO_DE_LOTERIA_NACIONAL_JUEVES_12_11_26.pdf"
+    },
+    {
+     "tituloRelacion": "20261112 Listado de premios",
+     "tituloContenido": "Listado de premios del sorteo del 12/11/2026",
+     "urlContenido": "/f/loterias/documentos/Lotería Nacional/listas de premios/SM_LISTAOFICIAL.A2026.S091.pdf"
+    }
+   ],
+   "imagenes": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": null,
+     "urlContenido": "/loterias/imagenes/estaticos/capillas/s91_2026_pc.jpg"
+    }
+   ],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "precioDecimo": 3.0
+ }
+]

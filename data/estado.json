@@ -1,30 +1,34 @@
 {
- "version": "1.1.1",
- "actualizado": "2026-12-20T21:34+01:00",
+ "version": "1.2.0",
+ "actualizado": "2026-12-20T22:08+01:00",
  "fuentes": {
   "BONO": {
    "ok": true,
-   "recibidos": 70,
-   "nuevos": 70
+   "recibidos": 11,
+   "nuevos": 1
   },
   "LAPR": {
    "ok": true,
-   "recibidos": 30,
-   "nuevos": 30
+   "recibidos": 5,
+   "nuevos": 0
   },
   "EMIL": {
    "ok": true,
-   "recibidos": 20,
-   "nuevos": 20
+   "recibidos": 3,
+   "nuevos": 0
   },
   "ELGR": {
    "ok": true,
-   "recibidos": 10,
-   "nuevos": 10
+   "recibidos": 2,
+   "nuevos": 1
+  },
+  "LNAC": {
+   "ok": true,
+   "recibidos": 11
   },
   "futbol": {
    "ok": true,
-   "partidos_jugados": 10922,
+   "partidos_jugados": 10934,
    "proximos": 179
   }
  },
