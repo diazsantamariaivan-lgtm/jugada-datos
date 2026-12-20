@@ -1,0 +1,504 @@
+[
+ {
+  "fecha_sorteo": "2026-12-20 00:00:00",
+  "dia_semana": "domingo",
+  "id_sorteo": "1332206076",
+  "game_id": "LAQU",
+  "anyo": "2026",
+  "numero": 76,
+  "premio_bote": "1300000",
+  "cdc": "13322",
+  "apuestas": "0",
+  "recaudacion": null,
+  "combinacion": null,
+  "premios": "0",
+  "fondo_bote": "58532364",
+  "escrutinio": [],
+  "partidos": [
+   {
+    "posicion": 1,
+    "idLocal": 17,
+    "local": "Sevilla (m)",
+    "idVisitante": 4641,
+    "visitante": "Racing Santander (m)",
+    "signo": "1",
+    "marcador": "4 - 0",
+    "fecha": "19-12-2026",
+    "hora": "14:00",
+    "fecha_completa": "2026-12-19 14:00:00"
+   },
+   {
+    "posicion": 2,
+    "idLocal": 19,
+    "local": "Valencia (m)",
+    "idVisitante": 9,
+    "visitante": "Espanyol (m)",
+    "signo": "2",
+    "marcador": "0 - 2",
+    "fecha": "19-12-2026",
+    "hora": "16:15",
+    "fecha_completa": "2026-12-19 16:15:00"
+   },
+   {
+    "posicion": 3,
+    "idLocal": 2,
+    "local": "Osasuna (m)",
+    "idVisitante": 20,
+    "visitante": "Villarreal (m)",
+    "signo": "2",
+    "marcador": "1 - 3",
+    "fecha": "19-12-2026",
+    "hora": "18:30",
+    "fecha_completa": "2026-12-19 18:30:00"
+   },
+   {
+    "posicion": 4,
+    "idLocal": 4,
+    "local": "Barcelona (m)",
+    "idVisitante": 125,
+    "visitante": "Real Sociedad (m)",
+    "signo": "1",
+    "marcador": "3 - 0",
+    "fecha": "19-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-19 21:00:00"
+   },
+   {
+    "posicion": 5,
+    "idLocal": 156,
+    "local": "Rayo Vallecano (m)",
+    "idVisitante": 113,
+    "visitante": "Málaga (m)",
+    "signo": "1",
+    "marcador": "3 - 2",
+    "fecha": "20-12-2026",
+    "hora": "14:00",
+    "fecha_completa": "2026-12-20 14:00:00"
+   },
+   {
+    "posicion": 6,
+    "idLocal": 111,
+    "local": "Celta (m)",
+    "idVisitante": 3,
+    "visitante": "At. Madrid (m)",
+    "signo": "2",
+    "marcador": "0 - 2",
+    "fecha": "20-12-2026",
+    "hora": "16:15",
+    "fecha_completa": "2026-12-20 16:15:00"
+   },
+   {
+    "posicion": 7,
+    "idLocal": 374,
+    "local": "Alavés (m)",
+    "idVisitante": 131,
+    "visitante": "Elche (m)",
+    "signo": "1",
+    "marcador": "2 - 0",
+    "fecha": "20-12-2026",
+    "hora": "18:30",
+    "fecha_completa": "2026-12-20 18:30:00"
+   },
+   {
+    "posicion": 8,
+    "idLocal": 7,
+    "local": "Deportivo (m)",
+    "idVisitante": 12,
+    "visitante": "Real Madrid (m)",
+    "signo": null,
+    "marcador": null,
+    "fecha": "20-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-20 21:00:00"
+   },
+   {
+    "posicion": 9,
+    "idLocal": 939,
+    "local": "Burgos (m)",
+    "idVisitante": 166,
+    "visitante": "Girona (m)",
+    "signo": "1",
+    "marcador": "3 - 1",
+    "fecha": "19-12-2026",
+    "hora": "18:30",
+    "fecha_completa": "2026-12-19 18:30:00"
+   },
+   {
+    "posicion": 10,
+    "idLocal": 130,
+    "local": "Castellón (m)",
+    "idVisitante": 564,
+    "visitante": "Granada (m)",
+    "signo": null,
+    "marcador": null,
+    "fecha": "20-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-20 21:00:00"
+   },
+   {
+    "posicion": 11,
+    "idLocal": 836,
+    "local": "Ceuta (m)",
+    "idVisitante": 124,
+    "visitante": "Eibar (m)",
+    "signo": "2",
+    "marcador": "0 - 2",
+    "fecha": "19-12-2026",
+    "hora": "16:15",
+    "fecha_completa": "2026-12-19 16:15:00"
+   },
+   {
+    "posicion": 12,
+    "idLocal": 907,
+    "local": "Sabadell (m)",
+    "idVisitante": 126,
+    "visitante": "Las Palmas (m)",
+    "signo": "1",
+    "marcador": "2 - 1",
+    "fecha": "19-12-2026",
+    "hora": "14:00",
+    "fecha_completa": "2026-12-19 14:00:00"
+   },
+   {
+    "posicion": 13,
+    "idLocal": 107,
+    "local": "Sporting (m)",
+    "idVisitante": 1151,
+    "visitante": "Leganés (m)",
+    "signo": "1",
+    "marcador": "3 - 0",
+    "fecha": "20-12-2026",
+    "hora": "18:30",
+    "fecha_completa": "2026-12-20 18:30:00"
+   },
+   {
+    "posicion": 14,
+    "idLocal": 108,
+    "local": "Tenerife (m)",
+    "idVisitante": 1000,
+    "visitante": "R. Oviedo (m)",
+    "signo": "X",
+    "marcador": "0 - 0",
+    "fecha": "20-12-2026",
+    "hora": "16:15",
+    "fecha_completa": "2026-12-20 16:15:00"
+   },
+   {
+    "posicion": 15,
+    "idLocal": 1,
+    "local": "Athletic Club (m)",
+    "idVisitante": 11,
+    "visitante": "Betis (m)",
+    "signo": null,
+    "marcador": null,
+    "fecha": "21-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-21 21:00:00"
+   }
+  ],
+  "temporada": "2026-2027",
+  "jornada": "31",
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Bote Automatico",
+     "tituloContenido": "La Quiniela: bote de 1.300.000€",
+     "urlContenido": "/la-quiniela/botes/la-quiniela-bote-de-1-300-000euro-20-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [],
+   "imagenes": [],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "elige8": {
+   "gameid": "ELG8",
+   "relsorteoid_asociado": "1332213076",
+   "activo": "1"
+  },
+  "escrutinioElige8": []
+ },
+ {
+  "fecha_sorteo": "2026-12-16 23:09:00",
+  "dia_semana": "miércoles",
+  "id_sorteo": "1331806075",
+  "game_id": "LAQU",
+  "anyo": "2026",
+  "numero": 75,
+  "premio_bote": "0",
+  "cdc": "13318",
+  "apuestas": "999452",
+  "recaudacion": "74958900",
+  "combinacion": "X - 2 - X - 1 - 2 - 1 - 2 - 2 - 2 - 2 - 2 - X - 1 - 1 - 12",
+  "premios": "41227395",
+  "fondo_bote": "0",
+  "escrutinio": [
+   {
+    "tipo": "Pleno al 15 ",
+    "categoria": 1,
+    "premio": "0",
+    "ganadores": "0"
+   },
+   {
+    "tipo": "1ª (14 Aciertos) ",
+    "categoria": 2,
+    "premio": "29983,56",
+    "ganadores": "4"
+   },
+   {
+    "tipo": "2ª (13 Aciertos) ",
+    "categoria": 3,
+    "premio": "468,49",
+    "ganadores": "120"
+   },
+   {
+    "tipo": "3ª (12 Aciertos) ",
+    "categoria": 4,
+    "premio": "25,3",
+    "ganadores": "2222"
+   },
+   {
+    "tipo": "4ª (11 Aciertos) ",
+    "categoria": 5,
+    "premio": "2,64",
+    "ganadores": "21321"
+   },
+   {
+    "tipo": "5ª (10 Aciertos) ",
+    "categoria": 6,
+    "premio": "0",
+    "ganadores": "94556"
+   }
+  ],
+  "partidos": [
+   {
+    "posicion": 1,
+    "idLocal": 4710,
+    "local": "Antequera Cf (m)",
+    "idVisitante": 20,
+    "visitante": "Villarreal (m)",
+    "signo": "X ",
+    "marcador": "1 - 1",
+    "fecha": "15-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-15 21:00:00"
+   },
+   {
+    "posicion": 2,
+    "idLocal": 3017,
+    "local": "R. Zaragoza (m)",
+    "idVisitante": 4,
+    "visitante": "Barcelona (m)",
+    "signo": "2 ",
+    "marcador": "0 - 3",
+    "fecha": "15-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-15 21:00:00"
+   },
+   {
+    "posicion": 3,
+    "idLocal": 4666,
+    "local": "Fc Cartagena (m)",
+    "idVisitante": 17,
+    "visitante": "Sevilla (m)",
+    "signo": "X ",
+    "marcador": "1 - 1",
+    "fecha": "15-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-15 21:00:00"
+   },
+   {
+    "posicion": 4,
+    "idLocal": 130,
+    "local": "Castellón (m)",
+    "idVisitante": 105,
+    "visitante": "Albacete (m)",
+    "signo": "1 ",
+    "marcador": "3 - 1",
+    "fecha": "16-12-2026",
+    "hora": "19:00",
+    "fecha_completa": "2026-12-16 19:00:00"
+   },
+   {
+    "posicion": 5,
+    "idLocal": 4649,
+    "local": "Arosa Sc (m)",
+    "idVisitante": 3,
+    "visitante": "At. Madrid (m)",
+    "signo": "2 ",
+    "marcador": "0 - 5",
+    "fecha": "16-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-16 21:00:00"
+   },
+   {
+    "posicion": 6,
+    "idLocal": 4682,
+    "local": "Cf Rayo Majadahonda (m)",
+    "idVisitante": 2,
+    "visitante": "Osasuna (m)",
+    "signo": "1 ",
+    "marcador": "2 - 1",
+    "fecha": "16-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-16 21:00:00"
+   },
+   {
+    "posicion": 7,
+    "idLocal": 912,
+    "local": "Sant Andreu (m)",
+    "idVisitante": 19,
+    "visitante": "Valencia (m)",
+    "signo": "2 ",
+    "marcador": "1 - 2",
+    "fecha": "16-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-16 21:00:00"
+   },
+   {
+    "posicion": 8,
+    "idLocal": 965,
+    "local": "Mirandés (m)",
+    "idVisitante": 7,
+    "visitante": "Deportivo (m)",
+    "signo": "2 ",
+    "marcador": "1 - 2",
+    "fecha": "16-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-16 21:00:00"
+   },
+   {
+    "posicion": 9,
+    "idLocal": 110,
+    "local": "Cádiz (m)",
+    "idVisitante": 107,
+    "visitante": "Sporting (m)",
+    "signo": "2 ",
+    "marcador": "2 - 4",
+    "fecha": "17-12-2026",
+    "hora": "19:00",
+    "fecha_completa": "2026-12-17 19:00:00"
+   },
+   {
+    "posicion": 10,
+    "idLocal": 564,
+    "local": "Granada (m)",
+    "idVisitante": 1,
+    "visitante": "Athletic Club (m)",
+    "signo": "2 ",
+    "marcador": "0 - 6",
+    "fecha": "17-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-17 21:00:00"
+   },
+   {
+    "posicion": 11,
+    "idLocal": 4714,
+    "local": "R. Ávila (m)",
+    "idVisitante": 12,
+    "visitante": "Real Madrid (m)",
+    "signo": "2 ",
+    "marcador": "1 - 3",
+    "fecha": "17-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-17 21:00:00"
+   },
+   {
+    "posicion": 12,
+    "idLocal": 382,
+    "local": "Panathinaikos (m)",
+    "idVisitante": 2498,
+    "visitante": "Brighton (m)",
+    "signo": "X ",
+    "marcador": "1 - 1",
+    "fecha": "17-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-17 21:00:00"
+   },
+   {
+    "posicion": 13,
+    "idLocal": 1154,
+    "local": "Atalanta (m)",
+    "idVisitante": 3527,
+    "visitante": "Mjallby (m)",
+    "signo": "1 ",
+    "marcador": "4 - 0",
+    "fecha": "17-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-17 21:00:00"
+   },
+   {
+    "posicion": 14,
+    "idLocal": 856,
+    "local": "Gent (m)",
+    "idVisitante": 3812,
+    "visitante": "Brann (m)",
+    "signo": "1 ",
+    "marcador": "2 - 0",
+    "fecha": "17-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-17 21:00:00"
+   },
+   {
+    "posicion": 15,
+    "idLocal": 438,
+    "local": "Ajax (m)",
+    "idVisitante": 5,
+    "visitante": "Getafe (m)",
+    "signo": "1-2",
+    "marcador": "1 - 2",
+    "fecha": "17-12-2026",
+    "hora": "21:00",
+    "fecha_completa": "2026-12-17 21:00:00"
+   }
+  ],
+  "temporada": "2026-2027",
+  "jornada": "30",
+  "contenidosRelacionados": {
+   "noticias": [
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "La Quiniela: resultados del 16 de diciembre de 2026",
+     "urlContenido": "/la-quiniela/resultados/la-quiniela-resultados-del-16-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Escrutinio Automatico",
+     "tituloContenido": "La Quiniela: premios y ganadores del 16 de diciembre de 2026",
+     "urlContenido": "/la-quiniela/escrutinios/la-quiniela-premios-y-ganadores-del-16-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Premio de 14 aciertos de La Quiniela del 16 de diciembre de 2026",
+     "urlContenido": "/premios/premio-de-14-aciertos-de-la-quiniela-del-16-de-diciembre-de-2026"
+    }
+   ],
+   "enlaces": [],
+   "puntosDeVenta": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa del sorteo del 16/12/2026 Quiniela",
+     "urlContenido": "/f/loterias/documentos/Quiniela/Notas de prensa/NOTA_DE_PRENSA_LA_QUINIELA_16_12_26.pdf"
+    }
+   ],
+   "imagenes": [],
+   "preguntasFrecuentes": [],
+   "paginasLibres": []
+  },
+  "elige8": {
+   "gameid": "ELG8",
+   "relsorteoid_asociado": "1331813075",
+   "activo": "1"
+  },
+  "escrutinioElige8": [
+   {
+    "tipo": "8 Acertados 8 ",
+    "categoria": 1,
+    "premio": "109,58",
+    "ganadores": "158"
+   }
+  ]
+ }
+]
