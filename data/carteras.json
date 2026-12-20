@@ -1,0 +1,927 @@
+{
+ "version": "1.1.0",
+ "inicio": "2026-12-20",
+ "carteras": [
+  {
+   "id": "BONO-azar",
+   "juego": "BONO",
+   "juego_nombre": "Bonoloto",
+   "estrategia": "azar",
+   "nombre": "Al azar",
+   "inicial": 1000.0,
+   "apostado": 0.5,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "775c4138ae",
+     "fecha": "2026-12-21",
+     "nums": [
+      1,
+      13,
+      29,
+      37,
+      42,
+      47
+     ],
+     "extra": [],
+     "reint": 8,
+     "importe": 0.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "BONO-fija",
+   "juego": "BONO",
+   "juego_nombre": "Bonoloto",
+   "estrategia": "fija",
+   "nombre": "Siempre la misma",
+   "inicial": 1000.0,
+   "apostado": 0.5,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "9a0cb1c693",
+     "fecha": "2026-12-21",
+     "nums": [
+      2,
+      16,
+      17,
+      25,
+      28,
+      42
+     ],
+     "extra": [],
+     "reint": 5,
+     "importe": 0.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ],
+   "fija": {
+    "nums": [
+     2,
+     16,
+     17,
+     25,
+     28,
+     42
+    ],
+    "extra": []
+   }
+  },
+  {
+   "id": "BONO-fechas",
+   "juego": "BONO",
+   "juego_nombre": "Bonoloto",
+   "estrategia": "fechas",
+   "nombre": "Fechas (≤ 31)",
+   "inicial": 1000.0,
+   "apostado": 0.5,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "69e46a67c7",
+     "fecha": "2026-12-21",
+     "nums": [
+      2,
+      11,
+      14,
+      17,
+      21,
+      22
+     ],
+     "extra": [],
+     "reint": 0,
+     "importe": 0.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "BONO-antipop",
+   "juego": "BONO",
+   "juego_nombre": "Bonoloto",
+   "estrategia": "antipop",
+   "nombre": "Poco jugada",
+   "inicial": 1000.0,
+   "apostado": 0.5,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "70b0bc9188",
+     "fecha": "2026-12-21",
+     "nums": [
+      18,
+      22,
+      27,
+      32,
+      35,
+      44
+     ],
+     "extra": [],
+     "reint": 1,
+     "importe": 0.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "BONO-calientes",
+   "juego": "BONO",
+   "juego_nombre": "Bonoloto",
+   "estrategia": "calientes",
+   "nombre": "Números calientes",
+   "inicial": 1000.0,
+   "apostado": 0.5,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "418b281c4e",
+     "fecha": "2026-12-21",
+     "nums": [
+      9,
+      13,
+      22,
+      23,
+      29,
+      37
+     ],
+     "extra": [],
+     "reint": 1,
+     "importe": 0.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "BONO-frias",
+   "juego": "BONO",
+   "juego_nombre": "Bonoloto",
+   "estrategia": "frias",
+   "nombre": "Números fríos",
+   "inicial": 1000.0,
+   "apostado": 0.5,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "30fe98585d",
+     "fecha": "2026-12-21",
+     "nums": [
+      1,
+      9,
+      11,
+      12,
+      26,
+      32
+     ],
+     "extra": [],
+     "reint": 9,
+     "importe": 0.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "LAPR-azar",
+   "juego": "LAPR",
+   "juego_nombre": "La Primitiva",
+   "estrategia": "azar",
+   "nombre": "Al azar",
+   "inicial": 1000.0,
+   "apostado": 1.0,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "d2cf5ff8b5",
+     "fecha": "2026-12-21",
+     "nums": [
+      5,
+      14,
+      40,
+      41,
+      46,
+      47
+     ],
+     "extra": [],
+     "reint": 1,
+     "importe": 1.0,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "LAPR-fija",
+   "juego": "LAPR",
+   "juego_nombre": "La Primitiva",
+   "estrategia": "fija",
+   "nombre": "Siempre la misma",
+   "inicial": 1000.0,
+   "apostado": 1.0,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "7e82daff4d",
+     "fecha": "2026-12-21",
+     "nums": [
+      13,
+      14,
+      19,
+      23,
+      37,
+      43
+     ],
+     "extra": [],
+     "reint": 3,
+     "importe": 1.0,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ],
+   "fija": {
+    "nums": [
+     13,
+     14,
+     19,
+     23,
+     37,
+     43
+    ],
+    "extra": []
+   }
+  },
+  {
+   "id": "LAPR-fechas",
+   "juego": "LAPR",
+   "juego_nombre": "La Primitiva",
+   "estrategia": "fechas",
+   "nombre": "Fechas (≤ 31)",
+   "inicial": 1000.0,
+   "apostado": 1.0,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "af6ce6dcab",
+     "fecha": "2026-12-21",
+     "nums": [
+      7,
+      10,
+      15,
+      16,
+      24,
+      29
+     ],
+     "extra": [],
+     "reint": 6,
+     "importe": 1.0,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "LAPR-antipop",
+   "juego": "LAPR",
+   "juego_nombre": "La Primitiva",
+   "estrategia": "antipop",
+   "nombre": "Poco jugada",
+   "inicial": 1000.0,
+   "apostado": 1.0,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "e2e6265e64",
+     "fecha": "2026-12-21",
+     "nums": [
+      10,
+      15,
+      19,
+      29,
+      41,
+      45
+     ],
+     "extra": [],
+     "reint": 0,
+     "importe": 1.0,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "LAPR-calientes",
+   "juego": "LAPR",
+   "juego_nombre": "La Primitiva",
+   "estrategia": "calientes",
+   "nombre": "Números calientes",
+   "inicial": 1000.0,
+   "apostado": 1.0,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "e281cf222e",
+     "fecha": "2026-12-21",
+     "nums": [
+      6,
+      10,
+      27,
+      38,
+      39,
+      44
+     ],
+     "extra": [],
+     "reint": 6,
+     "importe": 1.0,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "LAPR-frias",
+   "juego": "LAPR",
+   "juego_nombre": "La Primitiva",
+   "estrategia": "frias",
+   "nombre": "Números fríos",
+   "inicial": 1000.0,
+   "apostado": 1.0,
+   "ganado": 0.0,
+   "n": 1,
+   "aciertos": {},
+   "apuestas": [
+    {
+     "id": "e29dca0fec",
+     "fecha": "2026-12-21",
+     "nums": [
+      1,
+      2,
+      4,
+      11,
+      39,
+      46
+     ],
+     "extra": [],
+     "reint": 9,
+     "importe": 1.0,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
+  },
+  {
+   "id": "EMIL-azar",
+   "juego": "EMIL",
+   "juego_nombre": "Euromillones",
+   "estrategia": "azar",
+   "nombre": "Al azar",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "EMIL-fija",
+   "juego": "EMIL",
+   "juego_nombre": "Euromillones",
+   "estrategia": "fija",
+   "nombre": "Siempre la misma",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "EMIL-fechas",
+   "juego": "EMIL",
+   "juego_nombre": "Euromillones",
+   "estrategia": "fechas",
+   "nombre": "Fechas (≤ 31)",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "EMIL-antipop",
+   "juego": "EMIL",
+   "juego_nombre": "Euromillones",
+   "estrategia": "antipop",
+   "nombre": "Poco jugada",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "EMIL-calientes",
+   "juego": "EMIL",
+   "juego_nombre": "Euromillones",
+   "estrategia": "calientes",
+   "nombre": "Números calientes",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "EMIL-frias",
+   "juego": "EMIL",
+   "juego_nombre": "Euromillones",
+   "estrategia": "frias",
+   "nombre": "Números fríos",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "ELGR-azar",
+   "juego": "ELGR",
+   "juego_nombre": "El Gordo de la Primitiva",
+   "estrategia": "azar",
+   "nombre": "Al azar",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "ELGR-fija",
+   "juego": "ELGR",
+   "juego_nombre": "El Gordo de la Primitiva",
+   "estrategia": "fija",
+   "nombre": "Siempre la misma",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "ELGR-fechas",
+   "juego": "ELGR",
+   "juego_nombre": "El Gordo de la Primitiva",
+   "estrategia": "fechas",
+   "nombre": "Fechas (≤ 31)",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "ELGR-antipop",
+   "juego": "ELGR",
+   "juego_nombre": "El Gordo de la Primitiva",
+   "estrategia": "antipop",
+   "nombre": "Poco jugada",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "ELGR-calientes",
+   "juego": "ELGR",
+   "juego_nombre": "El Gordo de la Primitiva",
+   "estrategia": "calientes",
+   "nombre": "Números calientes",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  },
+  {
+   "id": "ELGR-frias",
+   "juego": "ELGR",
+   "juego_nombre": "El Gordo de la Primitiva",
+   "estrategia": "frias",
+   "nombre": "Números fríos",
+   "inicial": 1000.0,
+   "apostado": 0.0,
+   "ganado": 0.0,
+   "n": 0,
+   "aciertos": {},
+   "apuestas": []
+  }
+ ],
+ "actualizado": "2026-12-20T21:24+01:00",
+ "futbol": {
+  "carteras": [
+   {
+    "id": "20324e12",
+    "nombre": "valor > 2 %, cuotas hasta 4,00, 0,25 de Kelly",
+    "params": {
+     "umbral": 0.02,
+     "kelly": 0.25,
+     "cuota_max": 4.0
+    },
+    "inicial": 1000.0,
+    "saldo": 955.11,
+    "apostado": 44.89,
+    "ganado": 0.0,
+    "n": 3,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.038907938292950035,
+     "n": 2082,
+     "final": 5160.11
+    },
+    "apuestas": [
+     {
+      "id": "2b116061",
+      "clave": "P1|2026-12-21|Famalicao|Porto",
+      "liga": "Portugal",
+      "fecha": "2026-12-21",
+      "hora": "20:45",
+      "partido": "Famalicao - Porto",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.48,
+      "p": 0.6929,
+      "valor": 0.0254,
+      "importe": 13.24,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "86d7e597",
+      "clave": "SP1|2026-12-21|Ath Bilbao|Betis",
+      "liga": "LaLiga",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "partido": "Ath Bilbao - Betis",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.95,
+      "p": 0.5238,
+      "valor": 0.0214,
+      "importe": 5.57,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "31d5ba72",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 26.08,
+      "estado": "pendiente",
+      "premio": 0.0
+     }
+    ]
+   },
+   {
+    "id": "ef32370b",
+    "nombre": "valor > 3 %, cuotas hasta 6,00, 0,25 de Kelly",
+    "params": {
+     "umbral": 0.03,
+     "kelly": 0.25,
+     "cuota_max": 6.0
+    },
+    "inicial": 1000.0,
+    "saldo": 973.42,
+    "apostado": 26.58,
+    "ganado": 0.0,
+    "n": 1,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.04323130013320972,
+     "n": 1779,
+     "final": 5096.92
+    },
+    "apuestas": [
+     {
+      "id": "f993852b",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 26.58,
+      "estado": "pendiente",
+      "premio": 0.0
+     }
+    ]
+   },
+   {
+    "id": "7250349b",
+    "nombre": "valor > 5 %, cuotas hasta 8,00, 0,25 de Kelly",
+    "params": {
+     "umbral": 0.05,
+     "kelly": 0.25,
+     "cuota_max": 8.0
+    },
+    "inicial": 1000.0,
+    "saldo": 973.42,
+    "apostado": 26.58,
+    "ganado": 0.0,
+    "n": 1,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.07844238968783797,
+     "n": 893,
+     "final": 5045.04
+    },
+    "apuestas": [
+     {
+      "id": "e1d45722",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 26.58,
+      "estado": "pendiente",
+      "premio": 0.0
+     }
+    ]
+   },
+   {
+    "id": "31917878",
+    "nombre": "valor > 8 %, cuotas hasta 12,00, 0,15 de Kelly",
+    "params": {
+     "umbral": 0.08,
+     "kelly": 0.15,
+     "cuota_max": 12.0
+    },
+    "inicial": 1000.0,
+    "saldo": 1000.0,
+    "apostado": 0.0,
+    "ganado": 0.0,
+    "n": 0,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.14150426005739136,
+     "n": 398,
+     "final": 1510.87
+    },
+    "apuestas": []
+   },
+   {
+    "id": "a705646e",
+    "nombre": "valor > 3 %, cuotas hasta 3,00, 0,10 de Kelly",
+    "params": {
+     "umbral": 0.03,
+     "kelly": 0.1,
+     "cuota_max": 3.0
+    },
+    "inicial": 1000.0,
+    "saldo": 989.37,
+    "apostado": 10.63,
+    "ganado": 0.0,
+    "n": 1,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.03884480946918811,
+     "n": 1246,
+     "final": 1500.54
+    },
+    "apuestas": [
+     {
+      "id": "9b2830a4",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 10.63,
+      "estado": "pendiente",
+      "premio": 0.0
+     }
+    ]
+   },
+   {
+    "id": "0384dc56",
+    "nombre": "valor > 4 %, cuotas 1,60-5,00, 0,20 de Kelly",
+    "params": {
+     "umbral": 0.04,
+     "kelly": 0.2,
+     "cuota_max": 5.0,
+     "cuota_min": 1.6
+    },
+    "inicial": 1000.0,
+    "saldo": 1000.0,
+    "apostado": 0.0,
+    "ganado": 0.0,
+    "n": 0,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.08065340196537184,
+     "n": 866,
+     "final": 2292.67
+    },
+    "apuestas": []
+   },
+   {
+    "id": "5763bcf5",
+    "nombre": "valor > 6 %, cuotas 2,50-15,00, 0,10 de Kelly",
+    "params": {
+     "umbral": 0.06,
+     "kelly": 0.1,
+     "cuota_max": 15.0,
+     "cuota_min": 2.5
+    },
+    "inicial": 1000.0,
+    "saldo": 1000.0,
+    "apostado": 0.0,
+    "ganado": 0.0,
+    "n": 0,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.1586923438533322,
+     "n": 416,
+     "final": 1199.17
+    },
+    "apuestas": []
+   },
+   {
+    "id": "20bce28a",
+    "nombre": "valor > 2 %, cuotas hasta 2,20, 0,15 de Kelly",
+    "params": {
+     "umbral": 0.02,
+     "kelly": 0.15,
+     "cuota_max": 2.2
+    },
+    "inicial": 1000.0,
+    "saldo": 972.93,
+    "apostado": 27.07,
+    "ganado": 0.0,
+    "n": 3,
+    "resueltas": 0,
+    "aciertos": 0,
+    "activa": true,
+    "nacida": "2026-12-20",
+    "padre": null,
+    "backtest": {
+     "roi": 0.029779564121214828,
+     "n": 1605,
+     "final": 1855.28
+    },
+    "apuestas": [
+     {
+      "id": "8242bf58",
+      "clave": "P1|2026-12-21|Famalicao|Porto",
+      "liga": "Portugal",
+      "fecha": "2026-12-21",
+      "hora": "20:45",
+      "partido": "Famalicao - Porto",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.48,
+      "p": 0.6929,
+      "valor": 0.0254,
+      "importe": 7.94,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "989f2dd1",
+      "clave": "SP1|2026-12-21|Ath Bilbao|Betis",
+      "liga": "LaLiga",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "partido": "Ath Bilbao - Betis",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.95,
+      "p": 0.5238,
+      "valor": 0.0214,
+      "importe": 3.36,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "d8d2f04a",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 15.77,
+      "estado": "pendiente",
+      "premio": 0.0
+     }
+    ]
+   }
+  ],
+  "retiradas": [],
+  "quinielas": [],
+  "ultima_evolucion": "2026-12-20"
+ }
+}

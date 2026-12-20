@@ -1,0 +1,29 @@
+{
+ "version": "1.1.0",
+ "actualizado": "2026-12-20T21:24+01:00",
+ "fuentes": {
+  "BONO": {
+   "ok": false
+  },
+  "LAPR": {
+   "ok": false
+  },
+  "EMIL": {
+   "ok": false
+  },
+  "ELGR": {
+   "ok": false
+  },
+  "futbol": {
+   "ok": true,
+   "partidos_jugados": 10922,
+   "proximos": 179
+  }
+ },
+ "errores": [
+  "BONO: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)",
+  "LAPR: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)",
+  "EMIL: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)",
+  "ELGR: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)"
+ ]
+}
