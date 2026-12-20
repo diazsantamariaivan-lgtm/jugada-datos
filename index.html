@@ -89,7 +89,7 @@ nav button.on{color:#fff;box-shadow:inset 0 3px 0 var(--naranja)}
 <script>
 "use strict";
 /* ============ CONSTANTES ============ */
-const VER = '1.1.0';
+const VER = '1.2.0';
 const DATOS_DEF = 'https://raw.githubusercontent.com/diazsantamariaivan-lgtm/jugada-datos/main/data/';
 const KEY = 'lajugada_v1';
 const MARCA_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140"><rect width="100" height="140" fill="#1b2733"/><path d="M10,12 H64 L90,38 V128 H10 Z" fill="#fff"/><path d="M64,12 V38 H90 Z" fill="#e8730c"/><path d="M24,62H76M24,82H76M24,102H62" stroke="#1b2733" stroke-width="7"/></svg>';
@@ -263,7 +263,7 @@ const VISTAS = [
   ['hoy','◉','Hoy'],['piloto','✈','Piloto'],['sorteos','●','Sorteos'],['quiniela','▦','Quiniela'],['deportes','⚑','Deportes'],
   ['diario','☰','Diario'],['ajustes','⚙','Ajustes']
 ];
-let vista='hoy', subSorteo='primitiva', subQ='quiniela', subP='resumen';
+let vista='hoy', subSorteo='primitiva', subQ='quiniela', subP='pred', ordenPred='prob', ligaPred='';
 function pintarNav(){
   document.getElementById('nav').innerHTML = VISTAS.map(([id,ic,t])=>`<button data-v="${id}" class="${vista===id?'on':''}"><b>${ic}</b>${t}</button>`).join('');
 }
@@ -605,6 +605,8 @@ function enlazar(){
   const app=document.getElementById('app');
   app.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{subSorteo=b.dataset.sub;render();});
   app.querySelectorAll('[data-subq]').forEach(b=>b.onclick=()=>{subQ=b.dataset.subq;render();});
+  const po=document.getElementById('pOrden'); if(po) po.onchange=()=>{ordenPred=po.value;render();};
+  const pl=document.getElementById('pLiga'); if(pl) pl.onchange=()=>{ligaPred=pl.value;render();};
   app.querySelectorAll('[data-subp]').forEach(b=>b.onclick=()=>{subP=b.dataset.subp;render();});
   app.querySelectorAll('[data-fd]').forEach(b=>b.onclick=()=>{filtroDiario=b.dataset.fd;render();});
   // Sorteos: bote / ventas
@@ -798,8 +800,8 @@ async function actualizarPiloto(manual){
   try{
     const get = async f => { const r=await fetch(base+f+'?t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw new Error(f+' '+r.status); return r.json(); };
     const [carteras, estado, resultados] = await Promise.all([get('carteras.json'), get('estado.json'), get('resultados.json')]);
-    let aprend=null; try{ aprend=await get('aprendizaje.json'); }catch(e){}
-    S.piloto={leido:Date.now(), carteras, estado, resultados, aprend};
+    let aprend=null, pred=null; try{ aprend=await get('aprendizaje.json'); }catch(e){} try{ pred=await get('predicciones.json'); }catch(e){}
+    S.piloto={leido:Date.now(), carteras, estado, resultados, aprend, pred};
     const n=comprobarMisSorteos(); guardar();
     if(manual) toast('Piloto actualizado'+(n?' · '+n+' apuestas tuyas comprobadas':''));
     else if(n) toast(n+' apuestas tuyas comprobadas solas');
@@ -823,7 +825,7 @@ function tarjetaPilotoHoy(){
 }
 function fmtFH(iso){ if(!iso) return '—'; return fmtF(iso)+' '+String(iso).slice(11,16); }
 function vPiloto(){
-  const subs=[['resumen','Resumen'],['sorteos','Sorteos'],['deportes','Deportes'],['quiniela','Quiniela'],['aprende','Aprendizaje'],['lab','Laboratorio']];
+  const subs=[['pred','Predicciones'],['resumen','Resumen'],['sorteos','Sorteos'],['deportes','Apuestas'],['quiniela','Quiniela'],['aprende','Cerebro'],['lab','Laboratorio']];
   let h=`<div class="sub">${subs.map(([id,t])=>`<button data-subp="${id}" class="${subP===id?'on':''}">${t}</button>`).join('')}</div>`;
   if(subP==='lab') return h+vLab();
   const P=S.piloto;
@@ -835,6 +837,23 @@ function vPiloto(){
       <table>${Object.entries(E.fuentes||{}).map(([k,v])=>`<tr><td>${esc(NOMBRE_JID[k]||'Fútbol')}</td><td class="n ${v.ok?'ver':'roj'}">${v.ok?'✔ datos al día':'✖ sin datos'}</td></tr>`).join('')}</table>
       ${err.map(e=>`<div class="aviso r">${esc(e)}</div>`).join('')}
       <button class="sec peq" data-act="pilotoAct" style="margin-top:6px">Actualizar</button></div>`+tarjetaPilotoHoy().replace('<h2>Piloto automático</h2>','<h2>Dinero ficticio</h2>').replace(/<button[^>]*verPiloto[^>]*>.*?<\/button>/,'');
+  }
+  if(subP==='pred'){
+    const L=((P.pred||{}).partidos||[]).filter(m=>!ligaPred||m.liga===ligaPred);
+    const ligas=[...new Set(((P.pred||{}).partidos||[]).map(m=>m.liga))].sort();
+    const orden = ordenPred==='prob' ? L.slice().sort((a,b)=>b.prob_signo-a.prob_signo) : ordenPred==='valor' ? L.slice().sort((a,b)=>Math.max(...b.valor.map(v=>v??-9))-Math.max(...a.valor.map(v=>v??-9))) : L;
+    const ex=(A.cerebro||{}).examen;
+    return h+`<div class="card"><h2>Predicciones de los próximos 7 días</h2>
+      <p class="muted">${ex?`En partidos que no había visto, el cerebro acierta el signo más probable el <b>${fmtP(ex.mezcla.acierto,1)}</b> de las veces (las cuotas solas, ${fmtP(ex.cuotas.acierto,1)}).`:'Aún aprendiendo.'} Ni el favorito más claro es seguro.</p>
+      <div class="row"><div><label>Ordenar</label><select id="pOrden"><option value="prob" ${ordenPred==='prob'?'selected':''}>Más probables primero</option><option value="valor" ${ordenPred==='valor'?'selected':''}>Más valor primero</option><option value="fecha" ${ordenPred==='fecha'?'selected':''}>Por fecha</option></select></div>
+      <div><label>Liga</label><select id="pLiga"><option value="">Todas</option>${ligas.map(l=>`<option ${l===ligaPred?'selected':''}>${esc(l)}</option>`).join('')}</select></div></div></div>
+    ${orden.slice(0,60).map(m=>{ const vmax=Math.max(...m.valor.map(v=>v??-9)), iv=m.valor.indexOf(vmax);
+      return `<div class="partido"><div class="t"><span>${esc(m.partido)}</span><span class="tag ${m.prob_signo>=.6?'v':''}">${esc(m.signo)} · ${fmtP(m.prob_signo,0)}</span></div>
+      <div class="muted">${esc(m.liga)} · ${esc(fmtF(m.fecha))} ${esc(m.hora||'')}</div>
+      <div class="bar" style="display:flex;margin:6px 0"><i style="width:${m.p[0]*100}%;background:var(--tinta)"></i><i style="width:${m.p[1]*100}%;background:#9aa3ad"></i><i style="width:${m.p[2]*100}%;background:var(--naranja)"></i></div>
+      <div class="muted">1 ${fmtP(m.p[0],0)} · X ${fmtP(m.p[1],0)} · 2 ${fmtP(m.p[2],0)}${m.goles?` · goles esperados ${fmtN(m.goles[0],1)}-${fmtN(m.goles[1],1)}`:''}</div>
+      ${m.marcadores&&m.marcadores.length?`<div class="muted">Marcadores: ${m.marcadores.map(x=>esc(x.r)+' ('+fmtP(x.p,0)+')').join(' · ')}</div>`:''}
+      ${vmax>0.02?`<div class="ver" style="font-size:14px">Valor en ${SIG[iv]} @ ${fmtN(m.cuotas_max[iv],2)} (+${fmtP(vmax,1)})</div>`:''}</div>`;}).join('')||'<div class="card muted">No hay partidos con cuotas en los próximos días.</div>'}`;
   }
   if(subP==='sorteos'){
     const sor=C.carteras||[]; const R=P.resultados||{};
@@ -876,7 +895,15 @@ function vPiloto(){
       <h3>Por liga</h3><table>${Object.entries(A.alfa_liga||{}).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">${fmtN(v,2)}</td></tr>`).join('')}</table>
       <h3>¿Dicen la verdad las cuotas?</h3><table><tr><th>Cuando dicen</th><th class="n">Casos</th><th class="n">Media</th><th class="n">Pasó</th></tr>
       ${(A.tramos||[]).map(t=>`<tr><td>${esc(t.tramo)}</td><td class="n">${fmtN(t.casos)}</td><td class="n">${fmtP(t.dicen,0)}</td><td class="n">${fmtP(t.pasa,0)}</td></tr>`).join('')}</table>
-      <p class="muted">Las pantallas de Quiniela y Deportes usan esta corrección mientras tú no tengas 30 pronósticos propios.</p></div>`;
+      <p class="muted">Las pantallas de Quiniela y Deportes usan esta corrección mientras tú no tengas 30 pronósticos propios.</p></div>
+      ${(()=>{ const c=A.cerebro||{}, ex=c.examen; if(!ex) return ''; return `<div class="card"><h2>Examen del cerebro</h2>
+      <p class="muted">Aprende con ${fmtN(c.partidos_aprende)} partidos y se examina con otros ${fmtN(c.partidos_examen)} más recientes que no ha visto.</p>
+      <table><tr><th></th><th class="n">Acierta</th><th class="n">Error</th></tr>
+      <tr><td>Solo cuotas</td><td class="n">${fmtP(ex.cuotas.acierto,1)}</td><td class="n">${fmtN(ex.cuotas.logloss,4)}</td></tr>
+      <tr><td>Solo su modelo</td><td class="n">${fmtP(ex.modelo.acierto,1)}</td><td class="n">${fmtN(ex.modelo.logloss,4)}</td></tr>
+      <tr><td><b>Mezcla</b></td><td class="n">${fmtP(ex.mezcla.acierto,1)}</td><td class="n">${fmtN(ex.mezcla.logloss,4)}</td></tr></table>
+      <p>${c.usa_modelo?'<span class="ver">La mezcla mejora a las cuotas: el cerebro está usando su propia opinión.</span>':'<span class="amb">Todavía no mejora a las cuotas, así que usa las cuotas corregidas. Volverá a examinarse cada día.</span>'}</p>
+      <p class="muted">Pesos aprendidos: cuotas ${fmtN((c.pesos||{}).cuotas,2)} · modelo propio ${fmtN((c.pesos||{}).modelo,2)}. Error: cuanto más bajo, mejor.</p></div>`; })()}`;
   }
   return h;
 }

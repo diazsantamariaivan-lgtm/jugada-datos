@@ -9,6 +9,7 @@ Qué aprende:
   * Quiniela de práctica: con los próximos 14 partidos de Primera y Segunda juega un boleto y cuenta aciertos.
 """
 import csv, io, json, math, os, random, secrets, urllib.request, datetime as dt
+import modelo
 
 RNG = random.SystemRandom()
 CAPITAL = 1000.0
@@ -103,9 +104,8 @@ def log_loss(muestras, a):
     return -sum(math.log(max(ajustar(p, a)[o], 1e-9)) for p, o in muestras) / len(muestras)
 
 # ---------------- estrategias ----------------
-def apuesta_de(c, params, alfa):
-    """Mejor selección de un partido para una estrategia, o None si no hay valor suficiente."""
-    p = ajustar(c['p'], alfa)
+def apuesta_de(c, params, p):
+    """Mejor selección de un partido para una estrategia (p = probabilidades finales del cerebro)."""
     mejor = None
     for i in range(3):
         cu = c['max'][i]
@@ -118,11 +118,11 @@ def apuesta_de(c, params, alfa):
             mejor = {'i': i, 'cuota': cu, 'p': p[i], 'valor': valor, 'frac': min(kelly, 0.05)}
     return mejor
 
-def backtest(partidos, params, alfa_liga, alfa_global):
+def backtest(partidos, params):
     """Prueba una estrategia con partidos ya jugados. Devuelve ROI y nº de apuestas."""
     saldo, apostado, ganado, n = CAPITAL, 0.0, 0.0, 0
     for m in partidos:
-        a = apuesta_de(m['c'], params, alfa_liga.get(m['div'], alfa_global))
+        a = apuesta_de(m['c'], params, m['pf'])
         if not a or saldo < 1:
             continue
         imp = max(1.0, round(a['frac'] * saldo, 2))
@@ -220,8 +220,12 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
                 c = cuotas(r)
                 k = clave(div, fe, r['HomeTeam'], r['AwayTeam'])
                 resultados_map[k] = {'o': SEL.index(ftr), 'g': f"{r.get('FTHG','')}-{r.get('FTAG','')}"}
-                if c:
-                    jugados.append({'div': div, 'fecha': fe, 'c': c, 'o': SEL.index(ftr), 'temp': atras})
+                try:
+                    gl, gv = int(float(r.get('FTHG'))), int(float(r.get('FTAG')))
+                except (TypeError, ValueError):
+                    continue
+                jugados.append({'div': div, 'fecha': fe, 'c': c, 'o': SEL.index(ftr), 'temp': atras,
+                                'local': r['HomeTeam'].strip(), 'visit': r['AwayTeam'].strip(), 'gl': gl, 'gv': gv})
     try:
         prox = _csv(FUENTE + 'fixtures.csv')
     except Exception as e:
@@ -232,11 +236,12 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
     estado['fuentes']['futbol'] = {'ok': bool(jugados), 'partidos_jugados': len(jugados), 'proximos': len(prox)}
 
     # 2. calibración aprendida (global y por liga)
-    muestras = [(m['c']['p'], m['o']) for m in jugados]
+    con_cuotas = [m for m in jugados if m['c']]
+    muestras = [(m['c']['p'], m['o']) for m in con_cuotas]
     alfa_global = ajustar_alfa(muestras)
     alfa_liga = {}
     for div in LIGAS:
-        ms = [(m['c']['p'], m['o']) for m in jugados if m['div'] == div]
+        ms = [(m['c']['p'], m['o']) for m in con_cuotas if m['div'] == div]
         if len(ms) >= 300:
             alfa_liga[div] = ajustar_alfa(ms)
     aprend = {'actualizado': ahora.isoformat(timespec='minutes'), 'partidos': len(muestras), 'alfa': alfa_global,
@@ -254,11 +259,33 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
             tramos.append({'tramo': f'{lo}-{lo+10} %', 'casos': n, 'dicen': round(sp / n, 4), 'pasa': round(ok / n, 4)})
     aprend['tramos'] = tramos
 
+    # 2b. el cerebro: fuerza de equipos + mezcla aprendida con las cuotas (examinada con partidos no vistos)
+    por_liga = {}
+    for m in jugados:
+        m['fecha_d'] = dt.date.fromisoformat(m['fecha'])
+        por_liga.setdefault(m['div'], []).append({'fecha': m['fecha_d'], 'local': m['local'], 'visit': m['visit'],
+                                                  'gl': m['gl'], 'gv': m['gv'], 'o': m['o'],
+                                                  'pm': m['c']['p'] if m['c'] else None, 'ref': m})
+    cerebro = modelo.entrenar(por_liga, hoy)
+    W = cerebro.get('W')
+    for P in por_liga.values():
+        for x in P:
+            x['ref']['pd'] = x.get('pd')
+    def final(div, pm, pd):
+        if W and pd:
+            return modelo.mezclar(W, pm, pd)
+        return ajustar(pm, alfa_liga.get(div, alfa_global))
+    for m in con_cuotas:
+        m['pf'] = final(m['div'], m['c']['p'], m.get('pd'))
+    fuerzas = {div: modelo.ajustar_fuerzas(P, hoy + dt.timedelta(days=1)) for div, P in por_liga.items()}
+    aprend['cerebro'] = {k: v for k, v in cerebro.items() if k != 'W'}
+    aprend['cerebro']['usa_modelo'] = bool(W)
+
     # 3. primeras carteras: se prueban con la temporada pasada antes de arrancar
-    pasada = [m for m in jugados if m['temp'] == 1]
+    pasada = [m for m in con_cuotas if m['temp'] == 1]
     if not F['carteras']:
         for p in VARIANTES_INICIALES:
-            F['carteras'].append(nueva_cartera(p, hoy.isoformat(), bt=backtest(pasada, p, alfa_liga, alfa_global)))
+            F['carteras'].append(nueva_cartera(p, hoy.isoformat(), bt=backtest(pasada, p)))
 
     # 4. resolver apuestas abiertas
     nuevas_res = 0
@@ -280,8 +307,32 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
         c['apuestas'] = [a for a in c['apuestas'] if a['estado'] == 'pendiente'] + \
                         [a for a in c['apuestas'] if a['estado'] != 'pendiente'][-60:]
 
-    # 5. nuevas apuestas con los próximos partidos (hasta 4 días vista)
-    nuevas_ap = 0
+    # 5. predicciones de los próximos 7 días y nuevas apuestas (hasta 4 días vista)
+    nuevas_ap = 0; predicciones = []
+    for r in prox:
+        div = (r.get('Div') or '').strip(); fe = fecha_iso(r.get('Date'))
+        if div not in LIGAS or not fe or not (0 <= (dt.date.fromisoformat(fe) - hoy).days <= 7):
+            continue
+        c_ = cuotas(r)
+        if not c_:
+            continue
+        pr = modelo.predecir(fuerzas.get(div), r['HomeTeam'].strip(), r['AwayTeam'].strip())
+        pf = final(div, c_['p'], pr['p'] if pr else None)
+        r['_pf'] = pf
+        marc = []
+        if pr:
+            M = pr['M']; idx = sorted(((M[i, j], i, j) for i in range(6) for j in range(6)), reverse=True)[:3]
+            marc = [{'r': f'{i}-{j}', 'p': round(float(v), 4)} for v, i, j in idx]
+        k = max(range(3), key=lambda i: pf[i])
+        predicciones.append({'liga': LIGAS[div], 'div': div, 'fecha': fe, 'hora': r.get('Time', ''),
+                             'partido': f"{r['HomeTeam']} - {r['AwayTeam']}", 'p': [round(x, 4) for x in pf],
+                             'p_cuotas': [round(x, 4) for x in c_['p']],
+                             'p_modelo': [round(x, 4) for x in pr['p']] if pr else None,
+                             'goles': [round(pr['lh'], 2), round(pr['la'], 2)] if pr else None,
+                             'marcadores': marc, 'signo': SIGNO[SEL[k]], 'prob_signo': round(pf[k], 4),
+                             'cuotas_max': c_['max'], 'valor': [round(c_['max'][i] * pf[i] - 1, 4) if c_['max'][i] else None for i in range(3)]})
+    predicciones.sort(key=lambda x: (x['fecha'], x['hora']))
+    escribir('predicciones.json', {'actualizado': ahora.isoformat(timespec='minutes'), 'partidos': predicciones})
     for r in prox:
         div = (r.get('Div') or '').strip(); fe = fecha_iso(r.get('Date'))
         if div not in LIGAS or not fe:
@@ -296,7 +347,7 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
         for c in F['carteras']:
             if not c['activa'] or any(a['clave'] == k for a in c['apuestas']):
                 continue
-            a = apuesta_de(c_, c['params'], alfa_liga.get(div, alfa_global))
+            a = apuesta_de(c_, c['params'], r.get('_pf') or ajustar(c_['p'], alfa_liga.get(div, alfa_global)))
             if not a:
                 continue
             imp = max(1.0, round(a['frac'] * c['saldo'], 2))
@@ -331,7 +382,7 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
             padre = buenas[0] if buenas else (RNG.choice(activas) if activas else None)
             base = padre['params'] if padre else RNG.choice(VARIANTES_INICIALES)
             candidatos = [mutar(base) for _ in range(6)]
-            probados = [(p, backtest(pasada, p, alfa_liga, alfa_global)) for p in candidatos]
+            probados = [(p, backtest(pasada, p)) for p in candidatos]
             probados = [x for x in probados if x[1]['n'] >= 30] or probados
             p, bt = max(probados, key=lambda x: x[1]['roi'])
             nueva = nueva_cartera(p, hoy.isoformat(), padre['id'] if padre else None, bt)
@@ -361,12 +412,13 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
             if div in ('SP1', 'SP2') and fe and 0 <= (dt.date.fromisoformat(fe) - hoy).days <= 7:
                 c_ = cuotas(r)
                 if c_:
+                    c_ = dict(c_, p=r.get('_pf') or c_['p'])
                     cand.append({'clave': clave(div, fe, r['HomeTeam'], r['AwayTeam']), 'fecha': fe,
                                  'partido': f"{r['HomeTeam']} - {r['AwayTeam']}", 'c': c_, 'div': div})
         cand.sort(key=lambda m: (m['div'], m['fecha']))
         if len(cand) >= 14:
             ps = cand[:14]
-            marcas, cols, p14 = plan_quiniela(ps, alfa_liga.get('SP1', alfa_global), 8)
+            marcas, cols, p14 = plan_quiniela(ps, 1.0, 8)
             fav = [[max(range(3), key=lambda i: m['c']['p'][i])] for m in ps]
             F['quinielas'].append({'id': secrets.token_hex(4), 'creada': hoy.isoformat(),
                                    'hasta': max(m['fecha'] for m in ps), 'estado': 'pendiente',
@@ -385,6 +437,10 @@ def ejecutar(ahora, carteras, estado, leer, escribir):
     resumen.insert(0, f'Deportes: {nuevas_ap} apuestas nuevas, {nuevas_res} resueltas, total {total:+.2f} € (ficticio)')
     if mejor and mejor.get('apostado_res'):
         resumen.insert(1, f"Mejor ahora: {mejor['nombre']} ({r_(mejor)*100:+.1f} %)")
-    resumen.insert(2 if mejor else 1, f'Aprendido con {len(muestras)} partidos: α = {alfa_global:.2f}')
+    ex = cerebro.get('examen')
+    if ex:
+        resumen.insert(2 if mejor else 1, f"Cerebro: acierta el {ex['mezcla']['acierto']*100:.1f} % en partidos no vistos (cuotas solas {ex['cuotas']['acierto']*100:.1f} %)" + ('' if W else ' · aún no mejora a las cuotas, usa las cuotas'))
+    else:
+        resumen.insert(2 if mejor else 1, f'Aprendido con {len(muestras)} partidos: α = {alfa_global:.2f}')
     escribir('aprendizaje.json', aprend)
     return resumen

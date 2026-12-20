@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Instalar calculadora (numpy)
+        run: pip install --quiet numpy
       - name: Ejecutar piloto
         env:
           NTFY_TEMA: ${{ secrets.NTFY_TEMA }}
