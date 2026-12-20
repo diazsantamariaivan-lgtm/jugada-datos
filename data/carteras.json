@@ -1,5 +1,5 @@
 {
- "version": "1.2.0",
+ "version": "1.3.0",
  "inicio": "2026-12-20",
  "carteras": [
   {
@@ -565,7 +565,7 @@
    "apuestas": []
   }
  ],
- "actualizado": "2026-12-20T22:08+01:00",
+ "actualizado": "2026-12-20T22:13+01:00",
  "futbol": {
   "carteras": [
    {
@@ -923,5 +923,44 @@
   "retiradas": [],
   "quinielas": [],
   "ultima_evolucion": "2026-12-20"
- }
+ },
+ "nacional": [
+  {
+   "id": "LNAC-azar",
+   "nombre": "Un décimo al azar en cada sorteo",
+   "inicial": 1000.0,
+   "apostado": 20.0,
+   "ganado": 0.0,
+   "apuestas": [
+    {
+     "id": "03a9f769",
+     "fecha": "2026-12-22",
+     "sorteo": "SORTEO EXTRAORDINARIO DE NAVIDAD",
+     "numero": "89669",
+     "importe": 20.0,
+     "estado": "pendiente",
+     "premio": 0.0
+    }
+   ]
+  },
+  {
+   "id": "LNAC-fijo",
+   "nombre": "Siempre el mismo número",
+   "fijo": "52494",
+   "inicial": 1000.0,
+   "apostado": 20.0,
+   "ganado": 0.0,
+   "apuestas": [
+    {
+     "id": "14d0a445",
+     "fecha": "2026-12-22",
+     "sorteo": "SORTEO EXTRAORDINARIO DE NAVIDAD",
+     "numero": "52494",
+     "importe": 20.0,
+     "estado": "pendiente",
+     "premio": 0.0
+    }
+   ]
+  }
+ ]
 }
