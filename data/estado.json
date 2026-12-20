@@ -1,18 +1,26 @@
 {
- "version": "1.1.0",
- "actualizado": "2026-12-20T21:24+01:00",
+ "version": "1.1.1",
+ "actualizado": "2026-12-20T21:34+01:00",
  "fuentes": {
   "BONO": {
-   "ok": false
+   "ok": true,
+   "recibidos": 70,
+   "nuevos": 70
   },
   "LAPR": {
-   "ok": false
+   "ok": true,
+   "recibidos": 30,
+   "nuevos": 30
   },
   "EMIL": {
-   "ok": false
+   "ok": true,
+   "recibidos": 20,
+   "nuevos": 20
   },
   "ELGR": {
-   "ok": false
+   "ok": true,
+   "recibidos": 10,
+   "nuevos": 10
   },
   "futbol": {
    "ok": true,
@@ -20,10 +28,5 @@
    "proximos": 179
   }
  },
- "errores": [
-  "BONO: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)",
-  "LAPR: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)",
-  "EMIL: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)",
-  "ELGR: no se pudieron bajar resultados (HTTPError: HTTP Error 406: Not Acceptable)"
- ]
+ "errores": []
 }
