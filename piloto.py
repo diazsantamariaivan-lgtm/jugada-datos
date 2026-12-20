@@ -10,7 +10,7 @@ Todo es dinero ficticio: no compra nada de verdad.
 import json, os, re, random, secrets, sys, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 
-VERSION = '1.1.1'
+VERSION = '1.2.0'
 CAPITAL = 1000.0
 TZ = ZoneInfo('Europe/Madrid')
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -236,6 +236,16 @@ def main():
             estado['errores'].append(f'{jid}: no se pudieron bajar resultados ({type(e).__name__}: {e})')
         if jid in resultados:  # guardar solo los 150 últimos sorteos
             resultados[jid] = dict(sorted(resultados[jid].items())[-150:])
+
+    # 1b. Lotería Nacional (jueves, sábados, Navidad, El Niño...): se guarda tal cual llega para preparar la comprobación de décimos
+    try:
+        ln = descargar('LNAC', hoy - dt.timedelta(days=40), hoy)
+        os.makedirs(os.path.join(DATA, 'muestras'), exist_ok=True)
+        escribir('muestras/LNAC.json', ln)
+        estado['fuentes']['LNAC'] = {'ok': True, 'recibidos': len(ln)}
+    except Exception as e:
+        estado['fuentes']['LNAC'] = {'ok': False}
+        estado['errores'].append(f'LNAC: no se pudieron bajar resultados ({type(e).__name__}: {e})')
 
     # carteras: una por juego y estrategia
     existentes = {c['id'] for c in carteras['carteras']}
