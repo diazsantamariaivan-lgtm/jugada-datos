@@ -10,7 +10,7 @@ Todo es dinero ficticio: no compra nada de verdad.
 import json, os, re, random, secrets, sys, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 
-VERSION = '1.1.0'
+VERSION = '1.1.1'
 CAPITAL = 1000.0
 TZ = ZoneInfo('Europe/Madrid')
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -54,8 +54,8 @@ def descargar(jid, desde, hasta):
                                 'fechaInicioInclusiva': desde.strftime('%Y%m%d'),
                                 'fechaFinInclusiva': hasta.strftime('%Y%m%d')})
     req = urllib.request.Request(URL + '?' + q, headers={
-        'User-Agent': 'Mozilla/5.0 (piloto La Jugada, 2 consultas al dia)',
-        'Accept': 'application/json'})
+        'User-Agent': 'LaJugada-piloto/1.1 (uso personal, 2 consultas al dia por juego)',
+        'Accept': '*/*'})
     with urllib.request.urlopen(req, timeout=40) as r:
         datos = json.loads(r.read().decode('utf-8'))
     return datos if isinstance(datos, list) else []
