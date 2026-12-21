@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T02:34+01:00",
+ "actualizado": "2026-12-21T19:53+01:00",
  "sorteos": [
   {
    "jid": "ELGR",
@@ -39,13 +39,13 @@
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.31,
+   "menos_gente": 1.35,
    "prob_primera": 7.151123842018516e-08,
    "devuelve": 0.55,
    "mejor_estrategia": {
     "nombre": "Al azar",
     "devuelto": 0.0,
-    "apuestas": 1
+    "apuestas": 2
    }
   },
   {
@@ -64,7 +64,7 @@
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.32,
+   "menos_gente": 1.33,
    "prob_primera": 7.151123842018516e-09,
    "devuelve": 0.419,
    "mejor_estrategia": {
@@ -91,10 +91,14 @@
     4
    ],
    "pop": 0.75,
-   "menos_gente": 1.41,
+   "menos_gente": 1.38,
    "prob_primera": 7.1511238420185165e-09,
    "devuelve": 0.361,
-   "mejor_estrategia": null
+   "mejor_estrategia": {
+    "nombre": "Al azar",
+    "devuelto": 0.0,
+    "apuestas": 1
+   }
   }
  ],
  "nacional": [
