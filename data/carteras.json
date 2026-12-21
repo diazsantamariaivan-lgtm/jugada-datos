@@ -565,7 +565,7 @@
    "apuestas": []
   }
  ],
- "actualizado": "2026-12-20T22:51+01:00",
+ "actualizado": "2026-12-21T02:34+01:00",
  "futbol": {
   "carteras": [
    {
@@ -929,7 +929,7 @@
    "id": "LNAC-azar",
    "nombre": "Un décimo al azar en cada sorteo",
    "inicial": 1000.0,
-   "apostado": 20.0,
+   "apostado": 23.0,
    "ganado": 0.0,
    "apuestas": [
     {
@@ -940,6 +940,15 @@
      "importe": 20.0,
      "estado": "pendiente",
      "premio": 0.0
+    },
+    {
+     "id": "d40976d7",
+     "fecha": "2026-12-24",
+     "sorteo": "SORTEO DEL JUEVES",
+     "numero": "80473",
+     "importe": 3.0,
+     "estado": "pendiente",
+     "premio": 0.0
     }
    ]
   },
@@ -948,7 +957,7 @@
    "nombre": "Siempre el mismo número",
    "fijo": "52494",
    "inicial": 1000.0,
-   "apostado": 20.0,
+   "apostado": 23.0,
    "ganado": 0.0,
    "apuestas": [
     {
@@ -957,6 +966,15 @@
      "sorteo": "SORTEO EXTRAORDINARIO DE NAVIDAD",
      "numero": "52494",
      "importe": 20.0,
+     "estado": "pendiente",
+     "premio": 0.0
+    },
+    {
+     "id": "de212565",
+     "fecha": "2026-12-24",
+     "sorteo": "SORTEO DEL JUEVES",
+     "numero": "52494",
+     "importe": 3.0,
      "estado": "pendiente",
      "premio": 0.0
     }

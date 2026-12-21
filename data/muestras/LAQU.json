@@ -105,8 +105,8 @@
     "local": "Deportivo (m)",
     "idVisitante": 12,
     "visitante": "Real Madrid (m)",
-    "signo": null,
-    "marcador": null,
+    "signo": "2",
+    "marcador": "0 - 3",
     "fecha": "20-12-2026",
     "hora": "21:00",
     "fecha_completa": "2026-12-20 21:00:00"
@@ -129,8 +129,8 @@
     "local": "Castellón (m)",
     "idVisitante": 564,
     "visitante": "Granada (m)",
-    "signo": null,
-    "marcador": null,
+    "signo": "1",
+    "marcador": "1 - 0",
     "fecha": "20-12-2026",
     "hora": "21:00",
     "fecha_completa": "2026-12-20 21:00:00"
