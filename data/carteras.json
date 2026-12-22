@@ -816,7 +816,7 @@
    "apuestas": []
   }
  ],
- "actualizado": "2026-12-22T04:31+01:00",
+ "actualizado": "2026-12-22T17:41+01:00",
  "futbol": {
   "carteras": [
    {
@@ -828,10 +828,10 @@
      "cuota_max": 4.0
     },
     "inicial": 1000.0,
-    "saldo": 985.57,
-    "apostado": 44.89,
+    "saldo": 968.75,
+    "apostado": 61.71,
     "ganado": 30.46,
-    "n": 3,
+    "n": 4,
     "resueltas": 3,
     "aciertos": 2,
     "activa": true,
@@ -893,6 +893,22 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "bf6cf7b0",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 16.82,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 44.89
@@ -906,10 +922,10 @@
      "cuota_max": 6.0
     },
     "inicial": 1000.0,
-    "saldo": 973.42,
-    "apostado": 26.58,
+    "saldo": 956.8,
+    "apostado": 43.2,
     "ganado": 0.0,
-    "n": 1,
+    "n": 2,
     "resueltas": 1,
     "aciertos": 0,
     "activa": true,
@@ -937,6 +953,22 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "e638354b",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 16.62,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 26.58
@@ -1019,10 +1051,10 @@
      "cuota_max": 3.0
     },
     "inicial": 1000.0,
-    "saldo": 989.37,
-    "apostado": 10.63,
+    "saldo": 982.61,
+    "apostado": 17.39,
     "ganado": 0.0,
-    "n": 1,
+    "n": 2,
     "resueltas": 1,
     "aciertos": 0,
     "activa": true,
@@ -1050,6 +1082,22 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "e4f68250",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 6.76,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 10.63
@@ -1115,10 +1163,10 @@
      "cuota_max": 2.2
     },
     "inicial": 1000.0,
-    "saldo": 991.23,
-    "apostado": 27.07,
+    "saldo": 981.08,
+    "apostado": 37.22,
     "ganado": 18.3,
-    "n": 3,
+    "n": 4,
     "resueltas": 3,
     "aciertos": 2,
     "activa": true,
@@ -1180,6 +1228,22 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "4b54ffad",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 10.15,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 27.07

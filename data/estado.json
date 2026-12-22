@@ -1,16 +1,16 @@
 {
  "version": "1.6.0",
- "actualizado": "2026-12-22T04:31+01:00",
+ "actualizado": "2026-12-22T17:41+01:00",
  "fuentes": {
   "BONO": {
    "ok": true,
    "recibidos": 10,
-   "nuevos": 1
+   "nuevos": 0
   },
   "LAPR": {
    "ok": true,
    "recibidos": 5,
-   "nuevos": 1
+   "nuevos": 0
   },
   "EMIL": {
    "ok": true,
@@ -30,7 +30,7 @@
   "futbol": {
    "ok": true,
    "partidos_jugados": 11113,
-   "proximos": 179
+   "proximos": 10
   }
  },
  "errores": []
