@@ -1,336 +1,23 @@
 {
- "actualizado": "2026-12-21T19:53+01:00",
- "partidos": [
-  {
-   "liga": "Turquía",
-   "div": "T1",
-   "fecha": "2026-12-21",
-   "hora": "17:00",
-   "partido": "Trabzonspor - Kocaelispor",
-   "p": [
-    0.683,
-    0.1884,
-    0.1286
-   ],
-   "p_cuotas": [
-    0.6389,
-    0.2049,
-    0.1562
-   ],
-   "p_modelo": [
-    0.5801,
-    0.2764,
-    0.1435
-   ],
-   "goles": [
-    1.48,
-    0.6
-   ],
-   "marcadores": [
-    {
-     "r": "1-0",
-     "p": 0.1781
-    },
-    {
-     "r": "2-0",
-     "p": 0.1367
-    },
-    {
-     "r": "0-0",
-     "p": 0.1315
-    }
-   ],
-   "signo": "1",
-   "prob_signo": 0.683,
-   "cuotas_max": [
-    1.48,
-    4.8,
-    6.4
-   ],
-   "valor": [
-    0.0109,
-    -0.0956,
-    -0.1773
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-21",
-   "hora": "18:45",
-   "partido": "Rio Ave - Benfica",
-   "p": [
-    0.0367,
-    0.0816,
-    0.8817
-   ],
-   "p_cuotas": [
-    0.0584,
-    0.1061,
-    0.8355
-   ],
-   "p_modelo": [
-    0.0447,
-    0.1024,
-    0.8528
-   ],
-   "goles": [
-    0.68,
-    3.19
-   ],
-   "marcadores": [
-    {
-     "r": "0-3",
-     "p": 0.1132
-    },
-    {
-     "r": "0-2",
-     "p": 0.1063
-    },
-    {
-     "r": "0-4",
-     "p": 0.0904
-    }
-   ],
-   "signo": "2",
-   "prob_signo": 0.8817,
-   "cuotas_max": [
-    19.0,
-    10.0,
-    1.14
-   ],
-   "valor": [
-    -0.3032,
-    -0.1836,
-    0.0051
-   ]
-  },
-  {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-21",
-   "hora": "19:30",
-   "partido": "Celta B - Eldense",
-   "p": [
-    0.3453,
-    0.2935,
-    0.3612
-   ],
-   "p_cuotas": [
-    0.3583,
-    0.282,
-    0.3597
-   ],
-   "p_modelo": [
-    0.4306,
-    0.255,
-    0.3144
-   ],
-   "goles": [
-    1.62,
-    1.36
-   ],
-   "marcadores": [
-    {
-     "r": "1-1",
-     "p": 0.1185
-    },
-    {
-     "r": "2-1",
-     "p": 0.0907
-    },
-    {
-     "r": "1-2",
-     "p": 0.076
-    }
-   ],
-   "signo": "2",
-   "prob_signo": 0.3612,
-   "cuotas_max": [
-    2.65,
-    3.4,
-    2.65
-   ],
-   "valor": [
-    -0.0849,
-    -0.0022,
-    -0.0428
-   ]
-  },
-  {
-   "liga": "Premier League",
-   "div": "E0",
-   "fecha": "2026-12-21",
-   "hora": "20:00",
-   "partido": "Chelsea - Aston Villa",
-   "p": [
-    0.4918,
-    0.252,
-    0.2562
-   ],
-   "p_cuotas": [
-    0.4761,
-    0.2481,
-    0.2758
-   ],
-   "p_modelo": [
-    0.4596,
-    0.2128,
-    0.3277
-   ],
-   "goles": [
-    2.18,
-    1.83
-   ],
-   "marcadores": [
-    {
-     "r": "2-1",
-     "p": 0.0787
-    },
-    {
-     "r": "1-1",
-     "p": 0.0767
-    },
-    {
-     "r": "2-2",
-     "p": 0.0722
-    }
-   ],
-   "signo": "1",
-   "prob_signo": 0.4918,
-   "cuotas_max": [
-    2.0,
-    3.9,
-    3.55
-   ],
-   "valor": [
-    -0.0165,
-    -0.0171,
-    -0.0905
-   ]
-  },
-  {
-   "liga": "LaLiga",
-   "div": "SP1",
-   "fecha": "2026-12-21",
-   "hora": "20:00",
-   "partido": "Ath Bilbao - Betis",
-   "p": [
-    0.5146,
-    0.2525,
-    0.233
-   ],
-   "p_cuotas": [
-    0.491,
-    0.2521,
-    0.2569
-   ],
-   "p_modelo": [
-    0.4048,
-    0.2609,
-    0.3343
-   ],
-   "goles": [
-    1.53,
-    1.37
-   ],
-   "marcadores": [
-    {
-     "r": "1-1",
-     "p": 0.1224
-    },
-    {
-     "r": "2-1",
-     "p": 0.0882
-    },
-    {
-     "r": "1-2",
-     "p": 0.0791
-    }
-   ],
-   "signo": "1",
-   "prob_signo": 0.5146,
-   "cuotas_max": [
-    1.95,
-    3.8,
-    3.85
-   ],
-   "valor": [
-    0.0034,
-    -0.0406,
-    -0.1031
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-21",
-   "hora": "20:45",
-   "partido": "Famalicao - Porto",
-   "p": [
-    0.1088,
-    0.1961,
-    0.6951
-   ],
-   "p_cuotas": [
-    0.1403,
-    0.212,
-    0.6477
-   ],
-   "p_modelo": [
-    0.146,
-    0.2432,
-    0.6107
-   ],
-   "goles": [
-    0.73,
-    1.75
-   ],
-   "marcadores": [
-    {
-     "r": "0-1",
-     "p": 0.1398
-    },
-    {
-     "r": "0-2",
-     "p": 0.1279
-    },
-    {
-     "r": "1-1",
-     "p": 0.1136
-    }
-   ],
-   "signo": "2",
-   "prob_signo": 0.6951,
-   "cuotas_max": [
-    7.0,
-    4.6,
-    1.48
-   ],
-   "valor": [
-    -0.2384,
-    -0.098,
-    0.0288
-   ]
-  }
- ],
+ "actualizado": "2026-12-22T04:31+01:00",
+ "partidos": [],
  "recientes": [
   {
    "liga": "Premier League",
    "div": "E0",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "hora": "",
-   "partido": "Arsenal - Bournemouth",
+   "partido": "Hull - Tottenham",
    "p": [
-    0.6268,
-    0.2257,
-    0.1475
+    0.1625,
+    0.2426,
+    0.5949
    ],
-   "signo": "1",
-   "prob_signo": 0.6268,
+   "signo": "2",
+   "prob_signo": 0.5949,
    "goles": null,
    "resultado": "1",
-   "marcador": "4-1",
+   "marcador": "2-0",
    "valor": [
     null,
     null,
@@ -340,16 +27,82 @@
   {
    "liga": "Premier League",
    "div": "E0",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Brighton - Everton",
+   "partido": "Brentford - Newcastle",
    "p": [
-    0.579,
-    0.2363,
-    0.1848
+    0.4911,
+    0.2547,
+    0.2542
    ],
    "signo": "1",
-   "prob_signo": 0.579,
+   "prob_signo": 0.4911,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Premier League",
+   "div": "E0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Bournemouth - Coventry",
+   "p": [
+    0.7227,
+    0.1759,
+    0.1014
+   ],
+   "signo": "1",
+   "prob_signo": 0.7227,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Premier League",
+   "div": "E0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Leeds - Fulham",
+   "p": [
+    0.5463,
+    0.2626,
+    0.1911
+   ],
+   "signo": "1",
+   "prob_signo": 0.5463,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Premier League",
+   "div": "E0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Man City - Hull",
+   "p": [
+    0.8189,
+    0.116,
+    0.0651
+   ],
+   "signo": "1",
+   "prob_signo": 0.8189,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -362,16 +115,82 @@
   {
    "liga": "Premier League",
    "div": "E0",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Sunderland - Nott'm Forest",
+   "partido": "Liverpool - Tottenham",
    "p": [
-    0.2274,
-    0.3109,
-    0.4617
+    0.5319,
+    0.2468,
+    0.2213
    ],
-   "signo": "2",
-   "prob_signo": 0.4617,
+   "signo": "1",
+   "prob_signo": 0.5319,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Premier League",
+   "div": "E0",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Brighton - Ipswich",
+   "p": [
+    0.7657,
+    0.1523,
+    0.082
+   ],
+   "signo": "1",
+   "prob_signo": 0.7657,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Premier League",
+   "div": "E0",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Nott'm Forest - Everton",
+   "p": [
+    0.4447,
+    0.295,
+    0.2603
+   ],
+   "signo": "1",
+   "prob_signo": 0.4447,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Premier League",
+   "div": "E0",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Sunderland - Crystal Palace",
+   "p": [
+    0.4075,
+    0.2978,
+    0.2948
+   ],
+   "signo": "1",
+   "prob_signo": 0.4075,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -384,41 +203,19 @@
   {
    "liga": "Premier League",
    "div": "E0",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Coventry - Aston Villa",
+   "partido": "Arsenal - Man United",
    "p": [
-    0.2323,
-    0.269,
-    0.4987
+    0.7326,
+    0.1616,
+    0.1058
    ],
-   "signo": "2",
-   "prob_signo": 0.4987,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "0-6",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Premier League",
-   "div": "E0",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Crystal Palace - Man United",
-   "p": [
-    0.2851,
-    0.2545,
-    0.4604
-   ],
-   "signo": "2",
-   "prob_signo": 0.4604,
+   "signo": "1",
+   "prob_signo": 0.7326,
    "goles": null,
    "resultado": "1",
-   "marcador": "2-1",
+   "marcador": "3-2",
    "valor": [
     null,
     null,
@@ -428,16 +225,38 @@
   {
    "liga": "Premier League",
    "div": "E0",
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-21",
    "hora": "",
-   "partido": "Hull - Tottenham",
+   "partido": "Chelsea - Aston Villa",
    "p": [
-    0.1632,
-    0.2418,
-    0.595
+    0.4917,
+    0.2524,
+    0.2559
    ],
-   "signo": "2",
-   "prob_signo": 0.595,
+   "signo": "1",
+   "prob_signo": 0.4917,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "West Brom - Sheffield United",
+   "p": [
+    0.4504,
+    0.2984,
+    0.2512
+   ],
+   "signo": "1",
+   "prob_signo": 0.4504,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -450,19 +269,239 @@
   {
    "liga": "Championship",
    "div": "E1",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Lincoln - Norwich",
+   "partido": "Birmingham - West Ham",
    "p": [
-    0.267,
-    0.2613,
-    0.4717
+    0.3137,
+    0.2772,
+    0.4092
    ],
    "signo": "2",
-   "prob_signo": 0.4717,
+   "prob_signo": 0.4092,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Bristol City - Cardiff",
+   "p": [
+    0.3466,
+    0.2608,
+    0.3926
+   ],
+   "signo": "2",
+   "prob_signo": 0.3926,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Millwall - Charlton",
+   "p": [
+    0.5416,
+    0.2524,
+    0.206
+   ],
+   "signo": "1",
+   "prob_signo": 0.5416,
    "goles": null,
    "resultado": "X",
-   "marcador": "2-2",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Swansea - Preston",
+   "p": [
+    0.6497,
+    0.2103,
+    0.14
+   ],
+   "signo": "1",
+   "prob_signo": 0.6497,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Watford - Bolton",
+   "p": [
+    0.408,
+    0.2777,
+    0.3142
+   ],
+   "signo": "1",
+   "prob_signo": 0.408,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Burnley - Stoke",
+   "p": [
+    0.3727,
+    0.2845,
+    0.3429
+   ],
+   "signo": "1",
+   "prob_signo": 0.3727,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "3-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Derby - Lincoln",
+   "p": [
+    0.4006,
+    0.295,
+    0.3044
+   ],
+   "signo": "1",
+   "prob_signo": 0.4006,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Middlesbrough - Portsmouth",
+   "p": [
+    0.7096,
+    0.1864,
+    0.1041
+   ],
+   "signo": "1",
+   "prob_signo": 0.7096,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Norwich - Wolves",
+   "p": [
+    0.2853,
+    0.2751,
+    0.4396
+   ],
+   "signo": "2",
+   "prob_signo": 0.4396,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Southampton - Blackburn",
+   "p": [
+    0.6042,
+    0.2212,
+    0.1746
+   ],
+   "signo": "1",
+   "prob_signo": 0.6042,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Championship",
+   "div": "E1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Wrexham - QPR",
+   "p": [
+    0.4081,
+    0.301,
+    0.2909
+   ],
+   "signo": "1",
+   "prob_signo": 0.4081,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
    "valor": [
     null,
     null,
@@ -476,12 +515,12 @@
    "hora": "",
    "partido": "Barnsley - Milton Keynes Dons",
    "p": [
-    0.2818,
-    0.2447,
-    0.4735
+    0.28,
+    0.245,
+    0.475
    ],
    "signo": "2",
-   "prob_signo": 0.4735,
+   "prob_signo": 0.475,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -498,12 +537,12 @@
    "hora": "",
    "partido": "Doncaster - Oxford",
    "p": [
-    0.311,
-    0.263,
-    0.4261
+    0.3089,
+    0.2635,
+    0.4276
    ],
    "signo": "2",
-   "prob_signo": 0.4261,
+   "prob_signo": 0.4276,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -520,15 +559,279 @@
    "hora": "",
    "partido": "Peterboro - Notts County",
    "p": [
-    0.4157,
-    0.274,
-    0.3103
+    0.4143,
+    0.2752,
+    0.3104
    ],
    "signo": "1",
-   "prob_signo": 0.4157,
+   "prob_signo": 0.4143,
    "goles": null,
    "resultado": "2",
    "marcador": "1-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Cambridge - Stevenage",
+   "p": [
+    0.4615,
+    0.2921,
+    0.2464
+   ],
+   "signo": "1",
+   "prob_signo": 0.4615,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Barnsley - Huddersfield",
+   "p": [
+    0.1939,
+    0.2177,
+    0.5883
+   ],
+   "signo": "2",
+   "prob_signo": 0.5883,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "3-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Sheffield Weds - Luton",
+   "p": [
+    0.2872,
+    0.2636,
+    0.4492
+   ],
+   "signo": "2",
+   "prob_signo": 0.4492,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "AFC Wimbledon - Oxford",
+   "p": [
+    0.2364,
+    0.2664,
+    0.4972
+   ],
+   "signo": "2",
+   "prob_signo": 0.4972,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Blackpool - Burton",
+   "p": [
+    0.4933,
+    0.2553,
+    0.2514
+   ],
+   "signo": "1",
+   "prob_signo": 0.4933,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Bromley - Bradford",
+   "p": [
+    0.1668,
+    0.2395,
+    0.5937
+   ],
+   "signo": "2",
+   "prob_signo": 0.5937,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Leyton Orient - Notts County",
+   "p": [
+    0.3654,
+    0.2836,
+    0.351
+   ],
+   "signo": "1",
+   "prob_signo": 0.3654,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Plymouth - Mansfield",
+   "p": [
+    0.4504,
+    0.2628,
+    0.2868
+   ],
+   "signo": "1",
+   "prob_signo": 0.4504,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Reading - Leicester",
+   "p": [
+    0.3641,
+    0.2582,
+    0.3777
+   ],
+   "signo": "2",
+   "prob_signo": 0.3777,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Stockport - Milton Keynes Dons",
+   "p": [
+    0.5988,
+    0.231,
+    0.1703
+   ],
+   "signo": "1",
+   "prob_signo": 0.5988,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Wigan - Peterboro",
+   "p": [
+    0.4373,
+    0.2647,
+    0.298
+   ],
+   "signo": "1",
+   "prob_signo": 0.4373,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League One",
+   "div": "E2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Wycombe - Doncaster",
+   "p": [
+    0.5288,
+    0.2463,
+    0.2249
+   ],
+   "signo": "1",
+   "prob_signo": 0.5288,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
    "valor": [
     null,
     null,
@@ -542,12 +845,12 @@
    "hora": "",
    "partido": "Colchester - Port Vale",
    "p": [
-    0.2617,
-    0.2832,
-    0.4551
+    0.2606,
+    0.284,
+    0.4554
    ],
    "signo": "2",
-   "prob_signo": 0.4551,
+   "prob_signo": 0.4554,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -558,21 +861,659 @@
    ]
   },
   {
-   "liga": "Escocia",
-   "div": "SC0",
-   "fecha": "2026-12-13",
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-17",
    "hora": "",
-   "partido": "Hearts - Motherwell",
+   "partido": "Crewe - Salford",
    "p": [
-    0.6499,
-    0.1997,
-    0.1504
+    0.295,
+    0.2631,
+    0.4419
+   ],
+   "signo": "2",
+   "prob_signo": 0.4419,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Northampton - Exeter",
+   "p": [
+    0.4416,
+    0.3004,
+    0.2579
    ],
    "signo": "1",
-   "prob_signo": 0.6499,
+   "prob_signo": 0.4416,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Accrington - Chesterfield",
+   "p": [
+    0.2162,
+    0.2678,
+    0.5159
+   ],
+   "signo": "2",
+   "prob_signo": 0.5159,
    "goles": null,
    "resultado": "1",
-   "marcador": "3-0",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Gillingham - Cheltenham",
+   "p": [
+    0.5194,
+    0.2747,
+    0.2059
+   ],
+   "signo": "1",
+   "prob_signo": 0.5194,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Grimsby - Barnet",
+   "p": [
+    0.4523,
+    0.251,
+    0.2967
+   ],
+   "signo": "1",
+   "prob_signo": 0.4523,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Newport County - Oldham",
+   "p": [
+    0.4286,
+    0.2923,
+    0.2792
+   ],
+   "signo": "1",
+   "prob_signo": 0.4286,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "0-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Port Vale - Rotherham",
+   "p": [
+    0.5928,
+    0.2431,
+    0.1641
+   ],
+   "signo": "1",
+   "prob_signo": 0.5928,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Rochdale - Bristol Rvs",
+   "p": [
+    0.2506,
+    0.2724,
+    0.4769
+   ],
+   "signo": "2",
+   "prob_signo": 0.4769,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Swindon - Tranmere",
+   "p": [
+    0.3324,
+    0.2622,
+    0.4055
+   ],
+   "signo": "2",
+   "prob_signo": 0.4055,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Walsall - Shrewsbury",
+   "p": [
+    0.4906,
+    0.2606,
+    0.2487
+   ],
+   "signo": "1",
+   "prob_signo": 0.4906,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "York - Crawley Town",
+   "p": [
+    0.7091,
+    0.1716,
+    0.1193
+   ],
+   "signo": "1",
+   "prob_signo": 0.7091,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "League Two",
+   "div": "E3",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Colchester - Fleetwood Town",
+   "p": [
+    0.3177,
+    0.2881,
+    0.3942
+   ],
+   "signo": "2",
+   "prob_signo": 0.3942,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Fylde - Southend",
+   "p": [
+    0.2887,
+    0.2366,
+    0.4747
+   ],
+   "signo": "2",
+   "prob_signo": 0.4747,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Boston Utd - Yeovil",
+   "p": [
+    0.3944,
+    0.2694,
+    0.3362
+   ],
+   "signo": "1",
+   "prob_signo": 0.3944,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Hornchurch - Harrogate",
+   "p": [
+    0.1925,
+    0.2499,
+    0.5577
+   ],
+   "signo": "2",
+   "prob_signo": 0.5577,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Sutton - Kidderminster",
+   "p": [
+    0.5164,
+    0.2736,
+    0.21
+   ],
+   "signo": "1",
+   "prob_signo": 0.5164,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Woking - Eastleigh",
+   "p": [
+    0.5031,
+    0.2818,
+    0.2152
+   ],
+   "signo": "1",
+   "prob_signo": 0.5031,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Altrincham - Boreham Wood",
+   "p": [
+    0.1992,
+    0.2137,
+    0.5872
+   ],
+   "signo": "2",
+   "prob_signo": 0.5872,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Forest Green - Scunthorpe",
+   "p": [
+    0.5799,
+    0.223,
+    0.1971
+   ],
+   "signo": "1",
+   "prob_signo": 0.5799,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Worthing - Gateshead",
+   "p": [
+    0.6705,
+    0.1884,
+    0.1411
+   ],
+   "signo": "1",
+   "prob_signo": 0.6705,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Tamworth - Hartlepool",
+   "p": [
+    0.3344,
+    0.2703,
+    0.3953
+   ],
+   "signo": "2",
+   "prob_signo": 0.3953,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Halifax - Solihull",
+   "p": [
+    0.5741,
+    0.2326,
+    0.1933
+   ],
+   "signo": "1",
+   "prob_signo": 0.5741,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Wealdstone - Barrow",
+   "p": [
+    0.2893,
+    0.2757,
+    0.4351
+   ],
+   "signo": "2",
+   "prob_signo": 0.4351,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Carlisle - Aldershot",
+   "p": [
+    0.7893,
+    0.1345,
+    0.0762
+   ],
+   "signo": "1",
+   "prob_signo": 0.7893,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia",
+   "div": "SC0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Dundee United - Kilmarnock",
+   "p": [
+    0.5037,
+    0.2317,
+    0.2646
+   ],
+   "signo": "1",
+   "prob_signo": 0.5037,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia",
+   "div": "SC0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Hibernian - St Johnstone",
+   "p": [
+    0.5566,
+    0.2486,
+    0.1948
+   ],
+   "signo": "1",
+   "prob_signo": 0.5566,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia",
+   "div": "SC0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Motherwell - Dundee",
+   "p": [
+    0.5354,
+    0.252,
+    0.2126
+   ],
+   "signo": "1",
+   "prob_signo": 0.5354,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia",
+   "div": "SC0",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "St Mirren - Falkirk",
+   "p": [
+    0.4434,
+    0.2725,
+    0.2842
+   ],
+   "signo": "1",
+   "prob_signo": 0.4434,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia",
+   "div": "SC0",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Aberdeen - Celtic",
+   "p": [
+    0.1306,
+    0.183,
+    0.6864
+   ],
+   "signo": "2",
+   "prob_signo": 0.6864,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia",
+   "div": "SC0",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Rangers - Hearts",
+   "p": [
+    0.6377,
+    0.2071,
+    0.1552
+   ],
+   "signo": "1",
+   "prob_signo": 0.6377,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-1",
    "valor": [
     null,
     null,
@@ -586,15 +1527,125 @@
    "hora": "",
    "partido": "Dunfermline - Morton",
    "p": [
-    0.7737,
-    0.1521,
-    0.0742
+    0.7747,
+    0.1519,
+    0.0734
    ],
    "signo": "1",
-   "prob_signo": 0.7737,
+   "prob_signo": 0.7747,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 2",
+   "div": "SC1",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Queens Park - Raith Rvs",
+   "p": [
+    0.168,
+    0.2618,
+    0.5702
+   ],
+   "signo": "2",
+   "prob_signo": 0.5702,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 2",
+   "div": "SC1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Livingston - Dunfermline",
+   "p": [
+    0.3818,
+    0.291,
+    0.3272
+   ],
+   "signo": "1",
+   "prob_signo": 0.3818,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 2",
+   "div": "SC1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Morton - Arbroath",
+   "p": [
+    0.3854,
+    0.2954,
+    0.3192
+   ],
+   "signo": "1",
+   "prob_signo": 0.3854,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 2",
+   "div": "SC1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Partick - Ayr",
+   "p": [
+    0.6674,
+    0.1979,
+    0.1347
+   ],
+   "signo": "1",
+   "prob_signo": 0.6674,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 2",
+   "div": "SC1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Stenhousemuir - Inverness C",
+   "p": [
+    0.1363,
+    0.2364,
+    0.6273
+   ],
+   "signo": "2",
+   "prob_signo": 0.6273,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
    "valor": [
     null,
     null,
@@ -608,15 +1659,125 @@
    "hora": "",
    "partido": "Cove Rangers - East Kilbride",
    "p": [
-    0.23,
-    0.2493,
-    0.5207
+    0.2286,
+    0.2498,
+    0.5216
    ],
    "signo": "2",
-   "prob_signo": 0.5207,
+   "prob_signo": 0.5216,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 3",
+   "div": "SC2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Airdrie Utd - Ross County",
+   "p": [
+    0.1772,
+    0.2216,
+    0.6013
+   ],
+   "signo": "2",
+   "prob_signo": 0.6013,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 3",
+   "div": "SC2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "East Fife - Cove Rangers",
+   "p": [
+    0.3393,
+    0.2868,
+    0.3739
+   ],
+   "signo": "2",
+   "prob_signo": 0.3739,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 3",
+   "div": "SC2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Hamilton - Alloa",
+   "p": [
+    0.6547,
+    0.2063,
+    0.139
+   ],
+   "signo": "1",
+   "prob_signo": 0.6547,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 3",
+   "div": "SC2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Montrose - East Kilbride",
+   "p": [
+    0.157,
+    0.2057,
+    0.6373
+   ],
+   "signo": "2",
+   "prob_signo": 0.6373,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-6",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 3",
+   "div": "SC2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Queen of Sth - Peterhead",
+   "p": [
+    0.3402,
+    0.2866,
+    0.3732
+   ],
+   "signo": "2",
+   "prob_signo": 0.3732,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-4",
    "valor": [
     null,
     null,
@@ -630,12 +1791,166 @@
    "hora": "",
    "partido": "Spartans - Dumbarton",
    "p": [
-    0.5349,
-    0.2347,
-    0.2304
+    0.5354,
+    0.2351,
+    0.2295
    ],
    "signo": "1",
-   "prob_signo": 0.5349,
+   "prob_signo": 0.5354,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 4",
+   "div": "SC3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Edinburgh City - Stranraer",
+   "p": [
+    0.213,
+    0.2539,
+    0.5331
+   ],
+   "signo": "2",
+   "prob_signo": 0.5331,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 4",
+   "div": "SC3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Elgin - Spartans",
+   "p": [
+    0.375,
+    0.2817,
+    0.3433
+   ],
+   "signo": "1",
+   "prob_signo": 0.375,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "3-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 4",
+   "div": "SC3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Forfar - Dumbarton",
+   "p": [
+    0.3806,
+    0.2589,
+    0.3605
+   ],
+   "signo": "1",
+   "prob_signo": 0.3806,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 4",
+   "div": "SC3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Kelty Hearts - Clyde",
+   "p": [
+    0.3457,
+    0.2643,
+    0.39
+   ],
+   "signo": "2",
+   "prob_signo": 0.39,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-5",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Escocia 4",
+   "div": "SC3",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Stirling - Annan Athletic",
+   "p": [
+    0.3992,
+    0.2701,
+    0.3307
+   ],
+   "signo": "1",
+   "prob_signo": 0.3992,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "2-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Bayern Munich - Werder Bremen",
+   "p": [
+    0.7488,
+    0.1459,
+    0.1054
+   ],
+   "signo": "1",
+   "prob_signo": 0.7488,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Augsburg - Paderborn",
+   "p": [
+    0.6147,
+    0.204,
+    0.1813
+   ],
+   "signo": "1",
+   "prob_signo": 0.6147,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -648,129 +1963,19 @@
   {
    "liga": "Bundesliga",
    "div": "D1",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Mainz - Freiburg",
+   "partido": "Elversberg - Hamburg",
    "p": [
-    0.3977,
-    0.2769,
-    0.3254
+    0.5497,
+    0.2356,
+    0.2147
    ],
    "signo": "1",
-   "prob_signo": 0.3977,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "1-4",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Bundesliga",
-   "div": "D1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Hoffenheim - Bayern Munich",
-   "p": [
-    0.2261,
-    0.216,
-    0.5579
-   ],
-   "signo": "2",
-   "prob_signo": 0.5579,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "3-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Bundesliga",
-   "div": "D1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Werder Bremen - Leverkusen",
-   "p": [
-    0.2317,
-    0.2189,
-    0.5494
-   ],
-   "signo": "2",
-   "prob_signo": 0.5494,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "0-3",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "2. Bundesliga",
-   "div": "D2",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Bochum - Heidenheim",
-   "p": [
-    0.4288,
-    0.2542,
-    0.317
-   ],
-   "signo": "1",
-   "prob_signo": 0.4288,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "4-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "2. Bundesliga",
-   "div": "D2",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Greuther Furth - Wolfsburg",
-   "p": [
-    0.2438,
-    0.2363,
-    0.5198
-   ],
-   "signo": "2",
-   "prob_signo": 0.5198,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "0-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "2. Bundesliga",
-   "div": "D2",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Osnabruck - St Pauli",
-   "p": [
-    0.2438,
-    0.2632,
-    0.493
-   ],
-   "signo": "2",
-   "prob_signo": 0.493,
+   "prob_signo": 0.5497,
    "goles": null,
    "resultado": "X",
-   "marcador": "0-0",
+   "marcador": "1-1",
    "valor": [
     null,
     null,
@@ -778,18 +1983,84 @@
    ]
   },
   {
-   "liga": "Serie A",
-   "div": "I1",
-   "fecha": "2026-12-13",
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Lazio - Roma",
+   "partido": "Leverkusen - Ein Frankfurt",
    "p": [
-    0.2509,
-    0.2658,
-    0.4833
+    0.6836,
+    0.1656,
+    0.1508
    ],
-   "signo": "2",
-   "prob_signo": 0.4833,
+   "signo": "1",
+   "prob_signo": 0.6836,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Mainz - FC Koln",
+   "p": [
+    0.4911,
+    0.2524,
+    0.2564
+   ],
+   "signo": "1",
+   "prob_signo": 0.4911,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "RB Leipzig - Dortmund",
+   "p": [
+    0.4966,
+    0.2237,
+    0.2797
+   ],
+   "signo": "1",
+   "prob_signo": 0.4966,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Freiburg - Stuttgart",
+   "p": [
+    0.5078,
+    0.248,
+    0.2442
+   ],
+   "signo": "1",
+   "prob_signo": 0.5078,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -800,21 +2071,21 @@
    ]
   },
   {
-   "liga": "Serie A",
-   "div": "I1",
-   "fecha": "2026-12-13",
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Inter - Torino",
+   "partido": "Union Berlin - Hoffenheim",
    "p": [
-    0.8098,
-    0.1231,
-    0.0671
+    0.218,
+    0.2155,
+    0.5665
    ],
-   "signo": "1",
-   "prob_signo": 0.8098,
+   "signo": "2",
+   "prob_signo": 0.5665,
    "goles": null,
-   "resultado": "X",
-   "marcador": "3-3",
+   "resultado": "2",
+   "marcador": "1-5",
    "valor": [
     null,
     null,
@@ -822,18 +2093,40 @@
    ]
   },
   {
-   "liga": "Serie A",
-   "div": "I1",
-   "fecha": "2026-12-13",
+   "liga": "Bundesliga",
+   "div": "D1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Parma - Fiorentina",
+   "partido": "Schalke 04 - M'gladbach",
    "p": [
-    0.1341,
-    0.2093,
-    0.6566
+    0.4585,
+    0.2514,
+    0.29
+   ],
+   "signo": "1",
+   "prob_signo": 0.4585,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Cottbus - Holstein Kiel",
+   "p": [
+    0.1973,
+    0.2257,
+    0.5771
    ],
    "signo": "2",
-   "prob_signo": 0.6566,
+   "prob_signo": 0.5771,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -844,21 +2137,175 @@
    ]
   },
   {
-   "liga": "Serie A",
-   "div": "I1",
-   "fecha": "2026-12-13",
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-18",
    "hora": "",
-   "partido": "Napoli - Milan",
+   "partido": "Nurnberg - Osnabruck",
    "p": [
-    0.426,
-    0.2854,
-    0.2885
+    0.5266,
+    0.2432,
+    0.2303
    ],
    "signo": "1",
-   "prob_signo": 0.426,
+   "prob_signo": 0.5266,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Karlsruhe - Dresden",
+   "p": [
+    0.3511,
+    0.2668,
+    0.3821
+   ],
+   "signo": "2",
+   "prob_signo": 0.3821,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "3-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "St Pauli - Hertha",
+   "p": [
+    0.328,
+    0.2651,
+    0.407
+   ],
+   "signo": "2",
+   "prob_signo": 0.407,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Wolfsburg - Bielefeld",
+   "p": [
+    0.5214,
+    0.2562,
+    0.2224
+   ],
+   "signo": "1",
+   "prob_signo": 0.5214,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Bochum - Magdeburg",
+   "p": [
+    0.3992,
+    0.2656,
+    0.3352
+   ],
+   "signo": "1",
+   "prob_signo": 0.3992,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "2-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Darmstadt - Greuther Furth",
+   "p": [
+    0.4077,
+    0.2783,
+    0.314
+   ],
+   "signo": "1",
+   "prob_signo": 0.4077,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Hannover - Kaiserslautern",
+   "p": [
+    0.4364,
+    0.2578,
+    0.3058
+   ],
+   "signo": "1",
+   "prob_signo": 0.4364,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "2. Bundesliga",
+   "div": "D2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Heidenheim - Braunschweig",
+   "p": [
+    0.542,
+    0.2357,
+    0.2223
+   ],
+   "signo": "1",
+   "prob_signo": 0.542,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-2",
    "valor": [
     null,
     null,
@@ -873,8 +2320,8 @@
    "partido": "Atalanta - Genoa",
    "p": [
     0.5474,
-    0.2452,
-    0.2074
+    0.2459,
+    0.2067
    ],
    "signo": "1",
    "prob_signo": 0.5474,
@@ -894,12 +2341,320 @@
    "hora": "",
    "partido": "Juventus - Monza",
    "p": [
-    0.7109,
+    0.7117,
     0.1858,
-    0.1033
+    0.1025
    ],
    "signo": "1",
-   "prob_signo": 0.7109,
+   "prob_signo": 0.7117,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Frosinone - Lazio",
+   "p": [
+    0.2749,
+    0.2424,
+    0.4827
+   ],
+   "signo": "2",
+   "prob_signo": 0.4827,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "2-6",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Lecce - Inter",
+   "p": [
+    0.0718,
+    0.1364,
+    0.7918
+   ],
+   "signo": "2",
+   "prob_signo": 0.7918,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-5",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Sassuolo - Parma",
+   "p": [
+    0.5185,
+    0.2642,
+    0.2173
+   ],
+   "signo": "1",
+   "prob_signo": 0.5185,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Milan - Como",
+   "p": [
+    0.3697,
+    0.2765,
+    0.3537
+   ],
+   "signo": "1",
+   "prob_signo": 0.3697,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Roma - Juventus",
+   "p": [
+    0.5005,
+    0.2728,
+    0.2268
+   ],
+   "signo": "1",
+   "prob_signo": 0.5005,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Fiorentina - Bologna",
+   "p": [
+    0.4336,
+    0.2951,
+    0.2713
+   ],
+   "signo": "1",
+   "prob_signo": 0.4336,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Torino - Cagliari",
+   "p": [
+    0.4849,
+    0.3012,
+    0.2139
+   ],
+   "signo": "1",
+   "prob_signo": 0.4849,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Venezia - Monza",
+   "p": [
+    0.4334,
+    0.2876,
+    0.2791
+   ],
+   "signo": "1",
+   "prob_signo": 0.4334,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Genoa - Udinese",
+   "p": [
+    0.4114,
+    0.324,
+    0.2646
+   ],
+   "signo": "1",
+   "prob_signo": 0.4114,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "div": "I1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Atalanta - Napoli",
+   "p": [
+    0.3792,
+    0.2475,
+    0.3733
+   ],
+   "signo": "1",
+   "prob_signo": 0.3792,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-18",
+   "hora": "",
+   "partido": "Verona - Cremonese",
+   "p": [
+    0.5304,
+    0.2705,
+    0.1991
+   ],
+   "signo": "1",
+   "prob_signo": 0.5304,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Benevento - Pisa",
+   "p": [
+    0.4085,
+    0.2908,
+    0.3007
+   ],
+   "signo": "1",
+   "prob_signo": 0.4085,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Carrarese - Avellino",
+   "p": [
+    0.4195,
+    0.302,
+    0.2786
+   ],
+   "signo": "1",
+   "prob_signo": 0.4195,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Juve Stabia - Mantova",
+   "p": [
+    0.298,
+    0.2756,
+    0.4264
+   ],
+   "signo": "2",
+   "prob_signo": 0.4264,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -912,41 +2667,19 @@
   {
    "liga": "Serie B",
    "div": "I2",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Cremonese - Carrarese",
+   "partido": "Padova - Cesena",
    "p": [
-    0.4376,
-    0.307,
-    0.2554
-   ],
-   "signo": "1",
-   "prob_signo": 0.4376,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "2-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Serie B",
-   "div": "I2",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Sudtirol - Verona",
-   "p": [
-    0.2182,
-    0.2825,
-    0.4993
+    0.2964,
+    0.2876,
+    0.416
    ],
    "signo": "2",
-   "prob_signo": 0.4993,
+   "prob_signo": 0.416,
    "goles": null,
    "resultado": "1",
-   "marcador": "1-0",
+   "marcador": "2-0",
    "valor": [
     null,
     null,
@@ -956,16 +2689,16 @@
   {
    "liga": "Serie B",
    "div": "I2",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Virtus Entella - Arezzo",
+   "partido": "Vicenza - Sudtirol",
    "p": [
-    0.4897,
-    0.296,
-    0.2143
+    0.3658,
+    0.3073,
+    0.3269
    ],
    "signo": "1",
-   "prob_signo": 0.4897,
+   "prob_signo": 0.3658,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -978,104 +2711,16 @@
   {
    "liga": "Serie B",
    "div": "I2",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Avellino - Empoli",
+   "partido": "Empoli - Sampdoria",
    "p": [
-    0.555,
-    0.2602,
-    0.1848
-   ],
-   "signo": "1",
-   "prob_signo": 0.555,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "4-3",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Serie B",
-   "div": "I2",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Modena - Catanzaro",
-   "p": [
-    0.6641,
-    0.2077,
-    0.1281
-   ],
-   "signo": "1",
-   "prob_signo": 0.6641,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "1-0",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "LaLiga",
-   "div": "SP1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Ath Madrid - Valencia",
-   "p": [
-    0.7653,
-    0.1586,
-    0.0761
-   ],
-   "signo": "1",
-   "prob_signo": 0.7653,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "2-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "LaLiga",
-   "div": "SP1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "La Coruna - Ath Bilbao",
-   "p": [
-    0.2645,
-    0.2856,
-    0.4498
+    0.2495,
+    0.3071,
+    0.4434
    ],
    "signo": "2",
-   "prob_signo": 0.4498,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "1-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "LaLiga",
-   "div": "SP1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Sociedad - Getafe",
-   "p": [
-    0.6534,
-    0.2141,
-    0.1325
-   ],
-   "signo": "1",
-   "prob_signo": 0.6534,
+   "prob_signo": 0.4434,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -1086,18 +2731,62 @@
    ]
   },
   {
-   "liga": "LaLiga",
-   "div": "SP1",
-   "fecha": "2026-12-13",
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Real Madrid - Osasuna",
+   "partido": "Ascoli - Modena",
    "p": [
-    0.8849,
-    0.0783,
-    0.0367
+    0.2885,
+    0.2832,
+    0.4283
+   ],
+   "signo": "2",
+   "prob_signo": 0.4283,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Catanzaro - Arezzo",
+   "p": [
+    0.5388,
+    0.269,
+    0.1923
    ],
    "signo": "1",
-   "prob_signo": 0.8849,
+   "prob_signo": 0.5388,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Serie B",
+   "div": "I2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Palermo - Virtus Entella",
+   "p": [
+    0.6697,
+    0.2058,
+    0.1245
+   ],
+   "signo": "1",
+   "prob_signo": 0.6697,
    "goles": null,
    "resultado": "1",
    "marcador": "5-0",
@@ -1114,12 +2803,12 @@
    "hora": "",
    "partido": "Espanol - Celta",
    "p": [
-    0.3616,
-    0.3076,
-    0.3309
+    0.3604,
+    0.3089,
+    0.3306
    ],
    "signo": "1",
-   "prob_signo": 0.3616,
+   "prob_signo": 0.3604,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1130,21 +2819,21 @@
    ]
   },
   {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-13",
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Eibar - Sp Gijon",
+   "partido": "Sevilla - Santander",
    "p": [
-    0.4925,
-    0.2782,
-    0.2294
+    0.6511,
+    0.1982,
+    0.1507
    ],
    "signo": "1",
-   "prob_signo": 0.4925,
+   "prob_signo": 0.6511,
    "goles": null,
-   "resultado": "X",
-   "marcador": "0-0",
+   "resultado": "1",
+   "marcador": "4-0",
    "valor": [
     null,
     null,
@@ -1152,43 +2841,21 @@
    ]
   },
   {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-13",
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Granada - Girona",
+   "partido": "Valencia - Espanol",
    "p": [
-    0.3209,
-    0.2999,
-    0.3792
+    0.4433,
+    0.2941,
+    0.2626
    ],
-   "signo": "2",
-   "prob_signo": 0.3792,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "0-0",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Cordoba - Castellon",
-   "p": [
-    0.3635,
-    0.2591,
-    0.3774
-   ],
-   "signo": "2",
-   "prob_signo": 0.3774,
+   "signo": "1",
+   "prob_signo": 0.4433,
    "goles": null,
    "resultado": "2",
-   "marcador": "1-4",
+   "marcador": "0-2",
    "valor": [
     null,
     null,
@@ -1196,18 +2863,128 @@
    ]
   },
   {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-13",
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Mallorca - Burgos",
+   "partido": "Osasuna - Villarreal",
    "p": [
-    0.5682,
-    0.2661,
-    0.1658
+    0.2922,
+    0.2733,
+    0.4345
+   ],
+   "signo": "2",
+   "prob_signo": 0.4345,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Barcelona - Sociedad",
+   "p": [
+    0.8813,
+    0.0745,
+    0.0441
    ],
    "signo": "1",
-   "prob_signo": 0.5682,
+   "prob_signo": 0.8813,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Vallecano - Malaga",
+   "p": [
+    0.6265,
+    0.2177,
+    0.1558
+   ],
+   "signo": "1",
+   "prob_signo": 0.6265,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Celta - Ath Madrid",
+   "p": [
+    0.2062,
+    0.2695,
+    0.5242
+   ],
+   "signo": "2",
+   "prob_signo": 0.5242,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Alaves - Elche",
+   "p": [
+    0.5527,
+    0.2602,
+    0.1872
+   ],
+   "signo": "1",
+   "prob_signo": 0.5527,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Getafe - Levante",
+   "p": [
+    0.399,
+    0.3107,
+    0.2903
+   ],
+   "signo": "1",
+   "prob_signo": 0.399,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -1218,18 +2995,40 @@
    ]
   },
   {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-13",
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Valladolid - Tenerife",
+   "partido": "La Coruna - Real Madrid",
    "p": [
-    0.5203,
-    0.2767,
-    0.203
+    0.0604,
+    0.1149,
+    0.8247
+   ],
+   "signo": "2",
+   "prob_signo": 0.8247,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga",
+   "div": "SP1",
+   "fecha": "2026-12-21",
+   "hora": "",
+   "partido": "Ath Bilbao - Betis",
+   "p": [
+    0.5139,
+    0.2533,
+    0.2328
    ],
    "signo": "1",
-   "prob_signo": 0.5203,
+   "prob_signo": 0.5139,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -1246,12 +3045,12 @@
    "hora": "",
    "partido": "Eldense - Andorra",
    "p": [
-    0.3822,
-    0.2993,
-    0.3185
+    0.3816,
+    0.3003,
+    0.3182
    ],
    "signo": "1",
-   "prob_signo": 0.3822,
+   "prob_signo": 0.3816,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -1262,65 +3061,241 @@
    ]
   },
   {
-   "liga": "Ligue 1",
-   "div": "F1",
-   "fecha": "2026-12-13",
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Lorient - Lille",
+   "partido": "Sabadell - Las Palmas",
    "p": [
-    0.3027,
-    0.3098,
-    0.3875
+    0.5099,
+    0.2777,
+    0.2124
+   ],
+   "signo": "1",
+   "prob_signo": 0.5099,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Ceuta - Eibar",
+   "p": [
+    0.2584,
+    0.2763,
+    0.4652
    ],
    "signo": "2",
-   "prob_signo": 0.3875,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "2-0",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Ligue 1",
-   "div": "F1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Rennes - Monaco",
-   "p": [
-    0.3956,
-    0.2732,
-    0.3312
-   ],
-   "signo": "1",
-   "prob_signo": 0.3956,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "4-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Ligue 1",
-   "div": "F1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Lyon - Marseille",
-   "p": [
-    0.443,
-    0.2692,
-    0.2878
-   ],
-   "signo": "1",
-   "prob_signo": 0.443,
+   "prob_signo": 0.4652,
    "goles": null,
    "resultado": "2",
-   "marcador": "1-2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Burgos - Girona",
+   "p": [
+    0.3223,
+    0.3008,
+    0.3768
+   ],
+   "signo": "2",
+   "prob_signo": 0.3768,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Sociedad B - Cordoba",
+   "p": [
+    0.3121,
+    0.2528,
+    0.4351
+   ],
+   "signo": "2",
+   "prob_signo": 0.4351,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Almeria - Valladolid",
+   "p": [
+    0.523,
+    0.2554,
+    0.2216
+   ],
+   "signo": "1",
+   "prob_signo": 0.523,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Albacete - Mallorca",
+   "p": [
+    0.3813,
+    0.2951,
+    0.3236
+   ],
+   "signo": "1",
+   "prob_signo": 0.3813,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Tenerife - Oviedo",
+   "p": [
+    0.4175,
+    0.3157,
+    0.2667
+   ],
+   "signo": "1",
+   "prob_signo": 0.4175,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "0-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Andorra - Cadiz",
+   "p": [
+    0.6024,
+    0.24,
+    0.1576
+   ],
+   "signo": "1",
+   "prob_signo": 0.6024,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Sp Gijon - Leganes",
+   "p": [
+    0.4828,
+    0.2899,
+    0.2273
+   ],
+   "signo": "1",
+   "prob_signo": 0.4828,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Castellon - Granada",
+   "p": [
+    0.7066,
+    0.1844,
+    0.1089
+   ],
+   "signo": "1",
+   "prob_signo": 0.7066,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "LaLiga Hypermotion",
+   "div": "SP2",
+   "fecha": "2026-12-21",
+   "hora": "",
+   "partido": "Celta B - Eldense",
+   "p": [
+    0.3443,
+    0.2944,
+    0.3613
+   ],
+   "signo": "2",
+   "prob_signo": 0.3613,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
    "valor": [
     null,
     null,
@@ -1334,12 +3309,12 @@
    "hora": "",
    "partido": "Sochaux - Montpellier",
    "p": [
-    0.2488,
-    0.2796,
-    0.4716
+    0.2466,
+    0.2806,
+    0.4728
    ],
    "signo": "2",
-   "prob_signo": 0.4716,
+   "prob_signo": 0.4728,
    "goles": null,
    "resultado": "X",
    "marcador": "0-0",
@@ -1352,19 +3327,19 @@
   {
    "liga": "Eredivisie",
    "div": "N1",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-18",
    "hora": "",
-   "partido": "PSV Eindhoven - Telstar",
+   "partido": "Telstar - Willem II",
    "p": [
-    0.8879,
-    0.0753,
-    0.0368
+    0.5981,
+    0.2336,
+    0.1684
    ],
    "signo": "1",
-   "prob_signo": 0.8879,
+   "prob_signo": 0.5981,
    "goles": null,
    "resultado": "1",
-   "marcador": "4-1",
+   "marcador": "2-0",
    "valor": [
     null,
     null,
@@ -1374,63 +3349,19 @@
   {
    "liga": "Eredivisie",
    "div": "N1",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Groningen - Feyenoord",
+   "partido": "Excelsior - AZ Alkmaar",
    "p": [
-    0.2697,
-    0.238,
-    0.4922
+    0.2086,
+    0.235,
+    0.5564
    ],
    "signo": "2",
-   "prob_signo": 0.4922,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "6-5",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Eredivisie",
-   "div": "N1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Willem II - Den Haag",
-   "p": [
-    0.3403,
-    0.2713,
-    0.3884
-   ],
-   "signo": "2",
-   "prob_signo": 0.3884,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "0-0",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Eredivisie",
-   "div": "N1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "AZ Alkmaar - Nijmegen",
-   "p": [
-    0.6231,
-    0.1987,
-    0.1782
-   ],
-   "signo": "1",
-   "prob_signo": 0.6231,
+   "prob_signo": 0.5564,
    "goles": null,
    "resultado": "2",
-   "marcador": "0-1",
+   "marcador": "1-3",
    "valor": [
     null,
     null,
@@ -1440,19 +3371,19 @@
   {
    "liga": "Eredivisie",
    "div": "N1",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Ajax - Cambuur",
+   "partido": "For Sittard - Sparta Rotterdam",
    "p": [
-    0.7408,
-    0.148,
-    0.1112
+    0.3487,
+    0.2711,
+    0.3802
    ],
-   "signo": "1",
-   "prob_signo": 0.7408,
+   "signo": "2",
+   "prob_signo": 0.3802,
    "goles": null,
-   "resultado": "1",
-   "marcador": "2-1",
+   "resultado": "2",
+   "marcador": "1-2",
    "valor": [
     null,
     null,
@@ -1460,18 +3391,40 @@
    ]
   },
   {
-   "liga": "Bélgica",
-   "div": "B1",
-   "fecha": "2026-12-13",
+   "liga": "Eredivisie",
+   "div": "N1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Anderlecht - Charleroi",
+   "partido": "Utrecht - Heerenveen",
    "p": [
-    0.5549,
-    0.2428,
-    0.2023
+    0.3102,
+    0.2518,
+    0.4379
+   ],
+   "signo": "2",
+   "prob_signo": 0.4379,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "0-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Eredivisie",
+   "div": "N1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Nijmegen - Den Haag",
+   "p": [
+    0.6843,
+    0.1804,
+    0.1353
    ],
    "signo": "1",
-   "prob_signo": 0.5549,
+   "prob_signo": 0.6843,
    "goles": null,
    "resultado": "1",
    "marcador": "3-0",
@@ -1482,43 +3435,87 @@
    ]
   },
   {
-   "liga": "Bélgica",
-   "div": "B1",
-   "fecha": "2026-12-13",
+   "liga": "Eredivisie",
+   "div": "N1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Club Brugge - Westerlo",
+   "partido": "Cambuur - Groningen",
    "p": [
-    0.824,
-    0.1058,
-    0.0701
-   ],
-   "signo": "1",
-   "prob_signo": 0.824,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "2-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Bélgica",
-   "div": "B1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Mechelen - St. Gilloise",
-   "p": [
-    0.1122,
-    0.1864,
-    0.7014
+    0.3583,
+    0.2533,
+    0.3884
    ],
    "signo": "2",
-   "prob_signo": 0.7014,
+   "prob_signo": 0.3884,
    "goles": null,
    "resultado": "2",
-   "marcador": "0-4",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Eredivisie",
+   "div": "N1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Feyenoord - Twente",
+   "p": [
+    0.4543,
+    0.2431,
+    0.3025
+   ],
+   "signo": "1",
+   "prob_signo": 0.4543,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Eredivisie",
+   "div": "N1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Go Ahead Eagles - Ajax",
+   "p": [
+    0.1779,
+    0.2018,
+    0.6203
+   ],
+   "signo": "2",
+   "prob_signo": 0.6203,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "0-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Eredivisie",
+   "div": "N1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "PSV Eindhoven - Zwolle",
+   "p": [
+    0.8769,
+    0.0798,
+    0.0433
+   ],
+   "signo": "1",
+   "prob_signo": 0.8769,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
    "valor": [
     null,
     null,
@@ -1528,16 +3525,170 @@
   {
    "liga": "Bélgica",
    "div": "B1",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-18",
    "hora": "",
-   "partido": "Gent - St Truiden",
+   "partido": "Antwerp - Oud-Heverlee Leuven",
    "p": [
-    0.425,
-    0.2714,
-    0.3037
+    0.3579,
+    0.2745,
+    0.3677
+   ],
+   "signo": "2",
+   "prob_signo": 0.3677,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Beveren - Mechelen",
+   "p": [
+    0.4964,
+    0.256,
+    0.2477
    ],
    "signo": "1",
-   "prob_signo": 0.425,
+   "prob_signo": 0.4964,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Cercle Brugge - Waregem",
+   "p": [
+    0.4039,
+    0.2778,
+    0.3183
+   ],
+   "signo": "1",
+   "prob_signo": 0.4039,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "3-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Charleroi - Genk",
+   "p": [
+    0.4042,
+    0.2688,
+    0.327
+   ],
+   "signo": "1",
+   "prob_signo": 0.4042,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "2-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Lommel SK - RAAL La Louviere",
+   "p": [
+    0.3841,
+    0.2816,
+    0.3344
+   ],
+   "signo": "1",
+   "prob_signo": 0.3841,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "3-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Standard - Anderlecht",
+   "p": [
+    0.2649,
+    0.2642,
+    0.4709
+   ],
+   "signo": "2",
+   "prob_signo": 0.4709,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "St Truiden - Kortrijk",
+   "p": [
+    0.6973,
+    0.1764,
+    0.1263
+   ],
+   "signo": "1",
+   "prob_signo": 0.6973,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "5-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "St. Gilloise - Club Brugge",
+   "p": [
+    0.4244,
+    0.254,
+    0.3215
+   ],
+   "signo": "1",
+   "prob_signo": 0.4244,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -1548,84 +3699,18 @@
    ]
   },
   {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-13",
+   "liga": "Bélgica",
+   "div": "B1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Casa Pia - Nacional",
+   "partido": "Westerlo - Gent",
    "p": [
-    0.4257,
-    0.3055,
-    0.2688
-   ],
-   "signo": "1",
-   "prob_signo": 0.4257,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "0-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Moreirense - Famalicao",
-   "p": [
-    0.2638,
-    0.313,
-    0.4232
+    0.3039,
+    0.2725,
+    0.4236
    ],
    "signo": "2",
-   "prob_signo": 0.4232,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "2-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Guimaraes - Alverca",
-   "p": [
-    0.5037,
-    0.2713,
-    0.225
-   ],
-   "signo": "1",
-   "prob_signo": 0.5037,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "2-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "Porto - Estrela",
-   "p": [
-    0.8604,
-    0.1,
-    0.0396
-   ],
-   "signo": "1",
-   "prob_signo": 0.8604,
+   "prob_signo": 0.4236,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -1642,12 +3727,12 @@
    "hora": "",
    "partido": "Benfica - Sp Braga",
    "p": [
-    0.6808,
+    0.6817,
     0.1959,
-    0.1233
+    0.1224
    ],
    "signo": "1",
-   "prob_signo": 0.6808,
+   "prob_signo": 0.6817,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -1658,21 +3743,21 @@
    ]
   },
   {
-   "liga": "Turquía",
-   "div": "T1",
-   "fecha": "2026-12-13",
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Kocaelispor - Genclerbirligi",
+   "partido": "Alverca - Gil Vicente",
    "p": [
-    0.5557,
-    0.2506,
-    0.1937
+    0.3561,
+    0.3108,
+    0.3331
    ],
    "signo": "1",
-   "prob_signo": 0.5557,
+   "prob_signo": 0.3561,
    "goles": null,
-   "resultado": "1",
-   "marcador": "2-1",
+   "resultado": "2",
+   "marcador": "0-1",
    "valor": [
     null,
     null,
@@ -1680,21 +3765,21 @@
    ]
   },
   {
-   "liga": "Turquía",
-   "div": "T1",
-   "fecha": "2026-12-13",
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-19",
    "hora": "",
-   "partido": "Goztep - Konyaspor",
+   "partido": "Arouca - Casa Pia",
    "p": [
-    0.5023,
-    0.2714,
-    0.2263
+    0.5135,
+    0.2832,
+    0.2034
    ],
    "signo": "1",
-   "prob_signo": 0.5023,
+   "prob_signo": 0.5135,
    "goles": null,
-   "resultado": "1",
-   "marcador": "3-1",
+   "resultado": "X",
+   "marcador": "1-1",
    "valor": [
     null,
     null,
@@ -1702,21 +3787,21 @@
    ]
   },
   {
-   "liga": "Turquía",
-   "div": "T1",
-   "fecha": "2026-12-13",
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Rizespor - Buyuksehyr",
+   "partido": "Nacional - Moreirense",
    "p": [
-    0.447,
-    0.2487,
-    0.3043
+    0.3536,
+    0.3197,
+    0.3267
    ],
    "signo": "1",
-   "prob_signo": 0.447,
+   "prob_signo": 0.3536,
    "goles": null,
-   "resultado": "1",
-   "marcador": "2-0",
+   "resultado": "X",
+   "marcador": "1-1",
    "valor": [
     null,
     null,
@@ -1724,21 +3809,87 @@
    ]
   },
   {
-   "liga": "Turquía",
-   "div": "T1",
-   "fecha": "2026-12-13",
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-20",
    "hora": "",
-   "partido": "Fenerbahce - Trabzonspor",
+   "partido": "Estrela - Maritimo",
    "p": [
-    0.5614,
-    0.2219,
-    0.2167
+    0.4685,
+    0.2857,
+    0.2459
    ],
    "signo": "1",
-   "prob_signo": 0.5614,
+   "prob_signo": 0.4685,
    "goles": null,
-   "resultado": "1",
-   "marcador": "3-1",
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Santa Clara - Guimaraes",
+   "p": [
+    0.3892,
+    0.2971,
+    0.3136
+   ],
+   "signo": "1",
+   "prob_signo": 0.3892,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-21",
+   "hora": "",
+   "partido": "Rio Ave - Benfica",
+   "p": [
+    0.0359,
+    0.081,
+    0.8831
+   ],
+   "signo": "2",
+   "prob_signo": 0.8831,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "2-5",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Portugal",
+   "div": "P1",
+   "fecha": "2026-12-21",
+   "hora": "",
+   "partido": "Famalicao - Porto",
+   "p": [
+    0.1076,
+    0.1961,
+    0.6963
+   ],
+   "signo": "2",
+   "prob_signo": 0.6963,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "3-4",
    "valor": [
     null,
     null,
@@ -1752,12 +3903,12 @@
    "hora": "",
    "partido": "Gaziantep - Besiktas",
    "p": [
-    0.1399,
-    0.1953,
-    0.6647
+    0.1382,
+    0.195,
+    0.6668
    ],
    "signo": "2",
-   "prob_signo": 0.6647,
+   "prob_signo": 0.6668,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -1768,43 +3919,21 @@
    ]
   },
   {
-   "liga": "Grecia",
-   "div": "G1",
-   "fecha": "2026-12-13",
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-18",
    "hora": "",
-   "partido": "Atromitos - Olympiakos",
+   "partido": "Amedspor - Goztep",
    "p": [
-    0.0928,
-    0.189,
-    0.7183
-   ],
-   "signo": "2",
-   "prob_signo": 0.7183,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "1-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Grecia",
-   "div": "G1",
-   "fecha": "2026-12-13",
-   "hora": "",
-   "partido": "AEK - Volos NFC",
-   "p": [
-    0.8644,
-    0.0941,
-    0.0415
+    0.3779,
+    0.2875,
+    0.3346
    ],
    "signo": "1",
-   "prob_signo": 0.8644,
+   "prob_signo": 0.3779,
    "goles": null,
    "resultado": "1",
-   "marcador": "4-0",
+   "marcador": "3-0",
    "valor": [
     null,
     null,
@@ -1812,21 +3941,175 @@
    ]
   },
   {
-   "liga": "Grecia",
-   "div": "G1",
-   "fecha": "2026-12-13",
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-18",
    "hora": "",
-   "partido": "PAOK - Panathinaikos",
+   "partido": "Kasimpasa - Fenerbahce",
    "p": [
-    0.3169,
-    0.2793,
-    0.4037
+    0.1074,
+    0.1733,
+    0.7193
    ],
    "signo": "2",
-   "prob_signo": 0.4037,
+   "prob_signo": 0.7193,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "0-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Konyaspor - Eyupspor",
+   "p": [
+    0.7577,
+    0.1678,
+    0.0745
+   ],
+   "signo": "1",
+   "prob_signo": 0.7577,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Buyuksehyr - Erzurumspor",
+   "p": [
+    0.6172,
+    0.2222,
+    0.1607
+   ],
+   "signo": "1",
+   "prob_signo": 0.6172,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Galatasaray - Alanyaspor",
+   "p": [
+    0.83,
+    0.112,
+    0.0579
+   ],
+   "signo": "1",
+   "prob_signo": 0.83,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Genclerbirligi - Corum",
+   "p": [
+    0.334,
+    0.2922,
+    0.3737
+   ],
+   "signo": "2",
+   "prob_signo": 0.3737,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Samsunspor - Gaziantep",
+   "p": [
+    0.472,
+    0.267,
+    0.261
+   ],
+   "signo": "1",
+   "prob_signo": 0.472,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "1-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Besiktas - Rizespor",
+   "p": [
+    0.7252,
+    0.1636,
+    0.1113
+   ],
+   "signo": "1",
+   "prob_signo": 0.7252,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Turquía",
+   "div": "T1",
+   "fecha": "2026-12-21",
+   "hora": "",
+   "partido": "Trabzonspor - Kocaelispor",
+   "p": [
+    0.6833,
+    0.189,
+    0.1277
+   ],
+   "signo": "1",
+   "prob_signo": 0.6833,
    "goles": null,
    "resultado": "2",
-   "marcador": "1-2",
+   "marcador": "0-1",
    "valor": [
     null,
     null,
@@ -1840,12 +4123,12 @@
    "hora": "",
    "partido": "Kifisia - OFI Crete",
    "p": [
-    0.4186,
-    0.294,
-    0.2874
+    0.4178,
+    0.2949,
+    0.2872
    ],
    "signo": "1",
-   "prob_signo": 0.4186,
+   "prob_signo": 0.4178,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -1862,15 +4145,169 @@
    "hora": "",
    "partido": "Atromitos - AEK",
    "p": [
-    0.1302,
-    0.2033,
-    0.6664
+    0.1285,
+    0.2031,
+    0.6684
    ],
    "signo": "2",
-   "prob_signo": 0.6664,
+   "prob_signo": 0.6684,
    "goles": null,
    "resultado": "2",
    "marcador": "0-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Volos NFC - Levadeiakos",
+   "p": [
+    0.3055,
+    0.3058,
+    0.3887
+   ],
+   "signo": "2",
+   "prob_signo": 0.3887,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Asteras Tripolis - PAOK",
+   "p": [
+    0.1415,
+    0.2306,
+    0.6279
+   ],
+   "signo": "2",
+   "prob_signo": 0.6279,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-19",
+   "hora": "",
+   "partido": "Kifisia - Atromitos",
+   "p": [
+    0.4306,
+    0.2924,
+    0.277
+   ],
+   "signo": "1",
+   "prob_signo": 0.4306,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Olympiakos - Panetolikos",
+   "p": [
+    0.892,
+    0.0792,
+    0.0288
+   ],
+   "signo": "1",
+   "prob_signo": 0.892,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "4-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Panathinaikos - Iraklis",
+   "p": [
+    0.8461,
+    0.1066,
+    0.0473
+   ],
+   "signo": "1",
+   "prob_signo": 0.8461,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "OFI Crete - Kalamata",
+   "p": [
+    0.5499,
+    0.2592,
+    0.1909
+   ],
+   "signo": "1",
+   "prob_signo": 0.5499,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Grecia",
+   "div": "G1",
+   "fecha": "2026-12-20",
+   "hora": "",
+   "partido": "Aris - AEK",
+   "p": [
+    0.2166,
+    0.2646,
+    0.5187
+   ],
+   "signo": "2",
+   "prob_signo": 0.5187,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "0-0",
    "valor": [
     null,
     null,

@@ -28,7 +28,7 @@
      "extra": [],
      "reint": 8,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -78,7 +78,7 @@
      "extra": [],
      "reint": 5,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -139,7 +139,7 @@
      "extra": [],
      "reint": 0,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -189,7 +189,7 @@
      "extra": [],
      "reint": 1,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -239,7 +239,7 @@
      "extra": [],
      "reint": 1,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -289,7 +289,7 @@
      "extra": [],
      "reint": 9,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -339,7 +339,7 @@
      "extra": [],
      "reint": 1,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -371,7 +371,7 @@
      "extra": [],
      "reint": 3,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -414,7 +414,7 @@
      "extra": [],
      "reint": 6,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -428,9 +428,11 @@
    "nombre": "Poco jugada",
    "inicial": 1000.0,
    "apostado": 1.0,
-   "ganado": 0.0,
+   "ganado": 1.0,
    "n": 1,
-   "aciertos": {},
+   "aciertos": {
+    "R": 1
+   },
    "apuestas": [
     {
      "id": "e2e6265e64",
@@ -446,9 +448,11 @@
      "extra": [],
      "reint": 0,
      "importe": 1.0,
-     "estado": "pendiente",
-     "cats": [],
-     "premio": 0
+     "estado": "resuelta",
+     "cats": [
+      "R"
+     ],
+     "premio": 1.0
     }
    ]
   },
@@ -478,7 +482,7 @@
      "extra": [],
      "reint": 6,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -510,7 +514,7 @@
      "extra": [],
      "reint": 9,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -812,7 +816,7 @@
    "apuestas": []
   }
  ],
- "actualizado": "2026-12-21T19:53+01:00",
+ "actualizado": "2026-12-22T04:31+01:00",
  "futbol": {
   "carteras": [
    {
@@ -824,12 +828,12 @@
      "cuota_max": 4.0
     },
     "inicial": 1000.0,
-    "saldo": 955.11,
+    "saldo": 985.57,
     "apostado": 44.89,
-    "ganado": 0.0,
+    "ganado": 30.46,
     "n": 3,
-    "resueltas": 0,
-    "aciertos": 0,
+    "resueltas": 3,
+    "aciertos": 2,
     "activa": true,
     "nacida": "2026-12-20",
     "padre": null,
@@ -852,8 +856,9 @@
       "p": 0.6929,
       "valor": 0.0254,
       "importe": 13.24,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 19.6,
+      "resultado": "3-4"
      },
      {
       "id": "86d7e597",
@@ -868,8 +873,9 @@
       "p": 0.5238,
       "valor": 0.0214,
       "importe": 5.57,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 10.86,
+      "resultado": "2-1"
      },
      {
       "id": "31d5ba72",
@@ -884,10 +890,12 @@
       "p": 0.7102,
       "valor": 0.051,
       "importe": 26.08,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
-    ]
+    ],
+    "apostado_res": 44.89
    },
    {
     "id": "ef32370b",
@@ -902,7 +910,7 @@
     "apostado": 26.58,
     "ganado": 0.0,
     "n": 1,
-    "resueltas": 0,
+    "resueltas": 1,
     "aciertos": 0,
     "activa": true,
     "nacida": "2026-12-20",
@@ -926,10 +934,12 @@
       "p": 0.7102,
       "valor": 0.051,
       "importe": 26.58,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
-    ]
+    ],
+    "apostado_res": 26.58
    },
    {
     "id": "7250349b",
@@ -944,7 +954,7 @@
     "apostado": 26.58,
     "ganado": 0.0,
     "n": 1,
-    "resueltas": 0,
+    "resueltas": 1,
     "aciertos": 0,
     "activa": true,
     "nacida": "2026-12-20",
@@ -968,10 +978,12 @@
       "p": 0.7102,
       "valor": 0.051,
       "importe": 26.58,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
-    ]
+    ],
+    "apostado_res": 26.58
    },
    {
     "id": "31917878",
@@ -1011,7 +1023,7 @@
     "apostado": 10.63,
     "ganado": 0.0,
     "n": 1,
-    "resueltas": 0,
+    "resueltas": 1,
     "aciertos": 0,
     "activa": true,
     "nacida": "2026-12-20",
@@ -1035,10 +1047,12 @@
       "p": 0.7102,
       "valor": 0.051,
       "importe": 10.63,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
-    ]
+    ],
+    "apostado_res": 10.63
    },
    {
     "id": "0384dc56",
@@ -1101,12 +1115,12 @@
      "cuota_max": 2.2
     },
     "inicial": 1000.0,
-    "saldo": 972.93,
+    "saldo": 991.23,
     "apostado": 27.07,
-    "ganado": 0.0,
+    "ganado": 18.3,
     "n": 3,
-    "resueltas": 0,
-    "aciertos": 0,
+    "resueltas": 3,
+    "aciertos": 2,
     "activa": true,
     "nacida": "2026-12-20",
     "padre": null,
@@ -1129,8 +1143,9 @@
       "p": 0.6929,
       "valor": 0.0254,
       "importe": 7.94,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 11.75,
+      "resultado": "3-4"
      },
      {
       "id": "989f2dd1",
@@ -1145,8 +1160,9 @@
       "p": 0.5238,
       "valor": 0.0214,
       "importe": 3.36,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 6.55,
+      "resultado": "2-1"
      },
      {
       "id": "d8d2f04a",
@@ -1161,10 +1177,12 @@
       "p": 0.7102,
       "valor": 0.051,
       "importe": 15.77,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
-    ]
+    ],
+    "apostado_res": 27.07
    }
   ],
   "retiradas": [],

@@ -1,6 +1,6 @@
 [
  {
-  "fecha_sorteo": "2026-12-20 00:00:00",
+  "fecha_sorteo": "2026-12-20 23:02:00",
   "dia_semana": "domingo",
   "id_sorteo": "1332206076",
   "game_id": "LAQU",
@@ -8,12 +8,49 @@
   "numero": 76,
   "premio_bote": "1300000",
   "cdc": "13322",
-  "apuestas": "0",
-  "recaudacion": null,
-  "combinacion": null,
-  "premios": "0",
+  "apuestas": "4225562",
+  "recaudacion": "316917150",
+  "combinacion": "1 - 2 - 2 - 1 - 1 - 2 - 1 - 2 - 1 - 1 - 2 - 1 - 1 - X - 21",
+  "premios": "174304433",
   "fondo_bote": "58532364",
-  "escrutinio": [],
+  "escrutinio": [
+   {
+    "tipo": "Pleno al 15 ",
+    "categoria": 1,
+    "premio": "4702,92",
+    "ganadores": "175"
+   },
+   {
+    "tipo": "1ª (14 Aciertos) ",
+    "categoria": 2,
+    "premio": "545,82",
+    "ganadores": "929"
+   },
+   {
+    "tipo": "2ª (13 Aciertos) ",
+    "categoria": 3,
+    "premio": "14,26",
+    "ganadores": "16673"
+   },
+   {
+    "tipo": "3ª (12 Aciertos) ",
+    "categoria": 4,
+    "premio": "4,34",
+    "ganadores": "109637"
+   },
+   {
+    "tipo": "4ª (11 Aciertos) ",
+    "categoria": 5,
+    "premio": "0",
+    "ganadores": "351731"
+   },
+   {
+    "tipo": "5ª (10 Aciertos) ",
+    "categoria": 6,
+    "premio": "0",
+    "ganadores": "671942"
+   }
+  ],
   "partidos": [
    {
     "posicion": 1,
@@ -21,7 +58,7 @@
     "local": "Sevilla (m)",
     "idVisitante": 4641,
     "visitante": "Racing Santander (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "4 - 0",
     "fecha": "19-12-2026",
     "hora": "14:00",
@@ -33,7 +70,7 @@
     "local": "Valencia (m)",
     "idVisitante": 9,
     "visitante": "Espanyol (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 2",
     "fecha": "19-12-2026",
     "hora": "16:15",
@@ -45,7 +82,7 @@
     "local": "Osasuna (m)",
     "idVisitante": 20,
     "visitante": "Villarreal (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "1 - 3",
     "fecha": "19-12-2026",
     "hora": "18:30",
@@ -57,7 +94,7 @@
     "local": "Barcelona (m)",
     "idVisitante": 125,
     "visitante": "Real Sociedad (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "3 - 0",
     "fecha": "19-12-2026",
     "hora": "21:00",
@@ -69,7 +106,7 @@
     "local": "Rayo Vallecano (m)",
     "idVisitante": 113,
     "visitante": "Málaga (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "3 - 2",
     "fecha": "20-12-2026",
     "hora": "14:00",
@@ -81,7 +118,7 @@
     "local": "Celta (m)",
     "idVisitante": 3,
     "visitante": "At. Madrid (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 2",
     "fecha": "20-12-2026",
     "hora": "16:15",
@@ -93,7 +130,7 @@
     "local": "Alavés (m)",
     "idVisitante": 131,
     "visitante": "Elche (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "2 - 0",
     "fecha": "20-12-2026",
     "hora": "18:30",
@@ -105,7 +142,7 @@
     "local": "Deportivo (m)",
     "idVisitante": 12,
     "visitante": "Real Madrid (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 3",
     "fecha": "20-12-2026",
     "hora": "21:00",
@@ -117,7 +154,7 @@
     "local": "Burgos (m)",
     "idVisitante": 166,
     "visitante": "Girona (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "3 - 1",
     "fecha": "19-12-2026",
     "hora": "18:30",
@@ -129,7 +166,7 @@
     "local": "Castellón (m)",
     "idVisitante": 564,
     "visitante": "Granada (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "1 - 0",
     "fecha": "20-12-2026",
     "hora": "21:00",
@@ -141,7 +178,7 @@
     "local": "Ceuta (m)",
     "idVisitante": 124,
     "visitante": "Eibar (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 2",
     "fecha": "19-12-2026",
     "hora": "16:15",
@@ -153,7 +190,7 @@
     "local": "Sabadell (m)",
     "idVisitante": 126,
     "visitante": "Las Palmas (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "2 - 1",
     "fecha": "19-12-2026",
     "hora": "14:00",
@@ -165,7 +202,7 @@
     "local": "Sporting (m)",
     "idVisitante": 1151,
     "visitante": "Leganés (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "3 - 0",
     "fecha": "20-12-2026",
     "hora": "18:30",
@@ -177,7 +214,7 @@
     "local": "Tenerife (m)",
     "idVisitante": 1000,
     "visitante": "R. Oviedo (m)",
-    "signo": "X",
+    "signo": "X ",
     "marcador": "0 - 0",
     "fecha": "20-12-2026",
     "hora": "16:15",
@@ -189,8 +226,8 @@
     "local": "Athletic Club (m)",
     "idVisitante": 11,
     "visitante": "Betis (m)",
-    "signo": null,
-    "marcador": null,
+    "signo": "2-1",
+    "marcador": "2 - 1",
     "fecha": "21-12-2026",
     "hora": "21:00",
     "fecha_completa": "2026-12-21 21:00:00"
@@ -204,11 +241,27 @@
      "tituloRelacion": "Bote Automatico",
      "tituloContenido": "La Quiniela: bote de 1.300.000€",
      "urlContenido": "/la-quiniela/botes/la-quiniela-bote-de-1-300-000euro-20-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "La Quiniela: resultados del 20 de diciembre de 2026",
+     "urlContenido": "/la-quiniela/resultados/la-quiniela-resultados-del-20-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Escrutinio Automatico",
+     "tituloContenido": "La Quiniela: premios y ganadores del 20 de diciembre de 2026",
+     "urlContenido": "/la-quiniela/escrutinios/la-quiniela-premios-y-ganadores-del-20-de-diciembre-de-2026"
     }
    ],
    "enlaces": [],
    "puntosDeVenta": [],
-   "documentos": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa del sorteo del 20/12/2026 Quiniela",
+     "urlContenido": "/f/loterias/documentos/Quiniela/Notas de prensa/NOTA_DE_PRENSA_LA_QUINIELA_20_12_26_.pdf"
+    }
+   ],
    "imagenes": [],
    "preguntasFrecuentes": [],
    "paginasLibres": []
@@ -218,7 +271,14 @@
    "relsorteoid_asociado": "1332213076",
    "activo": "1"
   },
-  "escrutinioElige8": []
+  "escrutinioElige8": [
+   {
+    "tipo": "8 Acertados 8 ",
+    "categoria": 1,
+    "premio": "3,32",
+    "ganadores": "16272"
+   }
+  ]
  },
  {
   "fecha_sorteo": "2026-12-16 23:09:00",
