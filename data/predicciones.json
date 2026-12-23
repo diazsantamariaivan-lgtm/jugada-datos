@@ -1,162 +1,6 @@
 {
- "actualizado": "2026-12-22T17:41+01:00",
+ "actualizado": "2026-12-23T03:56+01:00",
  "partidos": [
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-22",
-   "hora": "18:45",
-   "partido": "Sp Braga - Academico Viseu",
-   "p": [
-    0.6978,
-    0.1913,
-    0.1109
-   ],
-   "p_cuotas": [
-    0.6481,
-    0.2074,
-    0.1445
-   ],
-   "p_modelo": [
-    0.508,
-    0.2587,
-    0.2333
-   ],
-   "goles": [
-    1.65,
-    1.05
-   ],
-   "marcadores": [
-    {
-     "r": "1-1",
-     "p": 0.1233
-    },
-    {
-     "r": "1-0",
-     "p": 0.1042
-    },
-    {
-     "r": "2-1",
-     "p": 0.0961
-    }
-   ],
-   "signo": "1",
-   "prob_signo": 0.6978,
-   "cuotas_max": [
-    1.48,
-    4.75,
-    7.1
-   ],
-   "valor": [
-    0.0328,
-    -0.0915,
-    -0.2125
-   ]
-  },
-  {
-   "liga": "League One",
-   "div": "E2",
-   "fecha": "2026-12-22",
-   "hora": "19:45",
-   "partido": "Mansfield - Leyton Orient",
-   "p": [
-    0.472,
-    0.2651,
-    0.2628
-   ],
-   "p_cuotas": [
-    0.458,
-    0.2619,
-    0.2801
-   ],
-   "p_modelo": [
-    0.4095,
-    0.2885,
-    0.3019
-   ],
-   "goles": [
-    1.32,
-    1.1
-   ],
-   "marcadores": [
-    {
-     "r": "1-1",
-     "p": 0.1368
-    },
-    {
-     "r": "1-0",
-     "p": 0.1097
-    },
-    {
-     "r": "0-0",
-     "p": 0.0966
-    }
-   ],
-   "signo": "1",
-   "prob_signo": 0.472,
-   "cuotas_max": [
-    2.1,
-    3.8,
-    3.5
-   ],
-   "valor": [
-    -0.0087,
-    0.0075,
-    -0.0802
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
-   "fecha": "2026-12-22",
-   "hora": "20:45",
-   "partido": "Sp Lisbon - Estoril",
-   "p": [
-    0.8434,
-    0.1055,
-    0.0511
-   ],
-   "p_cuotas": [
-    0.7965,
-    0.1284,
-    0.0751
-   ],
-   "p_modelo": [
-    0.8258,
-    0.1165,
-    0.0577
-   ],
-   "goles": [
-    3.07,
-    0.76
-   ],
-   "marcadores": [
-    {
-     "r": "3-0",
-     "p": 0.1048
-    },
-    {
-     "r": "2-0",
-     "p": 0.1023
-    },
-    {
-     "r": "4-0",
-     "p": 0.0806
-    }
-   ],
-   "signo": "1",
-   "prob_signo": 0.8434,
-   "cuotas_max": [
-    1.2,
-    8.5,
-    16.0
-   ],
-   "valor": [
-    0.0121,
-    -0.1032,
-    -0.1826
-   ]
-  },
   {
    "liga": "Grecia",
    "div": "G1",
@@ -523,28 +367,6 @@
   }
  ],
  "recientes": [
-  {
-   "liga": "Premier League",
-   "div": "E0",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Hull - Tottenham",
-   "p": [
-    0.1625,
-    0.2426,
-    0.5949
-   ],
-   "signo": "2",
-   "prob_signo": 0.5949,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "2-0",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
   {
    "liga": "Premier League",
    "div": "E0",
@@ -2836,50 +2658,6 @@
   {
    "liga": "Serie A",
    "div": "I1",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Atalanta - Genoa",
-   "p": [
-    0.5474,
-    0.2459,
-    0.2067
-   ],
-   "signo": "1",
-   "prob_signo": 0.5474,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "3-0",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Serie A",
-   "div": "I1",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Juventus - Monza",
-   "p": [
-    0.7117,
-    0.1858,
-    0.1025
-   ],
-   "signo": "1",
-   "prob_signo": 0.7117,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "1-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Serie A",
-   "div": "I1",
    "fecha": "2026-12-18",
    "hora": "",
    "partido": "Frosinone - Lazio",
@@ -3320,28 +3098,6 @@
   {
    "liga": "LaLiga",
    "div": "SP1",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Espanol - Celta",
-   "p": [
-    0.3604,
-    0.3089,
-    0.3306
-   ],
-   "signo": "1",
-   "prob_signo": 0.3604,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "1-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "LaLiga",
-   "div": "SP1",
    "fecha": "2026-12-19",
    "hora": "",
    "partido": "Sevilla - Santander",
@@ -3553,28 +3309,6 @@
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "LaLiga Hypermotion",
-   "div": "SP2",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Eldense - Andorra",
-   "p": [
-    0.3816,
-    0.3003,
-    0.3182
-   ],
-   "signo": "1",
-   "prob_signo": 0.3816,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "1-2",
    "valor": [
     null,
     null,
@@ -3817,28 +3551,6 @@
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Ligue 2",
-   "div": "F2",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Sochaux - Montpellier",
-   "p": [
-    0.2466,
-    0.2806,
-    0.4728
-   ],
-   "signo": "2",
-   "prob_signo": 0.4728,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "0-0",
    "valor": [
     null,
     null,
@@ -4244,28 +3956,6 @@
   {
    "liga": "Portugal",
    "div": "P1",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Benfica - Sp Braga",
-   "p": [
-    0.6817,
-    0.1959,
-    0.1224
-   ],
-   "signo": "1",
-   "prob_signo": 0.6817,
-   "goles": null,
-   "resultado": "1",
-   "marcador": "3-2",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Portugal",
-   "div": "P1",
    "fecha": "2026-12-19",
    "hora": "",
    "partido": "Alverca - Gil Vicente",
@@ -4411,28 +4101,6 @@
    "goles": null,
    "resultado": "2",
    "marcador": "3-4",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Turquía",
-   "div": "T1",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Gaziantep - Besiktas",
-   "p": [
-    0.1382,
-    0.195,
-    0.6668
-   ],
-   "signo": "2",
-   "prob_signo": 0.6668,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "1-3",
    "valor": [
     null,
     null,
@@ -4631,28 +4299,6 @@
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Grecia",
-   "div": "G1",
-   "fecha": "2026-12-14",
-   "hora": "",
-   "partido": "Kifisia - OFI Crete",
-   "p": [
-    0.4178,
-    0.2949,
-    0.2872
-   ],
-   "signo": "1",
-   "prob_signo": 0.4178,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "2-2",
    "valor": [
     null,
     null,
