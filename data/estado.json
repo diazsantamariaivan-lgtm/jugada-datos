@@ -1,11 +1,11 @@
 {
  "version": "1.6.0",
- "actualizado": "2026-12-24T03:56+01:00",
+ "actualizado": "2026-12-24T17:26+01:00",
  "fuentes": {
   "BONO": {
    "ok": true,
    "recibidos": 10,
-   "nuevos": 1
+   "nuevos": 0
   },
   "LAPR": {
    "ok": true,
@@ -29,8 +29,8 @@
   },
   "futbol": {
    "ok": true,
-   "partidos_jugados": 11113,
-   "proximos": 10
+   "partidos_jugados": 11123,
+   "proximos": 96
   }
  },
  "errores": []
