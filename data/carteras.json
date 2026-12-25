@@ -9,9 +9,9 @@
    "estrategia": "azar",
    "nombre": "Al azar",
    "inicial": 1000.0,
-   "apostado": 2.0,
+   "apostado": 2.5,
    "ganado": 0.0,
-   "n": 4,
+   "n": 5,
    "aciertos": {},
    "apuestas": [
     {
@@ -82,6 +82,24 @@
      "extra": [],
      "reint": 2,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "0ac77da198",
+     "fecha": "2026-12-25",
+     "nums": [
+      6,
+      32,
+      37,
+      42,
+      46,
+      48
+     ],
+     "extra": [],
+     "reint": 7,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -95,9 +113,9 @@
    "estrategia": "fija",
    "nombre": "Siempre la misma",
    "inicial": 1000.0,
-   "apostado": 2.0,
+   "apostado": 2.5,
    "ganado": 0.5,
-   "n": 4,
+   "n": 5,
    "aciertos": {
     "R": 1
    },
@@ -172,6 +190,24 @@
      "extra": [],
      "reint": 9,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "67d5bd604d",
+     "fecha": "2026-12-25",
+     "nums": [
+      2,
+      16,
+      17,
+      25,
+      28,
+      42
+     ],
+     "extra": [],
+     "reint": 1,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -196,9 +232,9 @@
    "estrategia": "fechas",
    "nombre": "Fechas (≤ 31)",
    "inicial": 1000.0,
-   "apostado": 2.0,
+   "apostado": 2.5,
    "ganado": 0.0,
-   "n": 4,
+   "n": 5,
    "aciertos": {},
    "apuestas": [
     {
@@ -269,6 +305,24 @@
      "extra": [],
      "reint": 7,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "cfdf2a16eb",
+     "fecha": "2026-12-25",
+     "nums": [
+      4,
+      7,
+      10,
+      13,
+      20,
+      22
+     ],
+     "extra": [],
+     "reint": 0,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -282,9 +336,9 @@
    "estrategia": "antipop",
    "nombre": "Poco jugada",
    "inicial": 1000.0,
-   "apostado": 2.0,
+   "apostado": 2.5,
    "ganado": 0.0,
-   "n": 4,
+   "n": 5,
    "aciertos": {},
    "apuestas": [
     {
@@ -355,6 +409,24 @@
      "extra": [],
      "reint": 7,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "95beb867de",
+     "fecha": "2026-12-25",
+     "nums": [
+      21,
+      29,
+      31,
+      38,
+      44,
+      46
+     ],
+     "extra": [],
+     "reint": 5,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -368,9 +440,9 @@
    "estrategia": "calientes",
    "nombre": "Números calientes",
    "inicial": 1000.0,
-   "apostado": 2.0,
+   "apostado": 2.5,
    "ganado": 0.0,
-   "n": 4,
+   "n": 5,
    "aciertos": {},
    "apuestas": [
     {
@@ -441,6 +513,24 @@
      "extra": [],
      "reint": 5,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "b68eea995b",
+     "fecha": "2026-12-25",
+     "nums": [
+      3,
+      8,
+      13,
+      30,
+      34,
+      37
+     ],
+     "extra": [],
+     "reint": 7,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -454,9 +544,9 @@
    "estrategia": "frias",
    "nombre": "Números fríos",
    "inicial": 1000.0,
-   "apostado": 2.0,
+   "apostado": 2.5,
    "ganado": 0.0,
-   "n": 4,
+   "n": 5,
    "aciertos": {},
    "apuestas": [
     {
@@ -527,6 +617,24 @@
      "extra": [],
      "reint": 8,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "19f6c315ca",
+     "fecha": "2026-12-25",
+     "nums": [
+      7,
+      18,
+      20,
+      21,
+      23,
+      43
+     ],
+     "extra": [],
+     "reint": 9,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -577,7 +685,7 @@
      "extra": [],
      "reint": 4,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -627,7 +735,7 @@
      "extra": [],
      "reint": 8,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -688,7 +796,7 @@
      "extra": [],
      "reint": 2,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -742,7 +850,7 @@
      "extra": [],
      "reint": 1,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -792,7 +900,7 @@
      "extra": [],
      "reint": 4,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -842,7 +950,7 @@
      "extra": [],
      "reint": 9,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -855,9 +963,9 @@
    "estrategia": "azar",
    "nombre": "Al azar",
    "inicial": 1000.0,
-   "apostado": 2.5,
+   "apostado": 5.0,
    "ganado": 0.0,
-   "n": 1,
+   "n": 2,
    "aciertos": {},
    "apuestas": [
     {
@@ -879,6 +987,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "7bba2a45a0",
+     "fecha": "2026-12-25",
+     "nums": [
+      1,
+      12,
+      28,
+      31,
+      41
+     ],
+     "extra": [
+      4,
+      5
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -889,9 +1017,9 @@
    "estrategia": "fija",
    "nombre": "Siempre la misma",
    "inicial": 1000.0,
-   "apostado": 2.5,
+   "apostado": 5.0,
    "ganado": 0.0,
-   "n": 1,
+   "n": 2,
    "aciertos": {},
    "apuestas": [
     {
@@ -911,6 +1039,26 @@
      "reint": null,
      "importe": 2.5,
      "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "e65941719e",
+     "fecha": "2026-12-25",
+     "nums": [
+      4,
+      14,
+      29,
+      45,
+      49
+     ],
+     "extra": [
+      3,
+      7
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
      "cats": [],
      "premio": 0
     }
@@ -936,9 +1084,9 @@
    "estrategia": "fechas",
    "nombre": "Fechas (≤ 31)",
    "inicial": 1000.0,
-   "apostado": 2.5,
+   "apostado": 5.0,
    "ganado": 0.0,
-   "n": 1,
+   "n": 2,
    "aciertos": {},
    "apuestas": [
     {
@@ -960,6 +1108,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "75bd09e572",
+     "fecha": "2026-12-25",
+     "nums": [
+      7,
+      15,
+      17,
+      20,
+      29
+     ],
+     "extra": [
+      11,
+      12
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -970,9 +1138,9 @@
    "estrategia": "antipop",
    "nombre": "Poco jugada",
    "inicial": 1000.0,
-   "apostado": 2.5,
+   "apostado": 5.0,
    "ganado": 0.0,
-   "n": 1,
+   "n": 2,
    "aciertos": {},
    "apuestas": [
     {
@@ -994,6 +1162,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "01b0ccb86d",
+     "fecha": "2026-12-25",
+     "nums": [
+      3,
+      24,
+      37,
+      44,
+      48
+     ],
+     "extra": [
+      3,
+      8
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -1004,9 +1192,9 @@
    "estrategia": "calientes",
    "nombre": "Números calientes",
    "inicial": 1000.0,
-   "apostado": 2.5,
+   "apostado": 5.0,
    "ganado": 0.0,
-   "n": 1,
+   "n": 2,
    "aciertos": {},
    "apuestas": [
     {
@@ -1028,6 +1216,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "3e26359443",
+     "fecha": "2026-12-25",
+     "nums": [
+      3,
+      17,
+      21,
+      36,
+      44
+     ],
+     "extra": [
+      4,
+      7
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -1038,9 +1246,9 @@
    "estrategia": "frias",
    "nombre": "Números fríos",
    "inicial": 1000.0,
-   "apostado": 2.5,
+   "apostado": 5.0,
    "ganado": 0.0,
-   "n": 1,
+   "n": 2,
    "aciertos": {},
    "apuestas": [
     {
@@ -1060,6 +1268,26 @@
      "reint": null,
      "importe": 2.5,
      "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "02f72d4dc9",
+     "fecha": "2026-12-25",
+     "nums": [
+      1,
+      4,
+      5,
+      20,
+      27
+     ],
+     "extra": [
+      8,
+      11
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
      "cats": [],
      "premio": 0
     }
@@ -1144,7 +1372,7 @@
    "apuestas": []
   }
  ],
- "actualizado": "2026-12-24T17:26+01:00",
+ "actualizado": "2026-12-25T03:46+01:00",
  "futbol": {
   "carteras": [
    {
@@ -1171,74 +1399,6 @@
      "final": 5160.11
     },
     "apuestas": [
-     {
-      "id": "bf6cf7b0",
-      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
-      "liga": "Portugal",
-      "fecha": "2026-12-22",
-      "hora": "18:45",
-      "partido": "Sp Braga - Academico Viseu",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.6978,
-      "valor": 0.0328,
-      "importe": 16.82,
-      "estado": "ganada",
-      "premio": 24.89,
-      "resultado": "3-2"
-     },
-     {
-      "id": "2b116061",
-      "clave": "P1|2026-12-21|Famalicao|Porto",
-      "liga": "Portugal",
-      "fecha": "2026-12-21",
-      "hora": "20:45",
-      "partido": "Famalicao - Porto",
-      "sel": 2,
-      "signo": "2",
-      "cuota": 1.48,
-      "p": 0.6929,
-      "valor": 0.0254,
-      "importe": 13.24,
-      "estado": "ganada",
-      "premio": 19.6,
-      "resultado": "3-4"
-     },
-     {
-      "id": "86d7e597",
-      "clave": "SP1|2026-12-21|Ath Bilbao|Betis",
-      "liga": "LaLiga",
-      "fecha": "2026-12-21",
-      "hora": "20:00",
-      "partido": "Ath Bilbao - Betis",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.95,
-      "p": 0.5238,
-      "valor": 0.0214,
-      "importe": 5.57,
-      "estado": "ganada",
-      "premio": 10.86,
-      "resultado": "2-1"
-     },
-     {
-      "id": "31d5ba72",
-      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
-      "liga": "Turquía",
-      "fecha": "2026-12-21",
-      "hora": "17:00",
-      "partido": "Trabzonspor - Kocaelispor",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.7102,
-      "valor": 0.051,
-      "importe": 26.08,
-      "estado": "perdida",
-      "premio": 0.0,
-      "resultado": "0-1"
-     },
      {
       "id": "50214a58",
       "clave": "B1|2026-12-26|Club Brugge|Charleroi",
@@ -1398,6 +1558,74 @@
       "importe": 19.32,
       "estado": "pendiente",
       "premio": 0.0
+     },
+     {
+      "id": "bf6cf7b0",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 16.82,
+      "estado": "ganada",
+      "premio": 24.89,
+      "resultado": "3-2"
+     },
+     {
+      "id": "2b116061",
+      "clave": "P1|2026-12-21|Famalicao|Porto",
+      "liga": "Portugal",
+      "fecha": "2026-12-21",
+      "hora": "20:45",
+      "partido": "Famalicao - Porto",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.48,
+      "p": 0.6929,
+      "valor": 0.0254,
+      "importe": 13.24,
+      "estado": "ganada",
+      "premio": 19.6,
+      "resultado": "3-4"
+     },
+     {
+      "id": "86d7e597",
+      "clave": "SP1|2026-12-21|Ath Bilbao|Betis",
+      "liga": "LaLiga",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "partido": "Ath Bilbao - Betis",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.95,
+      "p": 0.5238,
+      "valor": 0.0214,
+      "importe": 5.57,
+      "estado": "ganada",
+      "premio": 10.86,
+      "resultado": "2-1"
+     },
+     {
+      "id": "31d5ba72",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 26.08,
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
     ],
     "apostado_res": 61.71
@@ -1426,40 +1654,6 @@
      "final": 5096.92
     },
     "apuestas": [
-     {
-      "id": "e638354b",
-      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
-      "liga": "Portugal",
-      "fecha": "2026-12-22",
-      "hora": "18:45",
-      "partido": "Sp Braga - Academico Viseu",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.6978,
-      "valor": 0.0328,
-      "importe": 16.62,
-      "estado": "ganada",
-      "premio": 24.6,
-      "resultado": "3-2"
-     },
-     {
-      "id": "f993852b",
-      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
-      "liga": "Turquía",
-      "fecha": "2026-12-21",
-      "hora": "17:00",
-      "partido": "Trabzonspor - Kocaelispor",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.7102,
-      "valor": 0.051,
-      "importe": 26.58,
-      "estado": "perdida",
-      "premio": 0.0,
-      "resultado": "0-1"
-     },
      {
       "id": "c9ad70cb",
       "clave": "B1|2026-12-26|Club Brugge|Charleroi",
@@ -1523,6 +1717,40 @@
       "importe": 4.9,
       "estado": "pendiente",
       "premio": 0.0
+     },
+     {
+      "id": "e638354b",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 16.62,
+      "estado": "ganada",
+      "premio": 24.6,
+      "resultado": "3-2"
+     },
+     {
+      "id": "f993852b",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 26.58,
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
     ],
     "apostado_res": 43.2
@@ -1552,6 +1780,22 @@
     },
     "apuestas": [
      {
+      "id": "fb625a21",
+      "clave": "E0|2026-12-26|Hull|Liverpool",
+      "liga": "Premier League",
+      "fecha": "2026-12-26",
+      "hora": "17:30",
+      "partido": "Hull - Liverpool",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.57,
+      "p": 0.6828,
+      "valor": 0.072,
+      "importe": 30.74,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
       "id": "e1d45722",
       "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
       "liga": "Turquía",
@@ -1567,22 +1811,6 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
-     },
-     {
-      "id": "fb625a21",
-      "clave": "E0|2026-12-26|Hull|Liverpool",
-      "liga": "Premier League",
-      "fecha": "2026-12-26",
-      "hora": "17:30",
-      "partido": "Hull - Liverpool",
-      "sel": 2,
-      "signo": "2",
-      "cuota": 1.57,
-      "p": 0.6828,
-      "valor": 0.072,
-      "importe": 30.74,
-      "estado": "pendiente",
-      "premio": 0.0
      }
     ],
     "apostado_res": 26.58
@@ -1637,40 +1865,6 @@
     },
     "apuestas": [
      {
-      "id": "e4f68250",
-      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
-      "liga": "Portugal",
-      "fecha": "2026-12-22",
-      "hora": "18:45",
-      "partido": "Sp Braga - Academico Viseu",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.6978,
-      "valor": 0.0328,
-      "importe": 6.76,
-      "estado": "ganada",
-      "premio": 10.0,
-      "resultado": "3-2"
-     },
-     {
-      "id": "9b2830a4",
-      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
-      "liga": "Turquía",
-      "fecha": "2026-12-21",
-      "hora": "17:00",
-      "partido": "Trabzonspor - Kocaelispor",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.7102,
-      "valor": 0.051,
-      "importe": 10.63,
-      "estado": "perdida",
-      "premio": 0.0,
-      "resultado": "0-1"
-     },
-     {
       "id": "f37f6d27",
       "clave": "B1|2026-12-26|Club Brugge|Charleroi",
       "liga": "Bélgica",
@@ -1717,6 +1911,40 @@
       "importe": 12.34,
       "estado": "pendiente",
       "premio": 0.0
+     },
+     {
+      "id": "e4f68250",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 6.76,
+      "estado": "ganada",
+      "premio": 10.0,
+      "resultado": "3-2"
+     },
+     {
+      "id": "9b2830a4",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 10.63,
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
     ],
     "apostado_res": 17.39
@@ -1814,74 +2042,6 @@
      "final": 1855.28
     },
     "apuestas": [
-     {
-      "id": "4b54ffad",
-      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
-      "liga": "Portugal",
-      "fecha": "2026-12-22",
-      "hora": "18:45",
-      "partido": "Sp Braga - Academico Viseu",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.6978,
-      "valor": 0.0328,
-      "importe": 10.15,
-      "estado": "ganada",
-      "premio": 15.02,
-      "resultado": "3-2"
-     },
-     {
-      "id": "8242bf58",
-      "clave": "P1|2026-12-21|Famalicao|Porto",
-      "liga": "Portugal",
-      "fecha": "2026-12-21",
-      "hora": "20:45",
-      "partido": "Famalicao - Porto",
-      "sel": 2,
-      "signo": "2",
-      "cuota": 1.48,
-      "p": 0.6929,
-      "valor": 0.0254,
-      "importe": 7.94,
-      "estado": "ganada",
-      "premio": 11.75,
-      "resultado": "3-4"
-     },
-     {
-      "id": "989f2dd1",
-      "clave": "SP1|2026-12-21|Ath Bilbao|Betis",
-      "liga": "LaLiga",
-      "fecha": "2026-12-21",
-      "hora": "20:00",
-      "partido": "Ath Bilbao - Betis",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.95,
-      "p": 0.5238,
-      "valor": 0.0214,
-      "importe": 3.36,
-      "estado": "ganada",
-      "premio": 6.55,
-      "resultado": "2-1"
-     },
-     {
-      "id": "d8d2f04a",
-      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
-      "liga": "Turquía",
-      "fecha": "2026-12-21",
-      "hora": "17:00",
-      "partido": "Trabzonspor - Kocaelispor",
-      "sel": 0,
-      "signo": "1",
-      "cuota": 1.48,
-      "p": 0.7102,
-      "valor": 0.051,
-      "importe": 15.77,
-      "estado": "perdida",
-      "premio": 0.0,
-      "resultado": "0-1"
-     },
      {
       "id": "37d86963",
       "clave": "B1|2026-12-26|Club Brugge|Charleroi",
@@ -1993,6 +2153,74 @@
       "importe": 12.35,
       "estado": "pendiente",
       "premio": 0.0
+     },
+     {
+      "id": "4b54ffad",
+      "clave": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "liga": "Portugal",
+      "fecha": "2026-12-22",
+      "hora": "18:45",
+      "partido": "Sp Braga - Academico Viseu",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6978,
+      "valor": 0.0328,
+      "importe": 10.15,
+      "estado": "ganada",
+      "premio": 15.02,
+      "resultado": "3-2"
+     },
+     {
+      "id": "8242bf58",
+      "clave": "P1|2026-12-21|Famalicao|Porto",
+      "liga": "Portugal",
+      "fecha": "2026-12-21",
+      "hora": "20:45",
+      "partido": "Famalicao - Porto",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.48,
+      "p": 0.6929,
+      "valor": 0.0254,
+      "importe": 7.94,
+      "estado": "ganada",
+      "premio": 11.75,
+      "resultado": "3-4"
+     },
+     {
+      "id": "989f2dd1",
+      "clave": "SP1|2026-12-21|Ath Bilbao|Betis",
+      "liga": "LaLiga",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "partido": "Ath Bilbao - Betis",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.95,
+      "p": 0.5238,
+      "valor": 0.0214,
+      "importe": 3.36,
+      "estado": "ganada",
+      "premio": 6.55,
+      "resultado": "2-1"
+     },
+     {
+      "id": "d8d2f04a",
+      "clave": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+      "liga": "Turquía",
+      "fecha": "2026-12-21",
+      "hora": "17:00",
+      "partido": "Trabzonspor - Kocaelispor",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.7102,
+      "valor": 0.051,
+      "importe": 15.77,
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      }
     ],
     "apostado_res": 37.22
@@ -2008,7 +2236,7 @@
    "nombre": "Un décimo al azar en cada sorteo",
    "inicial": 1000.0,
    "apostado": 23.0,
-   "ganado": 0.0,
+   "ganado": 12.0,
    "apuestas": [
     {
      "id": "03a9f769",
@@ -2026,8 +2254,12 @@
      "sorteo": "SORTEO DEL JUEVES",
      "numero": "80473",
      "importe": 3.0,
-     "estado": "pendiente",
-     "premio": 0.0
+     "estado": "resuelta",
+     "premio": 12.0,
+     "detalle": [
+      "Terminación 2 cifras: 6.00 €",
+      "Terminación 2 cifras: 6.00 €"
+     ]
     }
    ]
   },
@@ -2055,8 +2287,9 @@
      "sorteo": "SORTEO DEL JUEVES",
      "numero": "52494",
      "importe": 3.0,
-     "estado": "pendiente",
-     "premio": 0.0
+     "estado": "resuelta",
+     "premio": 0.0,
+     "detalle": []
     }
    ]
   }

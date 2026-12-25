@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:26+01:00",
+ "actualizado": "2026-12-25T03:46+01:00",
  "partidos": [
   {
    "liga": "Bélgica",
@@ -8971,28 +8971,6 @@
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "Grecia",
-   "div": "G1",
-   "fecha": "2026-12-16",
-   "hora": "",
-   "partido": "Atromitos - AEK",
-   "p": [
-    0.1287,
-    0.2033,
-    0.668
-   ],
-   "signo": "2",
-   "prob_signo": 0.668,
-   "goles": null,
-   "resultado": "2",
-   "marcador": "0-3",
    "valor": [
     null,
     null,

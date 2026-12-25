@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:26+01:00",
+ "actualizado": "2026-12-25T03:46+01:00",
  "sorteos": [
   {
    "jid": "ELGR",
@@ -18,7 +18,7 @@
     5
    ],
    "pop": 0.75,
-   "menos_gente": 1.28,
+   "menos_gente": 1.32,
    "prob_primera": 3.162045337406048e-08,
    "devuelve": 0.709,
    "mejor_estrategia": null
@@ -26,47 +26,47 @@
   {
    "jid": "BONO",
    "nombre": "Bonoloto",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "precio": 0.5,
-   "bote": 1600000.0,
+   "bote": 1900000.0,
    "nums": [
     1,
-    21,
-    25,
+    5,
+    22,
+    26,
     32,
-    36,
-    44
+    35
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.34,
+   "menos_gente": 1.32,
    "prob_primera": 7.151123842018516e-08,
-   "devuelve": 0.461,
+   "devuelve": 0.494,
    "mejor_estrategia": {
     "nombre": "Siempre la misma",
-    "devuelto": 0.25,
-    "apuestas": 4
+    "devuelto": 0.2,
+    "apuestas": 5
    }
   },
   {
    "jid": "LAPR",
    "nombre": "La Primitiva",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-26",
    "precio": 1.0,
-   "bote": 23000000.0,
+   "bote": 24000000.0,
    "nums": [
-    6,
+    9,
+    12,
     13,
-    17,
-    29,
-    32,
-    48
+    15,
+    43,
+    47
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.35,
+   "menos_gente": 1.34,
    "prob_primera": 7.151123842018516e-09,
-   "devuelve": 0.432,
+   "devuelve": 0.436,
    "mejor_estrategia": {
     "nombre": "Poco jugada",
     "devuelto": 0.5,
@@ -91,25 +91,17 @@
     10
    ],
    "pop": 0.75,
-   "menos_gente": 1.37,
+   "menos_gente": 1.4,
    "prob_primera": 7.1511238420185165e-09,
    "devuelve": 0.397,
    "mejor_estrategia": {
     "nombre": "Al azar",
     "devuelto": 0.0,
-    "apuestas": 1
+    "apuestas": 2
    }
   }
  ],
  "nacional": [
-  {
-   "fecha": "2026-12-24",
-   "nombre": "SORTEO DEL JUEVES",
-   "precio": 3.0,
-   "id": "1332609103",
-   "prob_algo": 0.13,
-   "devuelve": 0.7
-  },
   {
    "fecha": "2026-12-31",
    "nombre": "SORTEO DEL JUEVES",
@@ -131,6 +123,14 @@
    "nombre": "SORTEO DEL JUEVES",
    "precio": 3.0,
    "id": "1334009002",
+   "prob_algo": 0.13,
+   "devuelve": 0.7
+  },
+  {
+   "fecha": "2027-01-14",
+   "nombre": "SORTEO DEL JUEVES",
+   "precio": 3.0,
+   "id": "1334709003",
    "prob_algo": 0.13,
    "devuelve": 0.7
   }
