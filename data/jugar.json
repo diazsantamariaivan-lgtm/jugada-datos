@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T03:46+01:00",
+ "actualizado": "2026-12-25T17:31+01:00",
  "sorteos": [
   {
    "jid": "ELGR",
@@ -18,7 +18,7 @@
     5
    ],
    "pop": 0.75,
-   "menos_gente": 1.32,
+   "menos_gente": 1.31,
    "prob_primera": 3.162045337406048e-08,
    "devuelve": 0.709,
    "mejor_estrategia": null
@@ -39,7 +39,7 @@
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.32,
+   "menos_gente": 1.33,
    "prob_primera": 7.151123842018516e-08,
    "devuelve": 0.494,
    "mejor_estrategia": {
@@ -64,7 +64,7 @@
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.34,
+   "menos_gente": 1.32,
    "prob_primera": 7.151123842018516e-09,
    "devuelve": 0.436,
    "mejor_estrategia": {
@@ -91,7 +91,7 @@
     10
    ],
    "pop": 0.75,
-   "menos_gente": 1.4,
+   "menos_gente": 1.39,
    "prob_primera": 7.1511238420185165e-09,
    "devuelve": 0.397,
    "mejor_estrategia": {
