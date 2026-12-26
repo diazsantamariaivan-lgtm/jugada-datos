@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:31+01:00",
+ "actualizado": "2026-12-26T03:38+01:00",
  "partidos": [
   {
    "liga": "Bélgica",
@@ -5756,28 +5756,6 @@
    ],
    "signo": "1",
    "prob_signo": 0.4717,
-   "goles": null,
-   "resultado": "X",
-   "marcador": "1-1",
-   "valor": [
-    null,
-    null,
-    null
-   ]
-  },
-  {
-   "liga": "League Two",
-   "div": "E3",
-   "fecha": "2026-12-17",
-   "hora": "",
-   "partido": "Crewe - Salford",
-   "p": [
-    0.2948,
-    0.2631,
-    0.4421
-   ],
-   "signo": "2",
-   "prob_signo": 0.4421,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",

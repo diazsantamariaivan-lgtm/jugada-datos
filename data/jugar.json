@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:31+01:00",
+ "actualizado": "2026-12-26T03:38+01:00",
  "sorteos": [
   {
    "jid": "ELGR",
@@ -18,7 +18,7 @@
     5
    ],
    "pop": 0.75,
-   "menos_gente": 1.31,
+   "menos_gente": 1.32,
    "prob_primera": 3.162045337406048e-08,
    "devuelve": 0.709,
    "mejor_estrategia": null
@@ -26,26 +26,26 @@
   {
    "jid": "BONO",
    "nombre": "Bonoloto",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-26",
    "precio": 0.5,
-   "bote": 1900000.0,
+   "bote": 0.0,
    "nums": [
-    1,
-    5,
-    22,
-    26,
-    32,
-    35
+    3,
+    12,
+    14,
+    16,
+    43,
+    45
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.33,
+   "menos_gente": 1.31,
    "prob_primera": 7.151123842018516e-08,
-   "devuelve": 0.494,
+   "devuelve": 0.55,
    "mejor_estrategia": {
-    "nombre": "Siempre la misma",
-    "devuelto": 0.2,
-    "apuestas": 5
+    "nombre": "Al azar",
+    "devuelto": 0.167,
+    "apuestas": 6
    }
   },
   {
@@ -64,36 +64,36 @@
    ],
    "extra": [],
    "pop": 0.75,
-   "menos_gente": 1.32,
+   "menos_gente": 1.31,
    "prob_primera": 7.151123842018516e-09,
    "devuelve": 0.436,
    "mejor_estrategia": {
     "nombre": "Poco jugada",
-    "devuelto": 0.5,
-    "apuestas": 2
+    "devuelto": 0.333,
+    "apuestas": 3
    }
   },
   {
    "jid": "EMIL",
    "nombre": "Euromillones",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-29",
    "precio": 2.5,
-   "bote": 54000000.0,
+   "bote": 17000000.0,
    "nums": [
-    1,
-    22,
-    27,
-    32,
-    43
+    3,
+    16,
+    29,
+    36,
+    41
    ],
    "extra": [
-    1,
-    10
+    8,
+    9
    ],
    "pop": 0.75,
-   "menos_gente": 1.39,
+   "menos_gente": 1.41,
    "prob_primera": 7.1511238420185165e-09,
-   "devuelve": 0.397,
+   "devuelve": 0.314,
    "mejor_estrategia": {
     "nombre": "Al azar",
     "devuelto": 0.0,
