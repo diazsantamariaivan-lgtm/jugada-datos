@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T02:55+01:00",
+ "actualizado": "2026-12-27T17:05+01:00",
  "partidos": [
   {
    "liga": "Serie B",
@@ -9,8 +9,8 @@
    "partido": "Modena - Palermo",
    "p": [
     0.4241,
-    0.302,
-    0.2739
+    0.3019,
+    0.274
    ],
    "p_cuotas": [
     0.4229,
@@ -49,8 +49,8 @@
    ],
    "valor": [
     -0.0457,
-    0.0269,
-    -0.0689
+    0.0265,
+    -0.0685
    ]
   },
   {
@@ -61,7 +61,7 @@
    "partido": "Hearts - Hibernian",
    "p": [
     0.626,
-    0.218,
+    0.2179,
     0.156
    ],
    "p_cuotas": [
@@ -100,9 +100,9 @@
     5.7
    ],
    "valor": [
-    0.0015,
-    -0.0516,
-    -0.1107
+    0.0017,
+    -0.0521,
+    -0.1105
    ]
   },
   {
@@ -112,8 +112,8 @@
    "hora": "12:30",
    "partido": "Anderlecht - St Truiden",
    "p": [
-    0.531,
-    0.2388,
+    0.5311,
+    0.2386,
     0.2302
    ],
    "p_cuotas": [
@@ -145,16 +145,16 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.531,
+   "prob_signo": 0.5311,
    "cuotas_max": [
     1.9,
     4.0,
     3.8
    ],
    "valor": [
-    0.0089,
-    -0.0448,
-    -0.1252
+    0.0092,
+    -0.0455,
+    -0.1251
    ]
   },
   {
@@ -164,9 +164,9 @@
    "hora": "14:00",
    "partido": "Coventry - Chelsea",
    "p": [
-    0.1715,
-    0.2132,
-    0.6153
+    0.1713,
+    0.213,
+    0.6157
    ],
    "p_cuotas": [
     0.2034,
@@ -197,16 +197,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.6153,
+   "prob_signo": 0.6157,
    "cuotas_max": [
     4.75,
     4.5,
     1.67
    ],
    "valor": [
-    -0.1854,
-    -0.0405,
-    0.0275
+    -0.1862,
+    -0.0414,
+    0.0281
    ]
   },
   {
@@ -217,8 +217,8 @@
    "partido": "Arezzo - Vicenza",
    "p": [
     0.4248,
-    0.3097,
-    0.2655
+    0.3096,
+    0.2656
    ],
    "p_cuotas": [
     0.4238,
@@ -257,8 +257,8 @@
    ],
    "valor": [
     -0.0441,
-    0.0065,
-    -0.0974
+    0.0061,
+    -0.097
    ]
   },
   {
@@ -269,8 +269,8 @@
    "partido": "Catanzaro - Empoli",
    "p": [
     0.532,
-    0.2591,
-    0.209
+    0.259,
+    0.2091
    ],
    "p_cuotas": [
     0.5183,
@@ -309,8 +309,8 @@
    ],
    "valor": [
     -0.0212,
-    -0.0155,
-    -0.0597
+    -0.0159,
+    -0.0592
    ]
   },
   {
@@ -321,8 +321,8 @@
    "partido": "Cremonese - Ascoli",
    "p": [
     0.467,
-    0.2692,
-    0.2638
+    0.2691,
+    0.2639
    ],
    "p_cuotas": [
     0.4565,
@@ -360,9 +360,9 @@
     3.4
    ],
    "valor": [
-    -0.0381,
-    -0.0308,
-    -0.103
+    -0.038,
+    -0.0313,
+    -0.1027
    ]
   },
   {
@@ -372,9 +372,9 @@
    "hora": "14:00",
    "partido": "Mantova - Padova",
    "p": [
-    0.6638,
-    0.204,
-    0.1323
+    0.664,
+    0.2038,
+    0.1322
    ],
    "p_cuotas": [
     0.623,
@@ -405,16 +405,16 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.6638,
+   "prob_signo": 0.664,
    "cuotas_max": [
     1.5,
     4.4,
     6.5
    ],
    "valor": [
-    -0.0044,
-    -0.1025,
-    -0.1403
+    -0.004,
+    -0.1033,
+    -0.1405
    ]
   },
   {
@@ -425,8 +425,8 @@
    "partido": "Sudtirol - Carrarese",
    "p": [
     0.3194,
-    0.3371,
-    0.3434
+    0.337,
+    0.3437
    ],
    "p_cuotas": [
     0.3354,
@@ -457,16 +457,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.3434,
+   "prob_signo": 0.3437,
    "cuotas_max": [
     2.9,
     3.1,
     2.75
    ],
    "valor": [
-    -0.0736,
-    0.0451,
-    -0.0555
+    -0.0738,
+    0.0446,
+    -0.0549
    ]
   },
   {
@@ -477,8 +477,8 @@
    "partido": "Virtus Entella - Benevento",
    "p": [
     0.2536,
-    0.3023,
-    0.4441
+    0.3021,
+    0.4443
    ],
    "p_cuotas": [
     0.273,
@@ -509,16 +509,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.4441,
+   "prob_signo": 0.4443,
    "cuotas_max": [
     3.6,
     3.25,
     2.15
    ],
    "valor": [
-    -0.087,
-    -0.0176,
-    -0.0452
+    -0.0872,
+    -0.0181,
+    -0.0447
    ]
   },
   {
@@ -528,9 +528,9 @@
    "hora": "15:00",
    "partido": "Genk - Lommel SK",
    "p": [
-    0.7386,
-    0.1596,
-    0.1018
+    0.739,
+    0.1593,
+    0.1017
    ],
    "p_cuotas": [
     0.6839,
@@ -561,16 +561,16 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.7386,
+   "prob_signo": 0.739,
    "cuotas_max": [
     1.4,
     5.5,
     7.5
    ],
    "valor": [
-    0.0341,
-    -0.1224,
-    -0.2366
+    0.0346,
+    -0.1237,
+    -0.2373
    ]
   },
   {
@@ -581,8 +581,8 @@
    "partido": "Santa Clara - Estrela",
    "p": [
     0.4797,
-    0.2832,
-    0.2371
+    0.2831,
+    0.2372
    ],
    "p_cuotas": [
     0.4707,
@@ -620,9 +620,9 @@
     3.9
    ],
    "valor": [
-    -0.0406,
-    -0.0086,
-    -0.0755
+    -0.0405,
+    -0.0091,
+    -0.0751
    ]
   },
   {
@@ -632,9 +632,9 @@
    "hora": "16:15",
    "partido": "Cesena - Pisa",
    "p": [
-    0.2634,
-    0.2794,
-    0.4573
+    0.2632,
+    0.2792,
+    0.4577
    ],
    "p_cuotas": [
     0.2913,
@@ -665,16 +665,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.4573,
+   "prob_signo": 0.4577,
    "cuotas_max": [
     3.4,
     3.45,
     2.15
    ],
    "valor": [
-    -0.1045,
-    -0.0362,
-    -0.0169
+    -0.1052,
+    -0.0369,
+    -0.016
    ]
   },
   {
@@ -684,8 +684,8 @@
    "hora": "16:30",
    "partido": "Man United - Nott'm Forest",
    "p": [
-    0.485,
-    0.2577,
+    0.4851,
+    0.2575,
     0.2573
    ],
    "p_cuotas": [
@@ -717,16 +717,16 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.485,
+   "prob_signo": 0.4851,
    "cuotas_max": [
     2.05,
     3.8,
     3.6
    ],
    "valor": [
-    -0.0058,
-    -0.0207,
-    -0.0737
+    -0.0055,
+    -0.0213,
+    -0.0736
    ]
   },
   {
@@ -736,9 +736,9 @@
    "hora": "17:30",
    "partido": "Gent - Antwerp",
    "p": [
-    0.5767,
-    0.2429,
-    0.1804
+    0.5768,
+    0.2427,
+    0.1805
    ],
    "p_cuotas": [
     0.5498,
@@ -769,16 +769,16 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.5767,
+   "prob_signo": 0.5768,
    "cuotas_max": [
     1.73,
     3.9,
     4.75
    ],
    "valor": [
-    -0.0024,
-    -0.0527,
-    -0.1429
+    -0.0021,
+    -0.0534,
+    -0.1428
    ]
   },
   {
@@ -788,9 +788,9 @@
    "hora": "18:15",
    "partido": "Mechelen - Waregem",
    "p": [
-    0.3134,
-    0.283,
-    0.4036
+    0.3133,
+    0.2829,
+    0.4038
    ],
    "p_cuotas": [
     0.3281,
@@ -821,16 +821,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.4036,
+   "prob_signo": 0.4038,
    "cuotas_max": [
     2.9,
     3.5,
     2.38
    ],
    "valor": [
-    -0.0913,
-    -0.0094,
-    -0.0394
+    -0.0915,
+    -0.0098,
+    -0.0389
    ]
   },
   {
@@ -840,9 +840,9 @@
    "hora": "18:30",
    "partido": "Sampdoria - Verona",
    "p": [
-    0.3127,
-    0.3139,
-    0.3734
+    0.3126,
+    0.3138,
+    0.3736
    ],
    "p_cuotas": [
     0.3291,
@@ -873,16 +873,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.3734,
+   "prob_signo": 0.3736,
    "cuotas_max": [
     2.9,
     3.2,
     2.55
    ],
    "valor": [
-    -0.0932,
-    0.0046,
-    -0.0479
+    -0.0935,
+    0.0041,
+    -0.0473
    ]
   },
   {
@@ -892,9 +892,9 @@
    "hora": "19:00",
    "partido": "Crystal Palace - Arsenal",
    "p": [
-    0.1087,
-    0.1811,
-    0.7102
+    0.1086,
+    0.1809,
+    0.7105
    ],
    "p_cuotas": [
     0.1399,
@@ -925,16 +925,484 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.7102,
+   "prob_signo": 0.7105,
    "cuotas_max": [
     7.5,
     5.0,
     1.44
    ],
    "valor": [
-    -0.1847,
-    -0.0945,
-    0.0227
+    -0.1856,
+    -0.0956,
+    0.0232
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Altrincham - Barrow",
+   "p": [
+    0.3595,
+    0.2678,
+    0.3727
+   ],
+   "p_cuotas": [
+    0.3614,
+    0.2637,
+    0.3749
+   ],
+   "p_modelo": [
+    0.2777,
+    0.2902,
+    0.4321
+   ],
+   "goles": [
+    1.02,
+    1.34
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.1368
+    },
+    {
+     "r": "0-1",
+     "p": 0.1185
+    },
+    {
+     "r": "0-0",
+     "p": 0.1019
+    }
+   ],
+   "signo": "2",
+   "prob_signo": 0.3727,
+   "cuotas_max": [
+    2.6,
+    3.6,
+    2.5
+   ],
+   "valor": [
+    -0.0653,
+    -0.036,
+    -0.0681
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Carlisle - Hartlepool",
+   "p": [
+    0.7106,
+    0.1799,
+    0.1095
+   ],
+   "p_cuotas": [
+    0.6643,
+    0.1957,
+    0.14
+   ],
+   "p_modelo": [
+    0.6145,
+    0.2198,
+    0.1657
+   ],
+   "goles": [
+    2.03,
+    0.96
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.104
+    },
+    {
+     "r": "2-0",
+     "p": 0.1033
+    },
+    {
+     "r": "2-1",
+     "p": 0.0995
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.7106,
+   "cuotas_max": [
+    1.43,
+    5.0,
+    7.5
+   ],
+   "valor": [
+    0.0161,
+    -0.1006,
+    -0.1785
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Fylde - Gateshead",
+   "p": [
+    0.7257,
+    0.163,
+    0.1113
+   ],
+   "p_cuotas": [
+    0.683,
+    0.1785,
+    0.1385
+   ],
+   "p_modelo": [
+    0.7277,
+    0.1649,
+    0.1074
+   ],
+   "goles": [
+    2.6,
+    0.93
+   ],
+   "marcadores": [
+    {
+     "r": "2-0",
+     "p": 0.0992
+    },
+    {
+     "r": "2-1",
+     "p": 0.0921
+    },
+    {
+     "r": "3-0",
+     "p": 0.0859
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.7257,
+   "cuotas_max": [
+    1.36,
+    5.5,
+    7.4
+   ],
+   "valor": [
+    -0.013,
+    -0.1036,
+    -0.1765
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Halifax - Scunthorpe",
+   "p": [
+    0.6045,
+    0.2131,
+    0.1824
+   ],
+   "p_cuotas": [
+    0.575,
+    0.2189,
+    0.206
+   ],
+   "p_modelo": [
+    0.6131,
+    0.2082,
+    0.1787
+   ],
+   "goles": [
+    2.2,
+    1.12
+   ],
+   "marcadores": [
+    {
+     "r": "2-1",
+     "p": 0.0979
+    },
+    {
+     "r": "1-1",
+     "p": 0.0942
+    },
+    {
+     "r": "2-0",
+     "p": 0.0871
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.6045,
+   "cuotas_max": [
+    1.62,
+    4.33,
+    4.6
+   ],
+   "valor": [
+    -0.0207,
+    -0.0773,
+    -0.1609
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Hornchurch - Boreham Wood",
+   "p": [
+    0.1668,
+    0.2207,
+    0.6125
+   ],
+   "p_cuotas": [
+    0.1949,
+    0.2265,
+    0.5786
+   ],
+   "p_modelo": [
+    0.1453,
+    0.199,
+    0.6557
+   ],
+   "goles": [
+    0.97,
+    2.25
+   ],
+   "marcadores": [
+    {
+     "r": "0-2",
+     "p": 0.1007
+    },
+    {
+     "r": "1-2",
+     "p": 0.0982
+    },
+    {
+     "r": "1-1",
+     "p": 0.0926
+    }
+   ],
+   "signo": "2",
+   "prob_signo": 0.6125,
+   "cuotas_max": [
+    5.0,
+    4.25,
+    1.6
+   ],
+   "valor": [
+    -0.1659,
+    -0.062,
+    -0.02
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Sutton - Southend",
+   "p": [
+    0.2272,
+    0.2547,
+    0.518
+   ],
+   "p_cuotas": [
+    0.2508,
+    0.2529,
+    0.4962
+   ],
+   "p_modelo": [
+    0.2141,
+    0.2375,
+    0.5483
+   ],
+   "goles": [
+    1.1,
+    1.87
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.1117
+    },
+    {
+     "r": "1-2",
+     "p": 0.0987
+    },
+    {
+     "r": "0-2",
+     "p": 0.0898
+    }
+   ],
+   "signo": "2",
+   "prob_signo": 0.518,
+   "cuotas_max": [
+    3.75,
+    3.75,
+    1.88
+   ],
+   "valor": [
+    -0.1479,
+    -0.0448,
+    -0.0261
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Tamworth - Kidderminster",
+   "p": [
+    0.3824,
+    0.2804,
+    0.3372
+   ],
+   "p_cuotas": [
+    0.3862,
+    0.2726,
+    0.3412
+   ],
+   "p_modelo": [
+    0.3859,
+    0.2791,
+    0.335
+   ],
+   "goles": [
+    1.35,
+    1.24
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.1331
+    },
+    {
+     "r": "1-0",
+     "p": 0.0937
+    },
+    {
+     "r": "0-1",
+     "p": 0.0856
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.3824,
+   "cuotas_max": [
+    2.4,
+    3.4,
+    2.75
+   ],
+   "valor": [
+    -0.0823,
+    -0.0466,
+    -0.0727
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Woking - Yeovil",
+   "p": [
+    0.4168,
+    0.2557,
+    0.3275
+   ],
+   "p_cuotas": [
+    0.4146,
+    0.2515,
+    0.3338
+   ],
+   "p_modelo": [
+    0.4128,
+    0.2444,
+    0.3428
+   ],
+   "goles": [
+    1.7,
+    1.53
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.1089
+    },
+    {
+     "r": "2-1",
+     "p": 0.0873
+    },
+    {
+     "r": "1-2",
+     "p": 0.0788
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.4168,
+   "cuotas_max": [
+    2.25,
+    3.75,
+    2.75
+   ],
+   "valor": [
+    -0.0623,
+    -0.0411,
+    -0.0993
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "partido": "Worthing - Aldershot",
+   "p": [
+    0.6066,
+    0.2108,
+    0.1826
+   ],
+   "p_cuotas": [
+    0.5734,
+    0.2178,
+    0.2088
+   ],
+   "p_modelo": [
+    0.5576,
+    0.2212,
+    0.2213
+   ],
+   "goles": [
+    2.08,
+    1.26
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.0984
+    },
+    {
+     "r": "2-1",
+     "p": 0.0966
+    },
+    {
+     "r": "2-0",
+     "p": 0.0767
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.6066,
+   "cuotas_max": [
+    1.62,
+    4.35,
+    4.5
+   ],
+   "valor": [
+    -0.0173,
+    -0.0832,
+    -0.1781
    ]
   },
   {
@@ -944,9 +1412,9 @@
    "hora": "18:00",
    "partido": "Maritimo - Sp Braga",
    "p": [
-    0.159,
-    0.2497,
-    0.5914
+    0.1589,
+    0.2495,
+    0.5916
    ],
    "p_cuotas": [
     0.187,
@@ -977,16 +1445,16 @@
     }
    ],
    "signo": "2",
-   "prob_signo": 0.5914,
+   "prob_signo": 0.5916,
    "cuotas_max": [
     5.1,
     3.8,
     1.7
    ],
    "valor": [
-    -0.1894,
-    -0.0513,
-    0.0054
+    -0.1898,
+    -0.0519,
+    0.0058
    ]
   },
   {
@@ -996,8 +1464,8 @@
    "hora": "18:45",
    "partido": "Gil Vicente - Arouca",
    "p": [
-    0.4667,
-    0.2895,
+    0.4668,
+    0.2893,
     0.2439
    ],
    "p_cuotas": [
@@ -1029,16 +1497,16 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.4667,
+   "prob_signo": 0.4668,
    "cuotas_max": [
     2.12,
     3.4,
     3.75
    ],
    "valor": [
-    -0.0107,
-    -0.0158,
-    -0.0855
+    -0.0104,
+    -0.0164,
+    -0.0853
    ]
   },
   {
@@ -1048,9 +1516,9 @@
    "hora": "20:45",
    "partido": "Porto - Nacional",
    "p": [
-    0.9014,
-    0.0717,
-    0.0269
+    0.9016,
+    0.0716,
+    0.0268
    ],
    "p_cuotas": [
     0.856,
@@ -1081,16 +1549,172 @@
     }
    ],
    "signo": "1",
-   "prob_signo": 0.9014,
+   "prob_signo": 0.9016,
    "cuotas_max": [
     1.11,
     11.0,
     26.0
    ],
    "valor": [
-    0.0006,
-    -0.2111,
-    -0.3017
+    0.0008,
+    -0.2128,
+    -0.3029
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-29",
+   "hora": "19:00",
+   "partido": "Forest Green - Solihull",
+   "p": [
+    0.5732,
+    0.2192,
+    0.2076
+   ],
+   "p_cuotas": [
+    0.5498,
+    0.2223,
+    0.2279
+   ],
+   "p_modelo": [
+    0.6145,
+    0.1964,
+    0.1891
+   ],
+   "goles": [
+    2.4,
+    1.29
+   ],
+   "marcadores": [
+    {
+     "r": "2-1",
+     "p": 0.0927
+    },
+    {
+     "r": "1-1",
+     "p": 0.0818
+    },
+    {
+     "r": "3-1",
+     "p": 0.0742
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.5732,
+   "cuotas_max": [
+    1.67,
+    4.5,
+    4.25
+   ],
+   "valor": [
+    -0.0428,
+    -0.0135,
+    -0.1178
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-29",
+   "hora": "19:45",
+   "partido": "Boston Utd - Harrogate",
+   "p": [
+    0.2413,
+    0.2659,
+    0.4928
+   ],
+   "p_cuotas": [
+    0.2632,
+    0.2602,
+    0.4766
+   ],
+   "p_modelo": [
+    0.2249,
+    0.2232,
+    0.552
+   ],
+   "goles": [
+    1.26,
+    2.06
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.0996
+    },
+    {
+     "r": "1-2",
+     "p": 0.0967
+    },
+    {
+     "r": "0-2",
+     "p": 0.0767
+    }
+   ],
+   "signo": "2",
+   "prob_signo": 0.4928,
+   "cuotas_max": [
+    3.6,
+    3.6,
+    1.95
+   ],
+   "valor": [
+    -0.1313,
+    -0.0429,
+    -0.039
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-29",
+   "hora": "19:45",
+   "partido": "Wealdstone - Eastleigh",
+   "p": [
+    0.5577,
+    0.2357,
+    0.2067
+   ],
+   "p_cuotas": [
+    0.5302,
+    0.238,
+    0.2319
+   ],
+   "p_modelo": [
+    0.4827,
+    0.2425,
+    0.2748
+   ],
+   "goles": [
+    1.81,
+    1.32
+   ],
+   "marcadores": [
+    {
+     "r": "1-1",
+     "p": 0.1108
+    },
+    {
+     "r": "2-1",
+     "p": 0.0945
+    },
+    {
+     "r": "1-0",
+     "p": 0.0728
+    }
+   ],
+   "signo": "1",
+   "prob_signo": 0.5577,
+   "cuotas_max": [
+    1.75,
+    4.0,
+    4.1
+   ],
+   "valor": [
+    -0.0241,
+    -0.0573,
+    -0.1527
    ]
   }
  ],
@@ -1102,12 +1726,12 @@
    "hora": "",
    "partido": "Brentford - Newcastle",
    "p": [
-    0.4904,
-    0.2548,
-    0.2548
+    0.4903,
+    0.2547,
+    0.255
    ],
    "signo": "1",
-   "prob_signo": 0.4904,
+   "prob_signo": 0.4903,
    "goles": null,
    "resultado": "2",
    "marcador": "1-4",
@@ -1124,12 +1748,12 @@
    "hora": "",
    "partido": "Bournemouth - Coventry",
    "p": [
-    0.7218,
-    0.1763,
+    0.7219,
+    0.1762,
     0.1019
    ],
    "signo": "1",
-   "prob_signo": 0.7218,
+   "prob_signo": 0.7219,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1146,12 +1770,12 @@
    "hora": "",
    "partido": "Leeds - Fulham",
    "p": [
-    0.5458,
-    0.2627,
-    0.1915
+    0.546,
+    0.2625,
+    0.1916
    ],
    "signo": "1",
-   "prob_signo": 0.5458,
+   "prob_signo": 0.546,
    "goles": null,
    "resultado": "1",
    "marcador": "3-0",
@@ -1168,12 +1792,12 @@
    "hora": "",
    "partido": "Man City - Hull",
    "p": [
-    0.8186,
-    0.1162,
-    0.0653
+    0.819,
+    0.1159,
+    0.0651
    ],
    "signo": "1",
-   "prob_signo": 0.8186,
+   "prob_signo": 0.819,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -1190,12 +1814,12 @@
    "hora": "",
    "partido": "Liverpool - Tottenham",
    "p": [
-    0.5313,
-    0.2469,
-    0.2218
+    0.5314,
+    0.2467,
+    0.2219
    ],
    "signo": "1",
-   "prob_signo": 0.5313,
+   "prob_signo": 0.5314,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -1212,12 +1836,12 @@
    "hora": "",
    "partido": "Brighton - Ipswich",
    "p": [
-    0.7648,
-    0.1527,
+    0.765,
+    0.1526,
     0.0825
    ],
    "signo": "1",
-   "prob_signo": 0.7648,
+   "prob_signo": 0.765,
    "goles": null,
    "resultado": "1",
    "marcador": "4-0",
@@ -1235,8 +1859,8 @@
    "partido": "Nott'm Forest - Everton",
    "p": [
     0.4443,
-    0.295,
-    0.2606
+    0.2949,
+    0.2608
    ],
    "signo": "1",
    "prob_signo": 0.4443,
@@ -1257,8 +1881,8 @@
    "partido": "Sunderland - Crystal Palace",
    "p": [
     0.407,
-    0.2978,
-    0.2952
+    0.2977,
+    0.2953
    ],
    "signo": "1",
    "prob_signo": 0.407,
@@ -1278,12 +1902,12 @@
    "hora": "",
    "partido": "Arsenal - Man United",
    "p": [
-    0.7317,
-    0.162,
+    0.7319,
+    0.1618,
     0.1063
    ],
    "signo": "1",
-   "prob_signo": 0.7317,
+   "prob_signo": 0.7319,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -1300,12 +1924,12 @@
    "hora": "",
    "partido": "Chelsea - Aston Villa",
    "p": [
-    0.4912,
-    0.2526,
+    0.4913,
+    0.2525,
     0.2562
    ],
    "signo": "1",
-   "prob_signo": 0.4912,
+   "prob_signo": 0.4913,
    "goles": null,
    "resultado": "2",
    "marcador": "0-2",
@@ -1322,12 +1946,12 @@
    "hora": "",
    "partido": "Birmingham - West Ham",
    "p": [
-    0.3133,
-    0.2772,
-    0.4094
+    0.3132,
+    0.2771,
+    0.4098
    ],
    "signo": "2",
-   "prob_signo": 0.4094,
+   "prob_signo": 0.4098,
    "goles": null,
    "resultado": "2",
    "marcador": "0-2",
@@ -1345,11 +1969,11 @@
    "partido": "Bristol City - Cardiff",
    "p": [
     0.3464,
-    0.2609,
-    0.3927
+    0.2607,
+    0.3929
    ],
    "signo": "2",
-   "prob_signo": 0.3927,
+   "prob_signo": 0.3929,
    "goles": null,
    "resultado": "2",
    "marcador": "1-4",
@@ -1366,12 +1990,12 @@
    "hora": "",
    "partido": "Millwall - Charlton",
    "p": [
-    0.541,
-    0.2525,
+    0.5411,
+    0.2523,
     0.2065
    ],
    "signo": "1",
-   "prob_signo": 0.541,
+   "prob_signo": 0.5411,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1388,12 +2012,12 @@
    "hora": "",
    "partido": "Swansea - Preston",
    "p": [
-    0.649,
-    0.2106,
+    0.6492,
+    0.2104,
     0.1404
    ],
    "signo": "1",
-   "prob_signo": 0.649,
+   "prob_signo": 0.6492,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1410,12 +2034,12 @@
    "hora": "",
    "partido": "Watford - Bolton",
    "p": [
-    0.4079,
-    0.2778,
-    0.3143
+    0.408,
+    0.2777,
+    0.3144
    ],
    "signo": "1",
-   "prob_signo": 0.4079,
+   "prob_signo": 0.408,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -1433,8 +2057,8 @@
    "partido": "Burnley - Stoke",
    "p": [
     0.3726,
-    0.2845,
-    0.3429
+    0.2843,
+    0.3431
    ],
    "signo": "1",
    "prob_signo": 0.3726,
@@ -1454,12 +2078,12 @@
    "hora": "",
    "partido": "Derby - Lincoln",
    "p": [
-    0.4,
-    0.295,
-    0.3049
+    0.3999,
+    0.2949,
+    0.3052
    ],
    "signo": "1",
-   "prob_signo": 0.4,
+   "prob_signo": 0.3999,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1476,12 +2100,12 @@
    "hora": "",
    "partido": "Middlesbrough - Portsmouth",
    "p": [
-    0.709,
-    0.1866,
+    0.7093,
+    0.1864,
     0.1044
    ],
    "signo": "1",
-   "prob_signo": 0.709,
+   "prob_signo": 0.7093,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -1498,12 +2122,12 @@
    "hora": "",
    "partido": "Norwich - Wolves",
    "p": [
-    0.2852,
-    0.2751,
-    0.4397
+    0.2851,
+    0.2749,
+    0.44
    ],
    "signo": "2",
-   "prob_signo": 0.4397,
+   "prob_signo": 0.44,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -1520,12 +2144,12 @@
    "hora": "",
    "partido": "Southampton - Blackburn",
    "p": [
-    0.6035,
-    0.2214,
-    0.1751
+    0.6036,
+    0.2212,
+    0.1752
    ],
    "signo": "1",
-   "prob_signo": 0.6035,
+   "prob_signo": 0.6036,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -1543,8 +2167,8 @@
    "partido": "Wrexham - QPR",
    "p": [
     0.4077,
-    0.301,
-    0.2913
+    0.3009,
+    0.2914
    ],
    "signo": "1",
    "prob_signo": 0.4077,
@@ -1564,12 +2188,12 @@
    "hora": "",
    "partido": "Barnsley - Huddersfield",
    "p": [
-    0.1941,
-    0.2179,
-    0.588
+    0.194,
+    0.2176,
+    0.5884
    ],
    "signo": "2",
-   "prob_signo": 0.588,
+   "prob_signo": 0.5884,
    "goles": null,
    "resultado": "2",
    "marcador": "3-4",
@@ -1586,12 +2210,12 @@
    "hora": "",
    "partido": "Sheffield Weds - Luton",
    "p": [
-    0.2869,
-    0.2637,
-    0.4494
+    0.2868,
+    0.2635,
+    0.4498
    ],
    "signo": "2",
-   "prob_signo": 0.4494,
+   "prob_signo": 0.4498,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1608,12 +2232,12 @@
    "hora": "",
    "partido": "AFC Wimbledon - Oxford",
    "p": [
-    0.2367,
-    0.2665,
-    0.4968
+    0.2368,
+    0.2664,
+    0.4969
    ],
    "signo": "2",
-   "prob_signo": 0.4968,
+   "prob_signo": 0.4969,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -1630,12 +2254,12 @@
    "hora": "",
    "partido": "Blackpool - Burton",
    "p": [
-    0.493,
-    0.2554,
-    0.2516
+    0.4931,
+    0.2552,
+    0.2517
    ],
    "signo": "1",
-   "prob_signo": 0.493,
+   "prob_signo": 0.4931,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -1652,12 +2276,12 @@
    "hora": "",
    "partido": "Bromley - Bradford",
    "p": [
-    0.167,
-    0.2395,
-    0.5935
+    0.1669,
+    0.2393,
+    0.5938
    ],
    "signo": "2",
-   "prob_signo": 0.5935,
+   "prob_signo": 0.5938,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -1674,12 +2298,12 @@
    "hora": "",
    "partido": "Leyton Orient - Notts County",
    "p": [
-    0.3652,
-    0.2835,
-    0.3513
+    0.3651,
+    0.2833,
+    0.3516
    ],
    "signo": "1",
-   "prob_signo": 0.3652,
+   "prob_signo": 0.3651,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -1696,12 +2320,12 @@
    "hora": "",
    "partido": "Plymouth - Mansfield",
    "p": [
-    0.4501,
-    0.2628,
-    0.2871
+    0.4502,
+    0.2626,
+    0.2872
    ],
    "signo": "1",
-   "prob_signo": 0.4501,
+   "prob_signo": 0.4502,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -1718,12 +2342,12 @@
    "hora": "",
    "partido": "Reading - Leicester",
    "p": [
-    0.3637,
-    0.2583,
-    0.378
+    0.3636,
+    0.2581,
+    0.3783
    ],
    "signo": "2",
-   "prob_signo": 0.378,
+   "prob_signo": 0.3783,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -1740,12 +2364,12 @@
    "hora": "",
    "partido": "Stockport - Milton Keynes Dons",
    "p": [
-    0.5983,
-    0.2312,
-    0.1706
+    0.5985,
+    0.231,
+    0.1705
    ],
    "signo": "1",
-   "prob_signo": 0.5983,
+   "prob_signo": 0.5985,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -1763,8 +2387,8 @@
    "partido": "Wigan - Peterboro",
    "p": [
     0.437,
-    0.2647,
-    0.2984
+    0.2645,
+    0.2985
    ],
    "signo": "1",
    "prob_signo": 0.437,
@@ -1784,12 +2408,12 @@
    "hora": "",
    "partido": "Wycombe - Doncaster",
    "p": [
-    0.5281,
-    0.2465,
+    0.5282,
+    0.2464,
     0.2254
    ],
    "signo": "1",
-   "prob_signo": 0.5281,
+   "prob_signo": 0.5282,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -1806,12 +2430,12 @@
    "hora": "",
    "partido": "Mansfield - Leyton Orient",
    "p": [
-    0.4717,
-    0.2652,
-    0.2631
+    0.4718,
+    0.265,
+    0.2632
    ],
    "signo": "1",
-   "prob_signo": 0.4717,
+   "prob_signo": 0.4718,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -1828,12 +2452,12 @@
    "hora": "",
    "partido": "Northampton - Exeter",
    "p": [
-    0.4417,
-    0.3001,
+    0.442,
+    0.2998,
     0.2582
    ],
    "signo": "1",
-   "prob_signo": 0.4417,
+   "prob_signo": 0.442,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -1850,12 +2474,12 @@
    "hora": "",
    "partido": "Accrington - Chesterfield",
    "p": [
-    0.2161,
-    0.2678,
-    0.516
+    0.2159,
+    0.2676,
+    0.5164
    ],
    "signo": "2",
-   "prob_signo": 0.516,
+   "prob_signo": 0.5164,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -1872,12 +2496,12 @@
    "hora": "",
    "partido": "Gillingham - Cheltenham",
    "p": [
-    0.5189,
-    0.2749,
+    0.519,
+    0.2748,
     0.2062
    ],
    "signo": "1",
-   "prob_signo": 0.5189,
+   "prob_signo": 0.519,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -1895,8 +2519,8 @@
    "partido": "Grimsby - Barnet",
    "p": [
     0.4519,
-    0.2511,
-    0.297
+    0.251,
+    0.2971
    ],
    "signo": "1",
    "prob_signo": 0.4519,
@@ -1917,8 +2541,8 @@
    "partido": "Newport County - Oldham",
    "p": [
     0.4282,
-    0.2923,
-    0.2795
+    0.2922,
+    0.2796
    ],
    "signo": "1",
    "prob_signo": 0.4282,
@@ -1938,12 +2562,12 @@
    "hora": "",
    "partido": "Port Vale - Rotherham",
    "p": [
-    0.5921,
-    0.2434,
+    0.5922,
+    0.2432,
     0.1645
    ],
    "signo": "1",
-   "prob_signo": 0.5921,
+   "prob_signo": 0.5922,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -1960,12 +2584,12 @@
    "hora": "",
    "partido": "Rochdale - Bristol Rvs",
    "p": [
-    0.2504,
-    0.2724,
-    0.4772
+    0.2502,
+    0.2723,
+    0.4776
    ],
    "signo": "2",
-   "prob_signo": 0.4772,
+   "prob_signo": 0.4776,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -1982,12 +2606,12 @@
    "hora": "",
    "partido": "Swindon - Tranmere",
    "p": [
-    0.3321,
-    0.2622,
-    0.4057
+    0.332,
+    0.262,
+    0.406
    ],
    "signo": "2",
-   "prob_signo": 0.4057,
+   "prob_signo": 0.406,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -2004,12 +2628,12 @@
    "hora": "",
    "partido": "Walsall - Shrewsbury",
    "p": [
-    0.4898,
-    0.2608,
-    0.2494
+    0.4897,
+    0.2607,
+    0.2496
    ],
    "signo": "1",
-   "prob_signo": 0.4898,
+   "prob_signo": 0.4897,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -2026,12 +2650,12 @@
    "hora": "",
    "partido": "York - Crawley Town",
    "p": [
-    0.7085,
-    0.1718,
-    0.1197
+    0.7088,
+    0.1716,
+    0.1196
    ],
    "signo": "1",
-   "prob_signo": 0.7085,
+   "prob_signo": 0.7088,
    "goles": null,
    "resultado": "1",
    "marcador": "4-1",
@@ -2048,12 +2672,12 @@
    "hora": "",
    "partido": "Colchester - Fleetwood Town",
    "p": [
-    0.3175,
-    0.288,
-    0.3945
+    0.3173,
+    0.2878,
+    0.3949
    ],
    "signo": "2",
-   "prob_signo": 0.3945,
+   "prob_signo": 0.3949,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -2070,12 +2694,12 @@
    "hora": "",
    "partido": "Boston Utd - Yeovil",
    "p": [
-    0.3942,
-    0.2695,
-    0.3363
+    0.3943,
+    0.2693,
+    0.3364
    ],
    "signo": "1",
-   "prob_signo": 0.3942,
+   "prob_signo": 0.3943,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -2093,11 +2717,11 @@
    "partido": "Hornchurch - Harrogate",
    "p": [
     0.1926,
-    0.25,
-    0.5574
+    0.2498,
+    0.5576
    ],
    "signo": "2",
-   "prob_signo": 0.5574,
+   "prob_signo": 0.5576,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -2114,12 +2738,12 @@
    "hora": "",
    "partido": "Sutton - Kidderminster",
    "p": [
-    0.5162,
-    0.2735,
+    0.5165,
+    0.2733,
     0.2102
    ],
    "signo": "1",
-   "prob_signo": 0.5162,
+   "prob_signo": 0.5165,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -2137,7 +2761,7 @@
    "partido": "Woking - Eastleigh",
    "p": [
     0.5025,
-    0.282,
+    0.2819,
     0.2156
    ],
    "signo": "1",
@@ -2158,12 +2782,12 @@
    "hora": "",
    "partido": "Altrincham - Boreham Wood",
    "p": [
-    0.1993,
-    0.2138,
-    0.5869
+    0.1992,
+    0.2136,
+    0.5873
    ],
    "signo": "2",
-   "prob_signo": 0.5869,
+   "prob_signo": 0.5873,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -2180,12 +2804,12 @@
    "hora": "",
    "partido": "Forest Green - Scunthorpe",
    "p": [
-    0.5792,
-    0.2233,
+    0.5793,
+    0.2231,
     0.1975
    ],
    "signo": "1",
-   "prob_signo": 0.5792,
+   "prob_signo": 0.5793,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -2203,8 +2827,8 @@
    "partido": "Worthing - Gateshead",
    "p": [
     0.6696,
-    0.1888,
-    0.1416
+    0.1887,
+    0.1417
    ],
    "signo": "1",
    "prob_signo": 0.6696,
@@ -2224,12 +2848,12 @@
    "hora": "",
    "partido": "Tamworth - Hartlepool",
    "p": [
-    0.3341,
-    0.2703,
-    0.3956
+    0.334,
+    0.2702,
+    0.3958
    ],
    "signo": "2",
-   "prob_signo": 0.3956,
+   "prob_signo": 0.3958,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -2246,12 +2870,12 @@
    "hora": "",
    "partido": "Halifax - Solihull",
    "p": [
-    0.5733,
-    0.2328,
-    0.1938
+    0.5734,
+    0.2327,
+    0.1939
    ],
    "signo": "1",
-   "prob_signo": 0.5733,
+   "prob_signo": 0.5734,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -2269,11 +2893,11 @@
    "partido": "Wealdstone - Barrow",
    "p": [
     0.2893,
-    0.2757,
-    0.4349
+    0.2756,
+    0.4351
    ],
    "signo": "2",
-   "prob_signo": 0.4349,
+   "prob_signo": 0.4351,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -2290,15 +2914,257 @@
    "hora": "",
    "partido": "Carlisle - Aldershot",
    "p": [
-    0.7887,
-    0.1348,
-    0.0765
+    0.789,
+    0.1346,
+    0.0764
    ],
    "signo": "1",
-   "prob_signo": 0.7887,
+   "prob_signo": 0.789,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Aldershot - Woking",
+   "p": [
+    0.2277,
+    0.2469,
+    0.5254
+   ],
+   "signo": "2",
+   "prob_signo": 0.5254,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Eastleigh - Worthing",
+   "p": [
+    0.3051,
+    0.2537,
+    0.4412
+   ],
+   "signo": "2",
+   "prob_signo": 0.4412,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "1-0",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Boreham Wood - Wealdstone",
+   "p": [
+    0.7495,
+    0.1484,
+    0.1021
+   ],
+   "signo": "1",
+   "prob_signo": 0.7495,
+   "goles": null,
+   "resultado": "X",
+   "marcador": "2-2",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Gateshead - Carlisle",
+   "p": [
+    0.0924,
+    0.1543,
+    0.7533
+   ],
+   "signo": "2",
+   "prob_signo": 0.7533,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "2-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Harrogate - Halifax",
+   "p": [
+    0.4659,
+    0.2529,
+    0.2812
+   ],
+   "signo": "1",
+   "prob_signo": 0.4659,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "1-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Hartlepool - Boston Utd",
+   "p": [
+    0.5044,
+    0.2546,
+    0.2409
+   ],
+   "signo": "1",
+   "prob_signo": 0.5044,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Kidderminster - Forest Green",
+   "p": [
+    0.277,
+    0.2649,
+    0.4581
+   ],
+   "signo": "2",
+   "prob_signo": 0.4581,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-4",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Scunthorpe - Altrincham",
+   "p": [
+    0.3622,
+    0.2626,
+    0.3752
+   ],
+   "signo": "2",
+   "prob_signo": 0.3752,
+   "goles": null,
+   "resultado": "2",
+   "marcador": "0-3",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Solihull - Tamworth",
+   "p": [
+    0.5257,
+    0.246,
+    0.2283
+   ],
+   "signo": "1",
+   "prob_signo": 0.5257,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Southend - Hornchurch",
+   "p": [
+    0.7206,
+    0.1741,
+    0.1053
+   ],
+   "signo": "1",
+   "prob_signo": 0.7206,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "2-1",
+   "valor": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "liga": "Conference",
+   "div": "EC",
+   "fecha": "2026-12-26",
+   "hora": "",
+   "partido": "Yeovil - Sutton",
+   "p": [
+    0.4652,
+    0.2765,
+    0.2583
+   ],
+   "signo": "1",
+   "prob_signo": 0.4652,
+   "goles": null,
+   "resultado": "1",
+   "marcador": "3-0",
    "valor": [
     null,
     null,
@@ -2312,12 +3178,12 @@
    "hora": "",
    "partido": "Dundee United - Kilmarnock",
    "p": [
-    0.5032,
-    0.2318,
-    0.2649
+    0.5033,
+    0.2317,
+    0.265
    ],
    "signo": "1",
-   "prob_signo": 0.5032,
+   "prob_signo": 0.5033,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -2334,12 +3200,12 @@
    "hora": "",
    "partido": "Hibernian - St Johnstone",
    "p": [
-    0.5561,
-    0.2488,
+    0.5563,
+    0.2487,
     0.1951
    ],
    "signo": "1",
-   "prob_signo": 0.5561,
+   "prob_signo": 0.5563,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -2356,12 +3222,12 @@
    "hora": "",
    "partido": "Motherwell - Dundee",
    "p": [
-    0.5348,
-    0.2521,
-    0.213
+    0.5349,
+    0.252,
+    0.2131
    ],
    "signo": "1",
-   "prob_signo": 0.5348,
+   "prob_signo": 0.5349,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -2378,12 +3244,12 @@
    "hora": "",
    "partido": "St Mirren - Falkirk",
    "p": [
-    0.4435,
-    0.2724,
-    0.2841
+    0.4438,
+    0.2722,
+    0.284
    ],
    "signo": "1",
-   "prob_signo": 0.4435,
+   "prob_signo": 0.4438,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -2400,12 +3266,12 @@
    "hora": "",
    "partido": "Aberdeen - Celtic",
    "p": [
-    0.1308,
-    0.1832,
-    0.686
+    0.1307,
+    0.1829,
+    0.6863
    ],
    "signo": "2",
-   "prob_signo": 0.686,
+   "prob_signo": 0.6863,
    "goles": null,
    "resultado": "2",
    "marcador": "0-3",
@@ -2422,12 +3288,12 @@
    "hora": "",
    "partido": "Rangers - Hearts",
    "p": [
-    0.6374,
-    0.2072,
-    0.1554
+    0.6377,
+    0.207,
+    0.1553
    ],
    "signo": "1",
-   "prob_signo": 0.6374,
+   "prob_signo": 0.6377,
    "goles": null,
    "resultado": "1",
    "marcador": "4-1",
@@ -2445,8 +3311,8 @@
    "partido": "Livingston - Dunfermline",
    "p": [
     0.3816,
-    0.2909,
-    0.3275
+    0.2907,
+    0.3277
    ],
    "signo": "1",
    "prob_signo": 0.3816,
@@ -2466,12 +3332,12 @@
    "hora": "",
    "partido": "Morton - Arbroath",
    "p": [
-    0.385,
-    0.2955,
-    0.3195
+    0.3849,
+    0.2954,
+    0.3197
    ],
    "signo": "1",
-   "prob_signo": 0.385,
+   "prob_signo": 0.3849,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -2488,12 +3354,12 @@
    "hora": "",
    "partido": "Partick - Ayr",
    "p": [
-    0.6667,
-    0.1981,
-    0.1351
+    0.6669,
+    0.1979,
+    0.1352
    ],
    "signo": "1",
-   "prob_signo": 0.6667,
+   "prob_signo": 0.6669,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -2510,12 +3376,12 @@
    "hora": "",
    "partido": "Stenhousemuir - Inverness C",
    "p": [
-    0.1363,
-    0.2364,
-    0.6273
+    0.136,
+    0.2362,
+    0.6278
    ],
    "signo": "2",
-   "prob_signo": 0.6273,
+   "prob_signo": 0.6278,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -2532,12 +3398,12 @@
    "hora": "",
    "partido": "Arbroath - Inverness C",
    "p": [
-    0.1903,
-    0.2473,
-    0.5624
+    0.1901,
+    0.2471,
+    0.5629
    ],
    "signo": "2",
-   "prob_signo": 0.5624,
+   "prob_signo": 0.5629,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -2554,12 +3420,12 @@
    "hora": "",
    "partido": "Ayr - Morton",
    "p": [
-    0.5921,
-    0.2408,
+    0.5923,
+    0.2406,
     0.1671
    ],
    "signo": "1",
-   "prob_signo": 0.5921,
+   "prob_signo": 0.5923,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -2577,11 +3443,11 @@
    "partido": "Airdrie Utd - Ross County",
    "p": [
     0.1775,
-    0.2218,
-    0.6007
+    0.2216,
+    0.6009
    ],
    "signo": "2",
-   "prob_signo": 0.6007,
+   "prob_signo": 0.6009,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -2599,11 +3465,11 @@
    "partido": "East Fife - Cove Rangers",
    "p": [
     0.3393,
-    0.2867,
-    0.374
+    0.2865,
+    0.3742
    ],
    "signo": "2",
-   "prob_signo": 0.374,
+   "prob_signo": 0.3742,
    "goles": null,
    "resultado": "2",
    "marcador": "0-4",
@@ -2620,12 +3486,12 @@
    "hora": "",
    "partido": "Hamilton - Alloa",
    "p": [
-    0.654,
-    0.2066,
-    0.1394
+    0.6541,
+    0.2064,
+    0.1395
    ],
    "signo": "1",
-   "prob_signo": 0.654,
+   "prob_signo": 0.6541,
    "goles": null,
    "resultado": "1",
    "marcador": "3-0",
@@ -2642,12 +3508,12 @@
    "hora": "",
    "partido": "Montrose - East Kilbride",
    "p": [
-    0.1571,
-    0.2059,
-    0.6371
+    0.1569,
+    0.2056,
+    0.6375
    ],
    "signo": "2",
-   "prob_signo": 0.6371,
+   "prob_signo": 0.6375,
    "goles": null,
    "resultado": "2",
    "marcador": "0-6",
@@ -2664,12 +3530,12 @@
    "hora": "",
    "partido": "Queen of Sth - Peterhead",
    "p": [
-    0.3398,
-    0.2866,
-    0.3736
+    0.3396,
+    0.2865,
+    0.3739
    ],
    "signo": "2",
-   "prob_signo": 0.3736,
+   "prob_signo": 0.3739,
    "goles": null,
    "resultado": "2",
    "marcador": "1-4",
@@ -2686,12 +3552,12 @@
    "hora": "",
    "partido": "Alloa - East Fife",
    "p": [
-    0.5144,
-    0.2548,
-    0.2308
+    0.5145,
+    0.2546,
+    0.2309
    ],
    "signo": "1",
-   "prob_signo": 0.5144,
+   "prob_signo": 0.5145,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -2731,11 +3597,11 @@
    "partido": "Edinburgh City - Stranraer",
    "p": [
     0.2132,
-    0.254,
-    0.5328
+    0.2538,
+    0.533
    ],
    "signo": "2",
-   "prob_signo": 0.5328,
+   "prob_signo": 0.533,
    "goles": null,
    "resultado": "2",
    "marcador": "0-3",
@@ -2752,12 +3618,12 @@
    "hora": "",
    "partido": "Elgin - Spartans",
    "p": [
-    0.3748,
-    0.2818,
-    0.3434
+    0.3747,
+    0.2817,
+    0.3436
    ],
    "signo": "1",
-   "prob_signo": 0.3748,
+   "prob_signo": 0.3747,
    "goles": null,
    "resultado": "X",
    "marcador": "3-3",
@@ -2774,12 +3640,12 @@
    "hora": "",
    "partido": "Forfar - Dumbarton",
    "p": [
-    0.3802,
-    0.2589,
-    0.3609
+    0.3801,
+    0.2587,
+    0.3612
    ],
    "signo": "1",
-   "prob_signo": 0.3802,
+   "prob_signo": 0.3801,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -2796,12 +3662,12 @@
    "hora": "",
    "partido": "Kelty Hearts - Clyde",
    "p": [
-    0.3456,
-    0.2644,
-    0.3899
+    0.3457,
+    0.2643,
+    0.39
    ],
    "signo": "2",
-   "prob_signo": 0.3899,
+   "prob_signo": 0.39,
    "goles": null,
    "resultado": "2",
    "marcador": "0-5",
@@ -2819,8 +3685,8 @@
    "partido": "Stirling - Annan Athletic",
    "p": [
     0.3988,
-    0.2702,
-    0.331
+    0.2701,
+    0.3311
    ],
    "signo": "1",
    "prob_signo": 0.3988,
@@ -2840,12 +3706,12 @@
    "hora": "",
    "partido": "Elgin - Forfar",
    "p": [
-    0.6348,
-    0.2121,
+    0.6351,
+    0.2119,
     0.153
    ],
    "signo": "1",
-   "prob_signo": 0.6348,
+   "prob_signo": 0.6351,
    "goles": null,
    "resultado": "2",
    "marcador": "0-4",
@@ -2862,12 +3728,12 @@
    "hora": "",
    "partido": "Stranraer - Annan Athletic",
    "p": [
-    0.6737,
-    0.1979,
-    0.1284
+    0.6738,
+    0.1977,
+    0.1285
    ],
    "signo": "1",
-   "prob_signo": 0.6737,
+   "prob_signo": 0.6738,
    "goles": null,
    "resultado": "2",
    "marcador": "2-4",
@@ -2884,12 +3750,12 @@
    "hora": "",
    "partido": "Augsburg - Paderborn",
    "p": [
-    0.6141,
-    0.2042,
+    0.6143,
+    0.204,
     0.1817
    ],
    "signo": "1",
-   "prob_signo": 0.6141,
+   "prob_signo": 0.6143,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -2908,7 +3774,7 @@
    "p": [
     0.5487,
     0.2359,
-    0.2153
+    0.2155
    ],
    "signo": "1",
    "prob_signo": 0.5487,
@@ -2928,12 +3794,12 @@
    "hora": "",
    "partido": "Leverkusen - Ein Frankfurt",
    "p": [
-    0.6827,
-    0.166,
+    0.6828,
+    0.1658,
     0.1513
    ],
    "signo": "1",
-   "prob_signo": 0.6827,
+   "prob_signo": 0.6828,
    "goles": null,
    "resultado": "1",
    "marcador": "4-1",
@@ -2950,12 +3816,12 @@
    "hora": "",
    "partido": "Mainz - FC Koln",
    "p": [
-    0.4906,
-    0.2526,
+    0.4907,
+    0.2524,
     0.2568
    ],
    "signo": "1",
-   "prob_signo": 0.4906,
+   "prob_signo": 0.4907,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -2972,12 +3838,12 @@
    "hora": "",
    "partido": "RB Leipzig - Dortmund",
    "p": [
-    0.4963,
-    0.2238,
+    0.4965,
+    0.2236,
     0.2799
    ],
    "signo": "1",
-   "prob_signo": 0.4963,
+   "prob_signo": 0.4965,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -2994,12 +3860,12 @@
    "hora": "",
    "partido": "Freiburg - Stuttgart",
    "p": [
-    0.5072,
-    0.2482,
-    0.2446
+    0.5073,
+    0.248,
+    0.2447
    ],
    "signo": "1",
-   "prob_signo": 0.5072,
+   "prob_signo": 0.5073,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -3016,12 +3882,12 @@
    "hora": "",
    "partido": "Union Berlin - Hoffenheim",
    "p": [
-    0.218,
-    0.2155,
-    0.5665
+    0.2178,
+    0.2153,
+    0.5669
    ],
    "signo": "2",
-   "prob_signo": 0.5665,
+   "prob_signo": 0.5669,
    "goles": null,
    "resultado": "2",
    "marcador": "1-5",
@@ -3038,12 +3904,12 @@
    "hora": "",
    "partido": "Schalke 04 - M'gladbach",
    "p": [
-    0.4584,
-    0.2514,
-    0.2902
+    0.4585,
+    0.2512,
+    0.2903
    ],
    "signo": "1",
-   "prob_signo": 0.4584,
+   "prob_signo": 0.4585,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -3061,11 +3927,11 @@
    "partido": "Karlsruhe - Dresden",
    "p": [
     0.3509,
-    0.2669,
-    0.3821
+    0.2668,
+    0.3823
    ],
    "signo": "2",
-   "prob_signo": 0.3821,
+   "prob_signo": 0.3823,
    "goles": null,
    "resultado": "2",
    "marcador": "3-4",
@@ -3083,11 +3949,11 @@
    "partido": "St Pauli - Hertha",
    "p": [
     0.3279,
-    0.2651,
-    0.407
+    0.2649,
+    0.4072
    ],
    "signo": "2",
-   "prob_signo": 0.407,
+   "prob_signo": 0.4072,
    "goles": null,
    "resultado": "2",
    "marcador": "1-4",
@@ -3104,12 +3970,12 @@
    "hora": "",
    "partido": "Wolfsburg - Bielefeld",
    "p": [
-    0.5206,
-    0.2565,
-    0.223
+    0.5205,
+    0.2564,
+    0.2231
    ],
    "signo": "1",
-   "prob_signo": 0.5206,
+   "prob_signo": 0.5205,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -3127,8 +3993,8 @@
    "partido": "Bochum - Magdeburg",
    "p": [
     0.3989,
-    0.2657,
-    0.3354
+    0.2655,
+    0.3355
    ],
    "signo": "1",
    "prob_signo": 0.3989,
@@ -3148,12 +4014,12 @@
    "hora": "",
    "partido": "Darmstadt - Greuther Furth",
    "p": [
-    0.4072,
-    0.2783,
-    0.3145
+    0.4071,
+    0.2782,
+    0.3147
    ],
    "signo": "1",
-   "prob_signo": 0.4072,
+   "prob_signo": 0.4071,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -3170,12 +4036,12 @@
    "hora": "",
    "partido": "Hannover - Kaiserslautern",
    "p": [
-    0.436,
-    0.2578,
-    0.3061
+    0.4361,
+    0.2576,
+    0.3063
    ],
    "signo": "1",
-   "prob_signo": 0.436,
+   "prob_signo": 0.4361,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -3192,12 +4058,12 @@
    "hora": "",
    "partido": "Heidenheim - Braunschweig",
    "p": [
-    0.5414,
-    0.2359,
+    0.5415,
+    0.2358,
     0.2227
    ],
    "signo": "1",
-   "prob_signo": 0.5414,
+   "prob_signo": 0.5415,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -3214,12 +4080,12 @@
    "hora": "",
    "partido": "Sassuolo - Parma",
    "p": [
-    0.5181,
-    0.2642,
+    0.5182,
+    0.264,
     0.2177
    ],
    "signo": "1",
-   "prob_signo": 0.5181,
+   "prob_signo": 0.5182,
    "goles": null,
    "resultado": "1",
    "marcador": "4-1",
@@ -3237,8 +4103,8 @@
    "partido": "Milan - Como",
    "p": [
     0.3696,
-    0.2765,
-    0.3539
+    0.2763,
+    0.3541
    ],
    "signo": "1",
    "prob_signo": 0.3696,
@@ -3258,12 +4124,12 @@
    "hora": "",
    "partido": "Roma - Juventus",
    "p": [
-    0.4998,
-    0.2729,
-    0.2272
+    0.4999,
+    0.2728,
+    0.2273
    ],
    "signo": "1",
-   "prob_signo": 0.4998,
+   "prob_signo": 0.4999,
    "goles": null,
    "resultado": "2",
    "marcador": "0-3",
@@ -3280,12 +4146,12 @@
    "hora": "",
    "partido": "Fiorentina - Bologna",
    "p": [
-    0.4334,
-    0.2952,
+    0.4336,
+    0.295,
     0.2714
    ],
    "signo": "1",
-   "prob_signo": 0.4334,
+   "prob_signo": 0.4336,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -3302,12 +4168,12 @@
    "hora": "",
    "partido": "Torino - Cagliari",
    "p": [
-    0.4844,
-    0.3013,
-    0.2142
+    0.4845,
+    0.3012,
+    0.2143
    ],
    "signo": "1",
-   "prob_signo": 0.4844,
+   "prob_signo": 0.4845,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -3324,12 +4190,12 @@
    "hora": "",
    "partido": "Venezia - Monza",
    "p": [
-    0.4334,
-    0.2876,
-    0.279
+    0.4337,
+    0.2874,
+    0.2789
    ],
    "signo": "1",
-   "prob_signo": 0.4334,
+   "prob_signo": 0.4337,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -3347,8 +4213,8 @@
    "partido": "Genoa - Udinese",
    "p": [
     0.411,
-    0.3241,
-    0.265
+    0.3239,
+    0.2651
    ],
    "signo": "1",
    "prob_signo": 0.411,
@@ -3369,8 +4235,8 @@
    "partido": "Atalanta - Napoli",
    "p": [
     0.379,
-    0.2475,
-    0.3734
+    0.2473,
+    0.3736
    ],
    "signo": "1",
    "prob_signo": 0.379,
@@ -3390,12 +4256,12 @@
    "hora": "",
    "partido": "Benevento - Pisa",
    "p": [
-    0.408,
-    0.2909,
-    0.3011
+    0.4079,
+    0.2907,
+    0.3013
    ],
    "signo": "1",
-   "prob_signo": 0.408,
+   "prob_signo": 0.4079,
    "goles": null,
    "resultado": "1",
    "marcador": "4-1",
@@ -3412,12 +4278,12 @@
    "hora": "",
    "partido": "Carrarese - Avellino",
    "p": [
-    0.4191,
-    0.302,
-    0.2789
+    0.4192,
+    0.3018,
+    0.279
    ],
    "signo": "1",
-   "prob_signo": 0.4191,
+   "prob_signo": 0.4192,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -3434,12 +4300,12 @@
    "hora": "",
    "partido": "Juve Stabia - Mantova",
    "p": [
-    0.2978,
-    0.2756,
-    0.4266
+    0.2977,
+    0.2754,
+    0.4269
    ],
    "signo": "2",
-   "prob_signo": 0.4266,
+   "prob_signo": 0.4269,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -3456,12 +4322,12 @@
    "hora": "",
    "partido": "Padova - Cesena",
    "p": [
-    0.2962,
-    0.2875,
-    0.4163
+    0.2961,
+    0.2873,
+    0.4166
    ],
    "signo": "2",
-   "prob_signo": 0.4163,
+   "prob_signo": 0.4166,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -3479,8 +4345,8 @@
    "partido": "Vicenza - Sudtirol",
    "p": [
     0.3657,
-    0.3073,
-    0.327
+    0.3072,
+    0.3271
    ],
    "signo": "1",
    "prob_signo": 0.3657,
@@ -3500,12 +4366,12 @@
    "hora": "",
    "partido": "Empoli - Sampdoria",
    "p": [
-    0.2494,
-    0.307,
-    0.4436
+    0.2492,
+    0.3069,
+    0.444
    ],
    "signo": "2",
-   "prob_signo": 0.4436,
+   "prob_signo": 0.444,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -3522,12 +4388,12 @@
    "hora": "",
    "partido": "Ascoli - Modena",
    "p": [
-    0.2883,
-    0.2832,
-    0.4284
+    0.2882,
+    0.283,
+    0.4287
    ],
    "signo": "2",
-   "prob_signo": 0.4284,
+   "prob_signo": 0.4287,
    "goles": null,
    "resultado": "2",
    "marcador": "0-2",
@@ -3544,12 +4410,12 @@
    "hora": "",
    "partido": "Catanzaro - Arezzo",
    "p": [
-    0.5379,
+    0.5378,
     0.2692,
-    0.1929
+    0.193
    ],
    "signo": "1",
-   "prob_signo": 0.5379,
+   "prob_signo": 0.5378,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -3566,12 +4432,12 @@
    "hora": "",
    "partido": "Palermo - Virtus Entella",
    "p": [
-    0.6688,
-    0.2061,
+    0.6689,
+    0.206,
     0.1251
    ],
    "signo": "1",
-   "prob_signo": 0.6688,
+   "prob_signo": 0.6689,
    "goles": null,
    "resultado": "1",
    "marcador": "5-0",
@@ -3588,12 +4454,12 @@
    "hora": "",
    "partido": "Sevilla - Santander",
    "p": [
-    0.6504,
-    0.1985,
+    0.6506,
+    0.1984,
     0.1511
    ],
    "signo": "1",
-   "prob_signo": 0.6504,
+   "prob_signo": 0.6506,
    "goles": null,
    "resultado": "1",
    "marcador": "4-0",
@@ -3611,8 +4477,8 @@
    "partido": "Valencia - Espanol",
    "p": [
     0.443,
-    0.2941,
-    0.2629
+    0.2939,
+    0.263
    ],
    "signo": "1",
    "prob_signo": 0.443,
@@ -3632,12 +4498,12 @@
    "hora": "",
    "partido": "Osasuna - Villarreal",
    "p": [
-    0.2923,
-    0.2734,
-    0.4343
+    0.2924,
+    0.2732,
+    0.4344
    ],
    "signo": "2",
-   "prob_signo": 0.4343,
+   "prob_signo": 0.4344,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -3654,12 +4520,12 @@
    "hora": "",
    "partido": "Barcelona - Sociedad",
    "p": [
-    0.8806,
+    0.8807,
     0.0749,
     0.0445
    ],
    "signo": "1",
-   "prob_signo": 0.8806,
+   "prob_signo": 0.8807,
    "goles": null,
    "resultado": "1",
    "marcador": "3-0",
@@ -3677,7 +4543,7 @@
    "partido": "Vallecano - Malaga",
    "p": [
     0.6257,
-    0.218,
+    0.2178,
     0.1564
    ],
    "signo": "1",
@@ -3698,12 +4564,12 @@
    "hora": "",
    "partido": "Celta - Ath Madrid",
    "p": [
-    0.2063,
-    0.2695,
-    0.5242
+    0.2061,
+    0.2693,
+    0.5246
    ],
    "signo": "2",
-   "prob_signo": 0.5242,
+   "prob_signo": 0.5246,
    "goles": null,
    "resultado": "2",
    "marcador": "0-2",
@@ -3720,12 +4586,12 @@
    "hora": "",
    "partido": "Alaves - Elche",
    "p": [
-    0.5521,
-    0.2604,
+    0.5523,
+    0.2602,
     0.1875
    ],
    "signo": "1",
-   "prob_signo": 0.5521,
+   "prob_signo": 0.5523,
    "goles": null,
    "resultado": "1",
    "marcador": "2-0",
@@ -3742,12 +4608,12 @@
    "hora": "",
    "partido": "Getafe - Levante",
    "p": [
-    0.3989,
-    0.3107,
-    0.2904
+    0.3991,
+    0.3105,
+    0.2905
    ],
    "signo": "1",
-   "prob_signo": 0.3989,
+   "prob_signo": 0.3991,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -3764,12 +4630,12 @@
    "hora": "",
    "partido": "La Coruna - Real Madrid",
    "p": [
-    0.0606,
-    0.115,
-    0.8244
+    0.0605,
+    0.1148,
+    0.8248
    ],
    "signo": "2",
-   "prob_signo": 0.8244,
+   "prob_signo": 0.8248,
    "goles": null,
    "resultado": "2",
    "marcador": "0-3",
@@ -3786,12 +4652,12 @@
    "hora": "",
    "partido": "Ath Bilbao - Betis",
    "p": [
-    0.5136,
-    0.2534,
+    0.5137,
+    0.2532,
     0.233
    ],
    "signo": "1",
-   "prob_signo": 0.5136,
+   "prob_signo": 0.5137,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -3808,12 +4674,12 @@
    "hora": "",
    "partido": "Sabadell - Las Palmas",
    "p": [
-    0.5097,
-    0.2776,
+    0.51,
+    0.2774,
     0.2126
    ],
    "signo": "1",
-   "prob_signo": 0.5097,
+   "prob_signo": 0.51,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -3831,11 +4697,11 @@
    "partido": "Ceuta - Eibar",
    "p": [
     0.2586,
-    0.2764,
-    0.4651
+    0.2762,
+    0.4652
    ],
    "signo": "2",
-   "prob_signo": 0.4651,
+   "prob_signo": 0.4652,
    "goles": null,
    "resultado": "2",
    "marcador": "0-2",
@@ -3853,11 +4719,11 @@
    "partido": "Burgos - Girona",
    "p": [
     0.3222,
-    0.3008,
-    0.377
+    0.3006,
+    0.3772
    ],
    "signo": "2",
-   "prob_signo": 0.377,
+   "prob_signo": 0.3772,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -3874,12 +4740,12 @@
    "hora": "",
    "partido": "Sociedad B - Cordoba",
    "p": [
-    0.312,
-    0.2529,
-    0.4351
+    0.3119,
+    0.2527,
+    0.4354
    ],
    "signo": "2",
-   "prob_signo": 0.4351,
+   "prob_signo": 0.4354,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -3897,8 +4763,8 @@
    "partido": "Almeria - Valladolid",
    "p": [
     0.5222,
-    0.2556,
-    0.2222
+    0.2555,
+    0.2223
    ],
    "signo": "1",
    "prob_signo": 0.5222,
@@ -3918,12 +4784,12 @@
    "hora": "",
    "partido": "Albacete - Mallorca",
    "p": [
-    0.3813,
-    0.2949,
+    0.3815,
+    0.2947,
     0.3238
    ],
    "signo": "1",
-   "prob_signo": 0.3813,
+   "prob_signo": 0.3815,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -3941,8 +4807,8 @@
    "partido": "Tenerife - Oviedo",
    "p": [
     0.4172,
-    0.3158,
-    0.267
+    0.3157,
+    0.2671
    ],
    "signo": "1",
    "prob_signo": 0.4172,
@@ -3962,12 +4828,12 @@
    "hora": "",
    "partido": "Andorra - Cadiz",
    "p": [
-    0.6018,
-    0.2402,
-    0.158
+    0.602,
+    0.2401,
+    0.1579
    ],
    "signo": "1",
-   "prob_signo": 0.6018,
+   "prob_signo": 0.602,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -3985,8 +4851,8 @@
    "partido": "Sp Gijon - Leganes",
    "p": [
     0.4823,
-    0.29,
-    0.2277
+    0.2899,
+    0.2278
    ],
    "signo": "1",
    "prob_signo": 0.4823,
@@ -4006,12 +4872,12 @@
    "hora": "",
    "partido": "Castellon - Granada",
    "p": [
-    0.7059,
-    0.1847,
+    0.7061,
+    0.1845,
     0.1094
    ],
    "signo": "1",
-   "prob_signo": 0.7059,
+   "prob_signo": 0.7061,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -4028,12 +4894,12 @@
    "hora": "",
    "partido": "Celta B - Eldense",
    "p": [
-    0.3439,
-    0.2945,
-    0.3616
+    0.3438,
+    0.2943,
+    0.3619
    ],
    "signo": "2",
-   "prob_signo": 0.3616,
+   "prob_signo": 0.3619,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -4050,12 +4916,12 @@
    "hora": "",
    "partido": "Excelsior - AZ Alkmaar",
    "p": [
-    0.2087,
-    0.2351,
-    0.5562
+    0.2086,
+    0.2348,
+    0.5566
    ],
    "signo": "2",
-   "prob_signo": 0.5562,
+   "prob_signo": 0.5566,
    "goles": null,
    "resultado": "2",
    "marcador": "1-3",
@@ -4072,12 +4938,12 @@
    "hora": "",
    "partido": "For Sittard - Sparta Rotterdam",
    "p": [
-    0.3482,
-    0.2712,
-    0.3806
+    0.348,
+    0.271,
+    0.381
    ],
    "signo": "2",
-   "prob_signo": 0.3806,
+   "prob_signo": 0.381,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -4095,11 +4961,11 @@
    "partido": "Utrecht - Heerenveen",
    "p": [
     0.3103,
-    0.252,
-    0.4377
+    0.2518,
+    0.4378
    ],
    "signo": "2",
-   "prob_signo": 0.4377,
+   "prob_signo": 0.4378,
    "goles": null,
    "resultado": "X",
    "marcador": "0-0",
@@ -4116,12 +4982,12 @@
    "hora": "",
    "partido": "Nijmegen - Den Haag",
    "p": [
-    0.6836,
-    0.1807,
+    0.6838,
+    0.1805,
     0.1357
    ],
    "signo": "1",
-   "prob_signo": 0.6836,
+   "prob_signo": 0.6838,
    "goles": null,
    "resultado": "1",
    "marcador": "3-0",
@@ -4138,12 +5004,12 @@
    "hora": "",
    "partido": "Cambuur - Groningen",
    "p": [
-    0.358,
-    0.2535,
-    0.3885
+    0.3579,
+    0.2534,
+    0.3887
    ],
    "signo": "2",
-   "prob_signo": 0.3885,
+   "prob_signo": 0.3887,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -4160,12 +5026,12 @@
    "hora": "",
    "partido": "Feyenoord - Twente",
    "p": [
-    0.4541,
-    0.2433,
+    0.4543,
+    0.2431,
     0.3026
    ],
    "signo": "1",
-   "prob_signo": 0.4541,
+   "prob_signo": 0.4543,
    "goles": null,
    "resultado": "2",
    "marcador": "1-4",
@@ -4182,12 +5048,12 @@
    "hora": "",
    "partido": "Go Ahead Eagles - Ajax",
    "p": [
-    0.1782,
-    0.202,
-    0.6199
+    0.1781,
+    0.2018,
+    0.6201
    ],
    "signo": "2",
-   "prob_signo": 0.6199,
+   "prob_signo": 0.6201,
    "goles": null,
    "resultado": "X",
    "marcador": "0-0",
@@ -4204,12 +5070,12 @@
    "hora": "",
    "partido": "PSV Eindhoven - Zwolle",
    "p": [
-    0.8762,
-    0.0801,
+    0.8763,
+    0.08,
     0.0436
    ],
    "signo": "1",
-   "prob_signo": 0.8762,
+   "prob_signo": 0.8763,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -4227,8 +5093,8 @@
    "partido": "Beveren - Mechelen",
    "p": [
     0.4958,
-    0.2561,
-    0.2481
+    0.256,
+    0.2482
    ],
    "signo": "1",
    "prob_signo": 0.4958,
@@ -4249,8 +5115,8 @@
    "partido": "Cercle Brugge - Waregem",
    "p": [
     0.4035,
-    0.2779,
-    0.3185
+    0.2778,
+    0.3187
    ],
    "signo": "1",
    "prob_signo": 0.4035,
@@ -4271,8 +5137,8 @@
    "partido": "Charleroi - Genk",
    "p": [
     0.4038,
-    0.2689,
-    0.3273
+    0.2687,
+    0.3275
    ],
    "signo": "1",
    "prob_signo": 0.4038,
@@ -4292,12 +5158,12 @@
    "hora": "",
    "partido": "Lommel SK - RAAL La Louviere",
    "p": [
-    0.3835,
-    0.2816,
-    0.335
+    0.3833,
+    0.2814,
+    0.3353
    ],
    "signo": "1",
-   "prob_signo": 0.3835,
+   "prob_signo": 0.3833,
    "goles": null,
    "resultado": "X",
    "marcador": "3-3",
@@ -4314,12 +5180,12 @@
    "hora": "",
    "partido": "Standard - Anderlecht",
    "p": [
-    0.2647,
-    0.2641,
-    0.4711
+    0.2645,
+    0.2639,
+    0.4716
    ],
    "signo": "2",
-   "prob_signo": 0.4711,
+   "prob_signo": 0.4716,
    "goles": null,
    "resultado": "2",
    "marcador": "0-2",
@@ -4337,8 +5203,8 @@
    "partido": "St Truiden - Kortrijk",
    "p": [
     0.6962,
-    0.1769,
-    0.127
+    0.1767,
+    0.1271
    ],
    "signo": "1",
    "prob_signo": 0.6962,
@@ -4358,12 +5224,12 @@
    "hora": "",
    "partido": "St. Gilloise - Club Brugge",
    "p": [
-    0.4238,
-    0.2541,
-    0.3221
+    0.4237,
+    0.2539,
+    0.3224
    ],
    "signo": "1",
-   "prob_signo": 0.4238,
+   "prob_signo": 0.4237,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -4380,12 +5246,12 @@
    "hora": "",
    "partido": "Westerlo - Gent",
    "p": [
-    0.3038,
-    0.2726,
-    0.4236
+    0.3037,
+    0.2724,
+    0.4239
    ],
    "signo": "2",
-   "prob_signo": 0.4236,
+   "prob_signo": 0.4239,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -4403,8 +5269,8 @@
    "partido": "Alverca - Gil Vicente",
    "p": [
     0.3558,
-    0.3108,
-    0.3334
+    0.3106,
+    0.3336
    ],
    "signo": "1",
    "prob_signo": 0.3558,
@@ -4425,8 +5291,8 @@
    "partido": "Arouca - Casa Pia",
    "p": [
     0.5128,
-    0.2833,
-    0.2039
+    0.2832,
+    0.204
    ],
    "signo": "1",
    "prob_signo": 0.5128,
@@ -4446,12 +5312,12 @@
    "hora": "",
    "partido": "Nacional - Moreirense",
    "p": [
-    0.3534,
-    0.3197,
-    0.3269
+    0.3533,
+    0.3196,
+    0.3271
    ],
    "signo": "1",
-   "prob_signo": 0.3534,
+   "prob_signo": 0.3533,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -4468,12 +5334,12 @@
    "hora": "",
    "partido": "Estrela - Maritimo",
    "p": [
-    0.4677,
-    0.2859,
-    0.2464
+    0.4676,
+    0.2858,
+    0.2465
    ],
    "signo": "1",
-   "prob_signo": 0.4677,
+   "prob_signo": 0.4676,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -4490,12 +5356,12 @@
    "hora": "",
    "partido": "Santa Clara - Guimaraes",
    "p": [
-    0.3889,
-    0.2971,
-    0.3141
+    0.3888,
+    0.2969,
+    0.3143
    ],
    "signo": "1",
-   "prob_signo": 0.3889,
+   "prob_signo": 0.3888,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -4512,12 +5378,12 @@
    "hora": "",
    "partido": "Rio Ave - Benfica",
    "p": [
-    0.0361,
-    0.0813,
-    0.8827
+    0.036,
+    0.0811,
+    0.8829
    ],
    "signo": "2",
-   "prob_signo": 0.8827,
+   "prob_signo": 0.8829,
    "goles": null,
    "resultado": "2",
    "marcador": "2-5",
@@ -4534,12 +5400,12 @@
    "hora": "",
    "partido": "Famalicao - Porto",
    "p": [
-    0.1077,
-    0.1963,
-    0.696
+    0.1076,
+    0.196,
+    0.6964
    ],
    "signo": "2",
-   "prob_signo": 0.696,
+   "prob_signo": 0.6964,
    "goles": null,
    "resultado": "2",
    "marcador": "3-4",
@@ -4556,12 +5422,12 @@
    "hora": "",
    "partido": "Sp Braga - Academico Viseu",
    "p": [
-    0.6971,
-    0.1917,
-    0.1112
+    0.6975,
+    0.1914,
+    0.1111
    ],
    "signo": "1",
-   "prob_signo": 0.6971,
+   "prob_signo": 0.6975,
    "goles": null,
    "resultado": "1",
    "marcador": "3-2",
@@ -4578,12 +5444,12 @@
    "hora": "",
    "partido": "Sp Lisbon - Estoril",
    "p": [
-    0.8425,
-    0.1061,
+    0.8427,
+    0.1059,
     0.0514
    ],
    "signo": "1",
-   "prob_signo": 0.8425,
+   "prob_signo": 0.8427,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -4600,12 +5466,12 @@
    "hora": "",
    "partido": "Konyaspor - Eyupspor",
    "p": [
-    0.7571,
-    0.1681,
-    0.0748
+    0.7574,
+    0.1678,
+    0.0747
    ],
    "signo": "1",
-   "prob_signo": 0.7571,
+   "prob_signo": 0.7574,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -4623,8 +5489,8 @@
    "partido": "Buyuksehyr - Erzurumspor",
    "p": [
     0.6162,
-    0.2225,
-    0.1613
+    0.2224,
+    0.1614
    ],
    "signo": "1",
    "prob_signo": 0.6162,
@@ -4644,12 +5510,12 @@
    "hora": "",
    "partido": "Galatasaray - Alanyaspor",
    "p": [
-    0.8293,
-    0.1124,
-    0.0583
+    0.8295,
+    0.1122,
+    0.0582
    ],
    "signo": "1",
-   "prob_signo": 0.8293,
+   "prob_signo": 0.8295,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",
@@ -4666,12 +5532,12 @@
    "hora": "",
    "partido": "Genclerbirligi - Corum",
    "p": [
-    0.3337,
-    0.2923,
-    0.374
+    0.3336,
+    0.2921,
+    0.3743
    ],
    "signo": "2",
-   "prob_signo": 0.374,
+   "prob_signo": 0.3743,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -4689,8 +5555,8 @@
    "partido": "Samsunspor - Gaziantep",
    "p": [
     0.4713,
-    0.2671,
-    0.2615
+    0.267,
+    0.2617
    ],
    "signo": "1",
    "prob_signo": 0.4713,
@@ -4710,12 +5576,12 @@
    "hora": "",
    "partido": "Besiktas - Rizespor",
    "p": [
-    0.7245,
-    0.1639,
+    0.7247,
+    0.1637,
     0.1116
    ],
    "signo": "1",
-   "prob_signo": 0.7245,
+   "prob_signo": 0.7247,
    "goles": null,
    "resultado": "1",
    "marcador": "3-0",
@@ -4732,12 +5598,12 @@
    "hora": "",
    "partido": "Trabzonspor - Kocaelispor",
    "p": [
-    0.6827,
-    0.1891,
+    0.683,
+    0.1889,
     0.1281
    ],
    "signo": "1",
-   "prob_signo": 0.6827,
+   "prob_signo": 0.683,
    "goles": null,
    "resultado": "2",
    "marcador": "0-1",
@@ -4755,11 +5621,11 @@
    "partido": "Volos NFC - Levadeiakos",
    "p": [
     0.3055,
-    0.3057,
-    0.3888
+    0.3056,
+    0.389
    ],
    "signo": "2",
-   "prob_signo": 0.3888,
+   "prob_signo": 0.389,
    "goles": null,
    "resultado": "X",
    "marcador": "2-2",
@@ -4776,12 +5642,12 @@
    "hora": "",
    "partido": "Asteras Tripolis - PAOK",
    "p": [
-    0.1418,
-    0.2307,
-    0.6275
+    0.1417,
+    0.2305,
+    0.6279
    ],
    "signo": "2",
-   "prob_signo": 0.6275,
+   "prob_signo": 0.6279,
    "goles": null,
    "resultado": "2",
    "marcador": "1-2",
@@ -4798,12 +5664,12 @@
    "hora": "",
    "partido": "Kifisia - Atromitos",
    "p": [
-    0.4301,
-    0.2925,
-    0.2774
+    0.43,
+    0.2924,
+    0.2776
    ],
    "signo": "1",
-   "prob_signo": 0.4301,
+   "prob_signo": 0.43,
    "goles": null,
    "resultado": "1",
    "marcador": "2-1",
@@ -4820,12 +5686,12 @@
    "hora": "",
    "partido": "Olympiakos - Panetolikos",
    "p": [
-    0.8914,
-    0.0795,
-    0.0291
+    0.8916,
+    0.0794,
+    0.029
    ],
    "signo": "1",
-   "prob_signo": 0.8914,
+   "prob_signo": 0.8916,
    "goles": null,
    "resultado": "1",
    "marcador": "4-0",
@@ -4842,12 +5708,12 @@
    "hora": "",
    "partido": "Panathinaikos - Iraklis",
    "p": [
-    0.8454,
-    0.107,
+    0.8455,
+    0.1068,
     0.0476
    ],
    "signo": "1",
-   "prob_signo": 0.8454,
+   "prob_signo": 0.8455,
    "goles": null,
    "resultado": "1",
    "marcador": "3-1",
@@ -4864,12 +5730,12 @@
    "hora": "",
    "partido": "OFI Crete - Kalamata",
    "p": [
-    0.5494,
-    0.2594,
+    0.5495,
+    0.2593,
     0.1913
    ],
    "signo": "1",
-   "prob_signo": 0.5494,
+   "prob_signo": 0.5495,
    "goles": null,
    "resultado": "1",
    "marcador": "1-0",
@@ -4887,11 +5753,11 @@
    "partido": "Aris - AEK",
    "p": [
     0.2169,
-    0.2647,
-    0.5184
+    0.2645,
+    0.5187
    ],
    "signo": "2",
-   "prob_signo": 0.5184,
+   "prob_signo": 0.5187,
    "goles": null,
    "resultado": "X",
    "marcador": "0-0",
@@ -4908,12 +5774,12 @@
    "hora": "",
    "partido": "Olympiakos - AEK",
    "p": [
-    0.5264,
-    0.2619,
+    0.5266,
+    0.2617,
     0.2117
    ],
    "signo": "1",
-   "prob_signo": 0.5264,
+   "prob_signo": 0.5266,
    "goles": null,
    "resultado": "X",
    "marcador": "1-1",

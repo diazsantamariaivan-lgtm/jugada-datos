@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T02:55+01:00",
- "partidos": 11111,
+ "actualizado": "2026-12-27T17:05+01:00",
+ "partidos": 11122,
  "alfa": 1.12,
  "alfa_liga": {
   "E0": 0.88,
   "E1": 0.94,
   "E2": 1.16,
   "E3": 1.12,
-  "EC": 1.26,
+  "EC": 1.28,
   "SC0": 1.12,
   "D1": 1.14,
   "D2": 1.2,
@@ -23,8 +23,8 @@
   "T1": 1.2,
   "G1": 1.2
  },
- "log_loss_cuotas": 0.9987594104899216,
- "log_loss_corregido": 0.9977873286410688,
+ "log_loss_cuotas": 0.9986363675015667,
+ "log_loss_corregido": 0.9976520688409007,
  "tramos": [
   {
    "tramo": "0-10 %",
@@ -34,45 +34,45 @@
   },
   {
    "tramo": "10-20 %",
-   "casos": 3370,
+   "casos": 3376,
    "dicen": 0.1618,
    "pasa": 0.138
   },
   {
    "tramo": "20-30 %",
-   "casos": 14177,
+   "casos": 14190,
    "dicen": 0.2583,
-   "pasa": 0.2557
+   "pasa": 0.2555
   },
   {
    "tramo": "30-40 %",
-   "casos": 6444,
+   "casos": 6448,
    "dicen": 0.3445,
-   "pasa": 0.3406
+   "pasa": 0.3407
   },
   {
    "tramo": "40-50 %",
-   "casos": 4395,
+   "casos": 4401,
    "dicen": 0.4456,
-   "pasa": 0.4578
+   "pasa": 0.4581
   },
   {
    "tramo": "50-60 %",
-   "casos": 2569,
-   "dicen": 0.5444,
-   "pasa": 0.5551
+   "casos": 2570,
+   "dicen": 0.5443,
+   "pasa": 0.5553
   },
   {
    "tramo": "60-70 %",
-   "casos": 1185,
-   "dicen": 0.6433,
-   "pasa": 0.6852
+   "casos": 1186,
+   "dicen": 0.6434,
+   "pasa": 0.6855
   },
   {
    "tramo": "70-80 %",
-   "casos": 546,
-   "dicen": 0.7428,
-   "pasa": 0.7857
+   "casos": 548,
+   "dicen": 0.7427,
+   "pasa": 0.7847
   },
   {
    "tramo": "80-90 %",
@@ -88,26 +88,26 @@
   }
  ],
  "cerebro": {
-  "partidos_examen": 2762,
-  "partidos_aprende": 6442,
+  "partidos_examen": 2765,
+  "partidos_aprende": 6450,
   "examen": {
    "cuotas": {
-    "logloss": 0.9824757206913443,
-    "acierto": 0.5267921795800145
+    "logloss": 0.981872107022762,
+    "acierto": 0.5273056057866184
    },
    "modelo": {
-    "logloss": 1.0102668662972718,
-    "acierto": 0.5101375814627082
+    "logloss": 1.0099880104210042,
+    "acierto": 0.5106690777576853
    },
    "mezcla": {
-    "logloss": 0.9796297352861622,
-    "acierto": 0.5267921795800145
+    "logloss": 0.978955719158044,
+    "acierto": 0.5280289330922242
    }
   },
-  "mejora": 0.0028459854051821054,
+  "mejora": 0.0029163878647179287,
   "pesos": {
-   "cuotas": 1.275,
-   "modelo": -0.072
+   "cuotas": 1.277,
+   "modelo": -0.074
   },
   "usa_modelo": true
  }

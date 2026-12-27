@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T02:55+01:00",
+ "actualizado": "2026-12-27T17:05+01:00",
  "quiniela": {
   "jornada": "32",
   "temporada": "2026-2027",
@@ -127,8 +127,8 @@
     "con_datos": false,
     "liga": null,
     "goles": null,
-    "resultado": null,
-    "marcador": null,
+    "resultado": "2",
+    "marcador": "1 - 2",
     "signo": "1",
     "prob": 0.45
    },
@@ -138,9 +138,9 @@
     "visitante": "Chelsea",
     "fecha": "2026-12-27 15:00",
     "p": [
-     0.1715,
-     0.2132,
-     0.6153
+     0.1713,
+     0.213,
+     0.6157
     ],
     "con_datos": true,
     "liga": "Premier League",
@@ -151,7 +151,7 @@
     "resultado": null,
     "marcador": null,
     "signo": "2",
-    "prob": 0.6153
+    "prob": 0.6157
    },
    {
     "pos": 9,
@@ -159,8 +159,8 @@
     "visitante": "Nottingham Forest",
     "fecha": "2026-12-27 17:30",
     "p": [
-     0.485,
-     0.2577,
+     0.4851,
+     0.2575,
      0.2573
     ],
     "con_datos": true,
@@ -172,7 +172,7 @@
     "resultado": null,
     "marcador": null,
     "signo": "1",
-    "prob": 0.485
+    "prob": 0.4851
    },
    {
     "pos": 10,
@@ -270,9 +270,9 @@
     "visitante": "Arsenal",
     "fecha": "2026-12-27 20:00",
     "p": [
-     0.1087,
-     0.1811,
-     0.7102
+     0.1086,
+     0.1809,
+     0.7105
     ],
     "con_datos": true,
     "liga": "Premier League",
@@ -283,12 +283,12 @@
     "resultado": null,
     "marcador": null,
     "signo": "2",
-    "prob": 0.7102
+    "prob": 0.7105
    }
   ],
   "sin_datos": 12,
   "columna": "11111112111111",
-  "p14_columna": 2.0576846555524487e-05,
+  "p14_columna": 2.0594468751969423e-05,
   "boletos": {
    "2": {
     "apuestas": 2,
@@ -309,7 +309,7 @@
      "1",
      "1"
     ],
-    "p14": 3.3380217745628605e-05
+    "p14": 3.340880486430594e-05
    },
    "8": {
     "apuestas": 6,
@@ -330,7 +330,7 @@
      "1",
      "1"
     ],
-    "p14": 7.417826165695245e-05
+    "p14": 7.424178858734654e-05
    },
    "16": {
     "apuestas": 9,
@@ -351,7 +351,7 @@
      "1",
      "1"
     ],
-    "p14": 0.00010161405706431845
+    "p14": 0.00010170108025663911
    },
    "32": {
     "apuestas": 27,
@@ -372,7 +372,7 @@
      "1",
      "1"
     ],
-    "p14": 0.00022580901569848542
+    "p14": 0.00022600240057030912
    }
   },
   "pleno15": [
