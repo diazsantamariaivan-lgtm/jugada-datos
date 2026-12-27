@@ -9,9 +9,9 @@
    "estrategia": "azar",
    "nombre": "Al azar",
    "inicial": 1000.0,
-   "apostado": 3.0,
+   "apostado": 3.5,
    "ganado": 0.5,
-   "n": 6,
+   "n": 7,
    "aciertos": {
     "R": 1
    },
@@ -122,6 +122,24 @@
      "extra": [],
      "reint": 5,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "f35406e7a3",
+     "fecha": "2026-12-27",
+     "nums": [
+      11,
+      19,
+      25,
+      36,
+      37,
+      49
+     ],
+     "extra": [],
+     "reint": 6,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -135,9 +153,9 @@
    "estrategia": "fija",
    "nombre": "Siempre la misma",
    "inicial": 1000.0,
-   "apostado": 3.0,
+   "apostado": 3.5,
    "ganado": 0.5,
-   "n": 6,
+   "n": 7,
    "aciertos": {
     "R": 1
    },
@@ -248,6 +266,24 @@
      "extra": [],
      "reint": 2,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "4205b923f4",
+     "fecha": "2026-12-27",
+     "nums": [
+      2,
+      16,
+      17,
+      25,
+      28,
+      42
+     ],
+     "extra": [],
+     "reint": 2,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -272,9 +308,9 @@
    "estrategia": "fechas",
    "nombre": "Fechas (≤ 31)",
    "inicial": 1000.0,
-   "apostado": 3.0,
+   "apostado": 3.5,
    "ganado": 0.0,
-   "n": 6,
+   "n": 7,
    "aciertos": {},
    "apuestas": [
     {
@@ -381,6 +417,24 @@
      "extra": [],
      "reint": 8,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "0510f577d5",
+     "fecha": "2026-12-27",
+     "nums": [
+      10,
+      14,
+      21,
+      23,
+      26,
+      31
+     ],
+     "extra": [],
+     "reint": 3,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -394,9 +448,9 @@
    "estrategia": "antipop",
    "nombre": "Poco jugada",
    "inicial": 1000.0,
-   "apostado": 3.0,
+   "apostado": 3.5,
    "ganado": 0.0,
-   "n": 6,
+   "n": 7,
    "aciertos": {},
    "apuestas": [
     {
@@ -503,6 +557,24 @@
      "extra": [],
      "reint": 4,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "37e603f4fe",
+     "fecha": "2026-12-27",
+     "nums": [
+      7,
+      11,
+      25,
+      33,
+      34,
+      40
+     ],
+     "extra": [],
+     "reint": 6,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -516,9 +588,9 @@
    "estrategia": "calientes",
    "nombre": "Números calientes",
    "inicial": 1000.0,
-   "apostado": 3.0,
+   "apostado": 3.5,
    "ganado": 0.5,
-   "n": 6,
+   "n": 7,
    "aciertos": {
     "R": 1
    },
@@ -629,6 +701,24 @@
      "extra": [],
      "reint": 3,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "4ed027c96d",
+     "fecha": "2026-12-27",
+     "nums": [
+      4,
+      15,
+      17,
+      30,
+      37,
+      39
+     ],
+     "extra": [],
+     "reint": 6,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -642,10 +732,12 @@
    "estrategia": "frias",
    "nombre": "Números fríos",
    "inicial": 1000.0,
-   "apostado": 3.0,
-   "ganado": 0.0,
-   "n": 6,
-   "aciertos": {},
+   "apostado": 3.5,
+   "ganado": 0.5,
+   "n": 7,
+   "aciertos": {
+    "R": 1
+   },
    "apuestas": [
     {
      "id": "30fe98585d",
@@ -751,6 +843,26 @@
      "extra": [],
      "reint": 9,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [
+      "R"
+     ],
+     "premio": 0.5
+    },
+    {
+     "id": "612242896c",
+     "fecha": "2026-12-27",
+     "nums": [
+      1,
+      20,
+      21,
+      31,
+      38,
+      43
+     ],
+     "extra": [],
+     "reint": 7,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -819,7 +931,7 @@
      "extra": [],
      "reint": 5,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -887,7 +999,7 @@
      "extra": [],
      "reint": 0,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -966,7 +1078,7 @@
      "extra": [],
      "reint": 8,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1038,7 +1150,7 @@
      "extra": [],
      "reint": 8,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1106,7 +1218,7 @@
      "extra": [],
      "reint": 6,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1120,9 +1232,11 @@
    "nombre": "Números fríos",
    "inicial": 1000.0,
    "apostado": 3.0,
-   "ganado": 0.0,
+   "ganado": 1.0,
    "n": 3,
-   "aciertos": {},
+   "aciertos": {
+    "R": 1
+   },
    "apuestas": [
     {
      "id": "e29dca0fec",
@@ -1174,9 +1288,11 @@
      "extra": [],
      "reint": 3,
      "importe": 1.0,
-     "estado": "pendiente",
-     "cats": [],
-     "premio": 0
+     "estado": "resuelta",
+     "cats": [
+      "R"
+     ],
+     "premio": 1.0
     }
    ]
   },
@@ -1524,11 +1640,31 @@
    "estrategia": "azar",
    "nombre": "Al azar",
    "inicial": 1000.0,
-   "apostado": 0.0,
+   "apostado": 1.5,
    "ganado": 0.0,
-   "n": 0,
+   "n": 1,
    "aciertos": {},
-   "apuestas": []
+   "apuestas": [
+    {
+     "id": "26adac3051",
+     "fecha": "2026-12-27",
+     "nums": [
+      1,
+      8,
+      32,
+      33,
+      34
+     ],
+     "extra": [
+      0
+     ],
+     "reint": null,
+     "importe": 1.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
   },
   {
    "id": "ELGR-fija",
@@ -1537,11 +1673,43 @@
    "estrategia": "fija",
    "nombre": "Siempre la misma",
    "inicial": 1000.0,
-   "apostado": 0.0,
+   "apostado": 1.5,
    "ganado": 0.0,
-   "n": 0,
+   "n": 1,
    "aciertos": {},
-   "apuestas": []
+   "apuestas": [
+    {
+     "id": "7176597fff",
+     "fecha": "2026-12-27",
+     "nums": [
+      2,
+      20,
+      27,
+      28,
+      29
+     ],
+     "extra": [
+      1
+     ],
+     "reint": null,
+     "importe": 1.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ],
+   "fija": {
+    "nums": [
+     2,
+     20,
+     27,
+     28,
+     29
+    ],
+    "extra": [
+     1
+    ]
+   }
   },
   {
    "id": "ELGR-fechas",
@@ -1550,11 +1718,31 @@
    "estrategia": "fechas",
    "nombre": "Fechas (≤ 31)",
    "inicial": 1000.0,
-   "apostado": 0.0,
+   "apostado": 1.5,
    "ganado": 0.0,
-   "n": 0,
+   "n": 1,
    "aciertos": {},
-   "apuestas": []
+   "apuestas": [
+    {
+     "id": "9a98510c25",
+     "fecha": "2026-12-27",
+     "nums": [
+      6,
+      10,
+      20,
+      26,
+      29
+     ],
+     "extra": [
+      1
+     ],
+     "reint": null,
+     "importe": 1.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
   },
   {
    "id": "ELGR-antipop",
@@ -1563,11 +1751,31 @@
    "estrategia": "antipop",
    "nombre": "Poco jugada",
    "inicial": 1000.0,
-   "apostado": 0.0,
+   "apostado": 1.5,
    "ganado": 0.0,
-   "n": 0,
+   "n": 1,
    "aciertos": {},
-   "apuestas": []
+   "apuestas": [
+    {
+     "id": "f32558ad36",
+     "fecha": "2026-12-27",
+     "nums": [
+      11,
+      25,
+      39,
+      47,
+      53
+     ],
+     "extra": [
+      8
+     ],
+     "reint": null,
+     "importe": 1.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
   },
   {
    "id": "ELGR-calientes",
@@ -1576,11 +1784,31 @@
    "estrategia": "calientes",
    "nombre": "Números calientes",
    "inicial": 1000.0,
-   "apostado": 0.0,
+   "apostado": 1.5,
    "ganado": 0.0,
-   "n": 0,
+   "n": 1,
    "aciertos": {},
-   "apuestas": []
+   "apuestas": [
+    {
+     "id": "066e334ddd",
+     "fecha": "2026-12-27",
+     "nums": [
+      19,
+      22,
+      34,
+      41,
+      46
+     ],
+     "extra": [
+      5
+     ],
+     "reint": null,
+     "importe": 1.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
   },
   {
    "id": "ELGR-frias",
@@ -1589,14 +1817,34 @@
    "estrategia": "frias",
    "nombre": "Números fríos",
    "inicial": 1000.0,
-   "apostado": 0.0,
+   "apostado": 1.5,
    "ganado": 0.0,
-   "n": 0,
+   "n": 1,
    "aciertos": {},
-   "apuestas": []
+   "apuestas": [
+    {
+     "id": "ef467943d0",
+     "fecha": "2026-12-27",
+     "nums": [
+      1,
+      17,
+      18,
+      32,
+      36
+     ],
+     "extra": [
+      4
+     ],
+     "reint": null,
+     "importe": 1.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-26T16:39+01:00",
+ "actualizado": "2026-12-27T02:55+01:00",
  "futbol": {
   "carteras": [
    {
@@ -2452,7 +2700,7 @@
   ],
   "retiradas": [],
   "quinielas": [],
-  "ultima_evolucion": "2026-12-20"
+  "ultima_evolucion": "2026-12-27"
  },
  "nacional": [
   {

@@ -1,5 +1,456 @@
 {
- "actualizado": "2026-12-26T16:39+01:00",
+ "actualizado": "2026-12-27T02:55+01:00",
+ "quiniela": {
+  "jornada": "32",
+  "temporada": "2026-2027",
+  "fecha": "2026-12-27",
+  "bote": "0",
+  "partidos": [
+   {
+    "pos": 1,
+    "local": "Aston Villa",
+    "visitante": "Leeds",
+    "fecha": "2026-12-26 13:30",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "2 - 0",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 2,
+    "local": "Everton",
+    "visitante": "Sunderland",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "0 - 2",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 3,
+    "local": "Fulham",
+    "visitante": "Brighton",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "0 - 4",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 4,
+    "local": "Ipswich Town",
+    "visitante": "Brentford",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "X",
+    "marcador": "0 - 0",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 5,
+    "local": "Tottenham",
+    "visitante": "Bournemouth",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "1 - 0",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 6,
+    "local": "Hull City",
+    "visitante": "Liverpool",
+    "fecha": "2026-12-26 18:30",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "X",
+    "marcador": "1 - 1",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 7,
+    "local": "Newcastle",
+    "visitante": "Manchester City",
+    "fecha": "2026-12-26 21:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 8,
+    "local": "Coventry",
+    "visitante": "Chelsea",
+    "fecha": "2026-12-27 15:00",
+    "p": [
+     0.1715,
+     0.2132,
+     0.6153
+    ],
+    "con_datos": true,
+    "liga": "Premier League",
+    "goles": [
+     1.44,
+     2.41
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "2",
+    "prob": 0.6153
+   },
+   {
+    "pos": 9,
+    "local": "Manchester United",
+    "visitante": "Nottingham Forest",
+    "fecha": "2026-12-27 17:30",
+    "p": [
+     0.485,
+     0.2577,
+     0.2573
+    ],
+    "con_datos": true,
+    "liga": "Premier League",
+    "goles": [
+     1.58,
+     1.42
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.485
+   },
+   {
+    "pos": 10,
+    "local": "Celtic",
+    "visitante": "Motherwell",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "X",
+    "marcador": "1 - 1",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 11,
+    "local": "Dundee",
+    "visitante": "St. Mirren",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "1",
+    "marcador": "3 - 2",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 12,
+    "local": "Falkirk",
+    "visitante": "Dundee United",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "0 - 1",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 13,
+    "local": "St. Johnstone",
+    "visitante": "Aberdeen",
+    "fecha": "2026-12-26 16:00",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "2 - 3",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 14,
+    "local": "Kilmarnock",
+    "visitante": "Rangers",
+    "fecha": "2026-12-26 18:45",
+    "p": [
+     0.45,
+     0.28,
+     0.27
+    ],
+    "con_datos": false,
+    "liga": null,
+    "goles": null,
+    "resultado": "2",
+    "marcador": "1 - 4",
+    "signo": "1",
+    "prob": 0.45
+   },
+   {
+    "pos": 15,
+    "local": "Crystal Palace",
+    "visitante": "Arsenal",
+    "fecha": "2026-12-27 20:00",
+    "p": [
+     0.1087,
+     0.1811,
+     0.7102
+    ],
+    "con_datos": true,
+    "liga": "Premier League",
+    "goles": [
+     0.84,
+     2.29
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "2",
+    "prob": 0.7102
+   }
+  ],
+  "sin_datos": 12,
+  "columna": "11111112111111",
+  "p14_columna": 2.0576846555524487e-05,
+  "boletos": {
+   "2": {
+    "apuestas": 2,
+    "coste": 1.5,
+    "marcas": [
+     "1X",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "p14": 3.3380217745628605e-05
+   },
+   "8": {
+    "apuestas": 6,
+    "coste": 4.5,
+    "marcas": [
+     "1X2",
+     "1X",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "p14": 7.417826165695245e-05
+   },
+   "16": {
+    "apuestas": 9,
+    "coste": 6.75,
+    "marcas": [
+     "1X2",
+     "1X2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "p14": 0.00010161405706431845
+   },
+   "32": {
+    "apuestas": 27,
+    "coste": 20.25,
+    "marcas": [
+     "1X2",
+     "1X2",
+     "1X2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "p14": 0.00022580901569848542
+   }
+  },
+  "pleno15": [
+   {
+    "r": "0-M",
+    "p": 0.1732
+   },
+   {
+    "r": "1-M",
+    "p": 0.1455
+   },
+   {
+    "r": "0-2",
+    "p": 0.1146
+   }
+  ]
+ },
+ "quinigol": {
+  "jornada": "34",
+  "fecha": "2026-12-26",
+  "bote": "35000",
+  "partidos": [
+   {
+    "pos": 1,
+    "local": "Aston Villa",
+    "visitante": "Leeds",
+    "fecha": "2026-12-26 13:30",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "2-0"
+   },
+   {
+    "pos": 2,
+    "local": "Everton",
+    "visitante": "Sunderland",
+    "fecha": "2026-12-26 16:00",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "0-2"
+   },
+   {
+    "pos": 3,
+    "local": "Fulham",
+    "visitante": "Brighton",
+    "fecha": "2026-12-26 16:00",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "0-M"
+   },
+   {
+    "pos": 4,
+    "local": "Ipswich Town",
+    "visitante": "Brentford",
+    "fecha": "2026-12-26 16:00",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "0-0"
+   },
+   {
+    "pos": 5,
+    "local": "Tottenham",
+    "visitante": "Bournemouth",
+    "fecha": "2026-12-26 16:00",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "1-0"
+   },
+   {
+    "pos": 6,
+    "local": "Hull City",
+    "visitante": "Liverpool",
+    "fecha": "2026-12-26 18:30",
+    "con_datos": false,
+    "marcadores": [],
+    "resultado": "1-1"
+   }
+  ]
+ },
  "resultados": {
   "31": {
    "jornada": "31",

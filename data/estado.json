@@ -1,16 +1,16 @@
 {
  "version": "1.6.0",
- "actualizado": "2026-12-26T16:39+01:00",
+ "actualizado": "2026-12-27T02:55+01:00",
  "fuentes": {
   "BONO": {
    "ok": true,
    "recibidos": 10,
-   "nuevos": 0
+   "nuevos": 1
   },
   "LAPR": {
    "ok": true,
-   "recibidos": 4,
-   "nuevos": 0
+   "recibidos": 5,
+   "nuevos": 1
   },
   "EMIL": {
    "ok": true,
@@ -25,7 +25,7 @@
   "LNAC": {
    "ok": true,
    "recibidos": 11,
-   "proximos": 4
+   "proximos": 5
   },
   "futbol": {
    "ok": true,
