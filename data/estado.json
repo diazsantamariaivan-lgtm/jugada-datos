@@ -1,11 +1,11 @@
 {
  "version": "1.6.0",
- "actualizado": "2026-12-28T03:24+01:00",
+ "actualizado": "2026-12-28T20:58+01:00",
  "fuentes": {
   "BONO": {
    "ok": true,
    "recibidos": 10,
-   "nuevos": 1
+   "nuevos": 0
   },
   "LAPR": {
    "ok": true,
@@ -20,7 +20,7 @@
   "ELGR": {
    "ok": true,
    "recibidos": 2,
-   "nuevos": 1
+   "nuevos": 0
   },
   "LNAC": {
    "ok": true,
