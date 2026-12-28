@@ -1,6 +1,6 @@
 [
  {
-  "fecha_sorteo": "2026-12-27 00:00:00",
+  "fecha_sorteo": "2026-12-27 21:57:00",
   "dia_semana": "domingo",
   "id_sorteo": "1332906077",
   "game_id": "LAQU",
@@ -8,12 +8,49 @@
   "numero": 77,
   "premio_bote": "0",
   "cdc": "13329",
-  "apuestas": "0",
-  "recaudacion": null,
-  "combinacion": null,
-  "premios": "0",
+  "apuestas": "1326258",
+  "recaudacion": "99469350",
+  "combinacion": "1 - 2 - 2 - X - 1 - X - 2 - 2 - 1 - X - 1 - 2 - 2 - 2 - 11",
+  "premios": "54708143",
   "fondo_bote": "0",
-  "escrutinio": [],
+  "escrutinio": [
+   {
+    "tipo": "Pleno al 15 ",
+    "categoria": 1,
+    "premio": "0",
+    "ganadores": "0"
+   },
+   {
+    "tipo": "1ª (14 Aciertos) ",
+    "categoria": 2,
+    "premio": "79575,48",
+    "ganadores": "2"
+   },
+   {
+    "tipo": "2ª (13 Aciertos) ",
+    "categoria": 3,
+    "premio": "4973,47",
+    "ganadores": "15"
+   },
+   {
+    "tipo": "3ª (12 Aciertos) ",
+    "categoria": 4,
+    "premio": "348,61",
+    "ganadores": "214"
+   },
+   {
+    "tipo": "4ª (11 Aciertos) ",
+    "categoria": 5,
+    "premio": "33,25",
+    "ganadores": "2244"
+   },
+   {
+    "tipo": "5ª (10 Aciertos) ",
+    "categoria": 6,
+    "premio": "5,21",
+    "ganadores": "17171"
+   }
+  ],
   "partidos": [
    {
     "posicion": 1,
@@ -21,7 +58,7 @@
     "local": "Aston Villa (m)",
     "idVisitante": 2263,
     "visitante": "Leeds (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "2 - 0",
     "fecha": "26-12-2026",
     "hora": "13:30",
@@ -33,7 +70,7 @@
     "local": "Everton (m)",
     "idVisitante": 1278,
     "visitante": "Sunderland (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 2",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -45,7 +82,7 @@
     "local": "Fulham (m)",
     "idVisitante": 2498,
     "visitante": "Brighton (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 4",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -57,7 +94,7 @@
     "local": "Ipswich Town (m)",
     "idVisitante": 2276,
     "visitante": "Brentford (m)",
-    "signo": "X",
+    "signo": "X ",
     "marcador": "0 - 0",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -69,7 +106,7 @@
     "local": "Tottenham (m)",
     "idVisitante": 2095,
     "visitante": "Bournemouth (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "1 - 0",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -81,7 +118,7 @@
     "local": "Hull City (m)",
     "idVisitante": 73,
     "visitante": "Liverpool (m)",
-    "signo": "X",
+    "signo": "X ",
     "marcador": "1 - 1",
     "fecha": "26-12-2026",
     "hora": "18:30",
@@ -93,7 +130,7 @@
     "local": "Newcastle (m)",
     "idVisitante": 4128,
     "visitante": "Manchester City (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "1 - 2",
     "fecha": "26-12-2026",
     "hora": "21:00",
@@ -105,8 +142,8 @@
     "local": "Coventry (m)",
     "idVisitante": 81,
     "visitante": "Chelsea (m)",
-    "signo": null,
-    "marcador": null,
+    "signo": "2 ",
+    "marcador": "1 - 3",
     "fecha": "27-12-2026",
     "hora": "15:00",
     "fecha_completa": "2026-12-27 15:00:00"
@@ -117,8 +154,8 @@
     "local": "Manchester United (m)",
     "idVisitante": 4450,
     "visitante": "Nottingham Forest (m)",
-    "signo": null,
-    "marcador": null,
+    "signo": "1 ",
+    "marcador": "2 - 0",
     "fecha": "27-12-2026",
     "hora": "17:30",
     "fecha_completa": "2026-12-27 17:30:00"
@@ -129,7 +166,7 @@
     "local": "Celtic (m)",
     "idVisitante": 1675,
     "visitante": "Motherwell (m)",
-    "signo": "X",
+    "signo": "X ",
     "marcador": "1 - 1",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -141,7 +178,7 @@
     "local": "Dundee (m)",
     "idVisitante": 3571,
     "visitante": "St. Mirren (m)",
-    "signo": "1",
+    "signo": "1 ",
     "marcador": "3 - 2",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -153,7 +190,7 @@
     "local": "Falkirk (m)",
     "idVisitante": 1673,
     "visitante": "Dundee United (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "0 - 1",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -165,7 +202,7 @@
     "local": "St. Johnstone (m)",
     "idVisitante": 1671,
     "visitante": "Aberdeen (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "2 - 3",
     "fecha": "26-12-2026",
     "hora": "16:00",
@@ -177,7 +214,7 @@
     "local": "Kilmarnock (m)",
     "idVisitante": 3369,
     "visitante": "Rangers (m)",
-    "signo": "2",
+    "signo": "2 ",
     "marcador": "1 - 4",
     "fecha": "26-12-2026",
     "hora": "18:45",
@@ -189,8 +226,8 @@
     "local": "Crystal Palace (m)",
     "idVisitante": 86,
     "visitante": "Arsenal (m)",
-    "signo": null,
-    "marcador": null,
+    "signo": "1-1",
+    "marcador": "1 - 1",
     "fecha": "27-12-2026",
     "hora": "20:00",
     "fecha_completa": "2026-12-27 20:00:00"
@@ -199,10 +236,32 @@
   "temporada": "2026-2027",
   "jornada": "32",
   "contenidosRelacionados": {
-   "noticias": [],
+   "noticias": [
+    {
+     "tituloRelacion": "Resultado Automatico",
+     "tituloContenido": "La Quiniela: resultados del 27 de diciembre de 2026",
+     "urlContenido": "/la-quiniela/resultados/la-quiniela-resultados-del-27-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Escrutinio Automatico",
+     "tituloContenido": "La Quiniela: premios y ganadores del 27 de diciembre de 2026",
+     "urlContenido": "/la-quiniela/escrutinios/la-quiniela-premios-y-ganadores-del-27-de-diciembre-de-2026"
+    },
+    {
+     "tituloRelacion": "Premio Automatico 2",
+     "tituloContenido": "Premio de 14 aciertos de La Quiniela del 27 de diciembre de 2026",
+     "urlContenido": "/premios/premio-de-14-aciertos-de-la-quiniela-del-27-de-diciembre-de-2026"
+    }
+   ],
    "enlaces": [],
    "puntosDeVenta": [],
-   "documentos": [],
+   "documentos": [
+    {
+     "tituloRelacion": null,
+     "tituloContenido": "Nota de prensa del sorteo del 27/12/2026 Quiniela",
+     "urlContenido": "/f/loterias/documentos/Quiniela/Notas de prensa/NOTA_DE_PRENSA_LA_QUINIELA_27_12_26.pdf"
+    }
+   ],
    "imagenes": [],
    "preguntasFrecuentes": [],
    "paginasLibres": []
@@ -212,7 +271,14 @@
    "relsorteoid_asociado": "1332913077",
    "activo": "1"
   },
-  "escrutinioElige8": []
+  "escrutinioElige8": [
+   {
+    "tipo": "8 Acertados 8 ",
+    "categoria": 1,
+    "premio": "1524,51",
+    "ganadores": "15"
+   }
+  ]
  },
  {
   "fecha_sorteo": "2026-12-20 23:02:00",

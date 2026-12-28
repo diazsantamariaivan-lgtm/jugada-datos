@@ -1,24 +1,24 @@
 {
  "BONO": {
-  "sorteos": 8344,
+  "sorteos": 8345,
   "desde": "1988-02-28",
-  "hasta": "2026-12-26",
+  "hasta": "2026-12-27",
   "metodos": [
    {
     "id": "calientes50",
     "nombre": "Los más salidos en los últimos 50 sorteos",
-    "sorteos": 8244,
-    "media": 0.7431,
+    "sorteos": 8245,
+    "media": 0.7432,
     "esperada": 0.7347,
-    "diferencia_pct": 1.14,
-    "z": 1.0,
+    "diferencia_pct": 1.16,
+    "z": 1.02,
     "veces_3_o_mas": 167
    },
    {
     "id": "azar",
     "nombre": "Al azar",
-    "sorteos": 8244,
-    "media": 0.7359,
+    "sorteos": 8245,
+    "media": 0.736,
     "esperada": 0.7347,
     "diferencia_pct": 0.17,
     "z": 0.15,
@@ -27,17 +27,17 @@
    {
     "id": "parejas",
     "nombre": "Los que más salen juntos",
-    "sorteos": 8244,
-    "media": 0.7336,
+    "sorteos": 8245,
+    "media": 0.7337,
     "esperada": 0.7347,
-    "diferencia_pct": -0.15,
-    "z": -0.13,
+    "diferencia_pct": -0.14,
+    "z": -0.12,
     "veces_3_o_mas": 163
    },
    {
     "id": "repetir",
     "nombre": "Repetir los del último sorteo",
-    "sorteos": 8244,
+    "sorteos": 8245,
     "media": 0.7329,
     "esperada": 0.7347,
     "diferencia_pct": -0.24,
@@ -47,67 +47,67 @@
    {
     "id": "calientes",
     "nombre": "Los más salidos de toda la historia",
-    "sorteos": 8244,
-    "media": 0.7325,
+    "sorteos": 8245,
+    "media": 0.7327,
     "esperada": 0.7347,
-    "diferencia_pct": -0.29,
-    "z": -0.26,
+    "diferencia_pct": -0.27,
+    "z": -0.24,
     "veces_3_o_mas": 175
    },
    {
     "id": "equilibrada",
     "nombre": "Combinación «típica» (suma y pares/impares habituales)",
-    "sorteos": 8244,
+    "sorteos": 8245,
     "media": 0.732,
     "esperada": 0.7347,
-    "diferencia_pct": -0.36,
-    "z": -0.32,
+    "diferencia_pct": -0.37,
+    "z": -0.33,
     "veces_3_o_mas": 144
    },
    {
     "id": "retrasados",
     "nombre": "Los que más tiempo llevan sin salir",
-    "sorteos": 8244,
-    "media": 0.728,
+    "sorteos": 8245,
+    "media": 0.7281,
     "esperada": 0.7347,
-    "diferencia_pct": -0.91,
+    "diferencia_pct": -0.9,
     "z": -0.79,
     "veces_3_o_mas": 164
    },
    {
     "id": "frias50",
     "nombre": "Los menos salidos en los últimos 50 sorteos",
-    "sorteos": 8244,
-    "media": 0.7278,
+    "sorteos": 8245,
+    "media": 0.7277,
     "esperada": 0.7347,
-    "diferencia_pct": -0.94,
-    "z": -0.82,
+    "diferencia_pct": -0.95,
+    "z": -0.83,
     "veces_3_o_mas": 148
    }
   ],
   "mejor": {
    "id": "calientes50",
    "nombre": "Los más salidos en los últimos 50 sorteos",
-   "sorteos": 8244,
-   "media": 0.7431,
+   "sorteos": 8245,
+   "media": 0.7432,
    "esperada": 0.7347,
-   "diferencia_pct": 1.14,
-   "z": 1.0,
+   "diferencia_pct": 1.16,
+   "z": 1.02,
    "veces_3_o_mas": 167
   },
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    18,
-    24,
-    28,
-    36,
-    40,
-    44
+    3,
+    9,
+    23,
+    35,
+    37,
+    41
    ],
    "calientes50": [
     3,
-    4,
+    8,
     13,
     25,
     36,
@@ -130,20 +130,20 @@
     48
    ],
    "retrasados": [
+    6,
     7,
     9,
     16,
-    22,
     46,
     48
    ],
    "repetir": [
     8,
-    14,
-    26,
-    29,
-    39,
-    43
+    11,
+    13,
+    22,
+    34,
+    37
    ],
    "parejas": [
     10,
@@ -154,12 +154,12 @@
     34
    ],
    "equilibrada": [
-    7,
+    11,
+    15,
+    16,
     22,
-    28,
-    29,
-    34,
-    36
+    39,
+    45
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
@@ -264,12 +264,12 @@
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    4,
-    9,
-    22,
-    36,
-    37,
-    47
+    11,
+    20,
+    42,
+    43,
+    46,
+    48
    ],
    "calientes50": [
     4,
@@ -320,12 +320,12 @@
     41
    ],
    "equilibrada": [
-    2,
-    21,
-    29,
-    34,
-    37,
-    43
+    13,
+    14,
+    25,
+    26,
+    33,
+    49
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
@@ -430,10 +430,10 @@
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    7,
-    39,
+    8,
+    11,
+    31,
     45,
-    47,
     50
    ],
    "calientes50": [
@@ -479,124 +479,124 @@
     44
    ],
    "equilibrada": [
-    4,
+    12,
     15,
-    39,
-    43,
-    50
+    21,
+    29,
+    48
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
   "completo": true
  },
  "ELGR": {
-  "sorteos": 1137,
+  "sorteos": 1138,
   "desde": "2005-01-02",
-  "hasta": "2026-12-20",
+  "hasta": "2026-12-27",
   "metodos": [
    {
     "id": "repetir",
     "nombre": "Repetir los del último sorteo",
-    "sorteos": 1037,
-    "media": 0.4908,
+    "sorteos": 1038,
+    "media": 0.4923,
     "esperada": 0.463,
-    "diferencia_pct": 6.02,
-    "z": 1.44,
+    "diferencia_pct": 6.34,
+    "z": 1.52,
     "veces_3_o_mas": 9
    },
    {
     "id": "parejas",
     "nombre": "Los que más salen juntos",
-    "sorteos": 1037,
-    "media": 0.4783,
+    "sorteos": 1038,
+    "media": 0.4798,
     "esperada": 0.463,
-    "diferencia_pct": 3.31,
-    "z": 0.79,
+    "diferencia_pct": 3.63,
+    "z": 0.87,
     "veces_3_o_mas": 2
    },
    {
     "id": "equilibrada",
     "nombre": "Combinación «típica» (suma y pares/impares habituales)",
-    "sorteos": 1037,
-    "media": 0.4773,
+    "sorteos": 1038,
+    "media": 0.4778,
     "esperada": 0.463,
-    "diferencia_pct": 3.11,
-    "z": 0.74,
+    "diferencia_pct": 3.21,
+    "z": 0.77,
     "veces_3_o_mas": 7
-   },
-   {
-    "id": "calientes50",
-    "nombre": "Los más salidos en los últimos 50 sorteos",
-    "sorteos": 1037,
-    "media": 0.4754,
-    "esperada": 0.463,
-    "diferencia_pct": 2.69,
-    "z": 0.64,
-    "veces_3_o_mas": 5
    },
    {
     "id": "calientes",
     "nombre": "Los más salidos de toda la historia",
-    "sorteos": 1037,
-    "media": 0.4754,
+    "sorteos": 1038,
+    "media": 0.4769,
     "esperada": 0.463,
-    "diferencia_pct": 2.69,
-    "z": 0.64,
+    "diferencia_pct": 3.01,
+    "z": 0.72,
+    "veces_3_o_mas": 5
+   },
+   {
+    "id": "calientes50",
+    "nombre": "Los más salidos en los últimos 50 sorteos",
+    "sorteos": 1038,
+    "media": 0.475,
+    "esperada": 0.463,
+    "diferencia_pct": 2.59,
+    "z": 0.62,
     "veces_3_o_mas": 5
    },
    {
     "id": "azar",
     "nombre": "Al azar",
-    "sorteos": 1037,
-    "media": 0.4609,
+    "sorteos": 1038,
+    "media": 0.4615,
     "esperada": 0.463,
-    "diferencia_pct": -0.44,
-    "z": -0.1,
+    "diferencia_pct": -0.32,
+    "z": -0.08,
     "veces_3_o_mas": 4
    },
    {
     "id": "frias50",
     "nombre": "Los menos salidos en los últimos 50 sorteos",
-    "sorteos": 1037,
-    "media": 0.4503,
+    "sorteos": 1038,
+    "media": 0.4509,
     "esperada": 0.463,
-    "diferencia_pct": -2.73,
-    "z": -0.65,
+    "diferencia_pct": -2.61,
+    "z": -0.63,
     "veces_3_o_mas": 4
    },
    {
     "id": "retrasados",
     "nombre": "Los que más tiempo llevan sin salir",
-    "sorteos": 1037,
-    "media": 0.4253,
+    "sorteos": 1038,
+    "media": 0.4249,
     "esperada": 0.463,
-    "diferencia_pct": -8.14,
-    "z": -1.95,
+    "diferencia_pct": -8.23,
+    "z": -1.97,
     "veces_3_o_mas": 6
    }
   ],
   "mejor": {
    "id": "repetir",
    "nombre": "Repetir los del último sorteo",
-   "sorteos": 1037,
-   "media": 0.4908,
+   "sorteos": 1038,
+   "media": 0.4923,
    "esperada": 0.463,
-   "diferencia_pct": 6.02,
-   "z": 1.44,
+   "diferencia_pct": 6.34,
+   "z": 1.52,
    "veces_3_o_mas": 9
   },
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    3,
-    22,
-    25,
-    50,
-    51
+    10,
+    17,
+    21,
+    42,
+    43
    ],
    "calientes50": [
+    6,
     23,
-    28,
     41,
     45,
     46
@@ -610,9 +610,9 @@
    ],
    "frias50": [
     1,
+    3,
     18,
     20,
-    36,
     44
    ],
    "retrasados": [
@@ -623,10 +623,10 @@
     44
    ],
    "repetir": [
-    19,
+    6,
     30,
-    35,
-    46,
+    34,
+    36,
     51
    ],
    "parejas": [
@@ -637,15 +637,15 @@
     53
    ],
    "equilibrada": [
-    1,
-    12,
-    25,
-    44,
-    53
+    7,
+    10,
+    21,
+    36,
+    45
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
   "completo": true
  },
- "actualizado": "2026-12-27T17:05+01:00"
+ "actualizado": "2026-12-28T03:24+01:00"
 }
