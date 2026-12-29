@@ -158,7 +158,7 @@
      "extra": [],
      "reint": 7,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -338,7 +338,7 @@
      "extra": [],
      "reint": 6,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -525,7 +525,7 @@
      "extra": [],
      "reint": 3,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -701,7 +701,7 @@
      "extra": [],
      "reint": 4,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -881,7 +881,7 @@
      "extra": [],
      "reint": 0,
      "importe": 0.5,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     },
@@ -913,10 +913,10 @@
    "nombre": "Números fríos",
    "inicial": 1000.0,
    "apostado": 4.5,
-   "ganado": 0.5,
+   "ganado": 1.0,
    "n": 9,
    "aciertos": {
-    "R": 1
+    "R": 2
    },
    "apuestas": [
     {
@@ -1061,9 +1061,11 @@
      "extra": [],
      "reint": 2,
      "importe": 0.5,
-     "estado": "pendiente",
-     "cats": [],
-     "premio": 0
+     "estado": "resuelta",
+     "cats": [
+      "R"
+     ],
+     "premio": 0.5
     },
     {
      "id": "22c6f9bf9d",
@@ -1165,7 +1167,7 @@
      "extra": [],
      "reint": 9,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1251,7 +1253,7 @@
      "extra": [],
      "reint": 9,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1348,7 +1350,7 @@
      "extra": [],
      "reint": 0,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1438,7 +1440,7 @@
      "extra": [],
      "reint": 0,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1524,7 +1526,7 @@
      "extra": [],
      "reint": 6,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1538,10 +1540,11 @@
    "nombre": "Números fríos",
    "inicial": 1000.0,
    "apostado": 4.0,
-   "ganado": 1.0,
+   "ganado": 9.0,
    "n": 4,
    "aciertos": {
-    "R": 1
+    "R": 1,
+    "3": 1
    },
    "apuestas": [
     {
@@ -1614,9 +1617,11 @@
      "extra": [],
      "reint": 4,
      "importe": 1.0,
-     "estado": "pendiente",
-     "cats": [],
-     "premio": 0
+     "estado": "resuelta",
+     "cats": [
+      "3"
+     ],
+     "premio": 8.0
     }
    ]
   },
@@ -2296,7 +2301,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-28T20:58+01:00",
+ "actualizado": "2026-12-29T05:25+01:00",
  "futbol": {
   "carteras": [
    {
@@ -2308,12 +2313,12 @@
      "cuota_max": 4.0
     },
     "inicial": 1000.0,
-    "saldo": 848.48,
+    "saldo": 898.64,
     "apostado": 206.87,
-    "ganado": 55.35,
+    "ganado": 105.51,
     "n": 14,
-    "resueltas": 4,
-    "aciertos": 3,
+    "resueltas": 14,
+    "aciertos": 6,
     "activa": true,
     "nacida": "2026-12-20",
     "padre": null,
@@ -2336,8 +2341,9 @@
       "p": 0.7168,
       "valor": 0.0321,
       "importe": 18.15,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "2-2"
      },
      {
       "id": "470bfcdd",
@@ -2352,8 +2358,9 @@
       "p": 0.7386,
       "valor": 0.0341,
       "importe": 20.79,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      },
      {
       "id": "c5e38886",
@@ -2368,8 +2375,9 @@
       "p": 0.6828,
       "valor": 0.072,
       "importe": 30.15,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "fdc22bb4",
@@ -2384,8 +2392,9 @@
       "p": 0.6153,
       "valor": 0.0275,
       "importe": 9.5,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 15.86,
+      "resultado": "1-3"
      },
      {
       "id": "da0377e0",
@@ -2400,8 +2409,9 @@
       "p": 0.7102,
       "valor": 0.0227,
       "importe": 11.79,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "a45de5a5",
@@ -2416,8 +2426,9 @@
       "p": 0.3243,
       "valor": 0.0215,
       "importe": 2.26,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-2"
      },
      {
       "id": "1874ac03",
@@ -2432,8 +2443,9 @@
       "p": 0.302,
       "valor": 0.0269,
       "importe": 2.53,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 8.6,
+      "resultado": "1-1"
      },
      {
       "id": "96c8fd5d",
@@ -2448,8 +2460,9 @@
       "p": 0.3371,
       "valor": 0.0451,
       "importe": 4.82,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-3"
      },
      {
       "id": "92265d97",
@@ -2464,8 +2477,9 @@
       "p": 0.8405,
       "valor": 0.0255,
       "importe": 25.85,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "0a034d7b",
@@ -2480,8 +2494,9 @@
       "p": 0.774,
       "valor": 0.0294,
       "importe": 19.32,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 25.7,
+      "resultado": "1-4"
      },
      {
       "id": "bf6cf7b0",
@@ -2552,7 +2567,7 @@
       "resultado": "0-1"
      }
     ],
-    "apostado_res": 61.71
+    "apostado_res": 206.87
    },
    {
     "id": "ef32370b",
@@ -2567,7 +2582,7 @@
     "apostado": 116.33,
     "ganado": 24.6,
     "n": 6,
-    "resueltas": 2,
+    "resueltas": 6,
     "aciertos": 1,
     "activa": true,
     "nacida": "2026-12-20",
@@ -2591,8 +2606,9 @@
       "p": 0.7168,
       "valor": 0.0321,
       "importe": 17.92,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "2-2"
      },
      {
       "id": "ffd0d9dd",
@@ -2607,8 +2623,9 @@
       "p": 0.7386,
       "valor": 0.0341,
       "importe": 20.53,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      },
      {
       "id": "282307d7",
@@ -2623,8 +2640,9 @@
       "p": 0.6828,
       "valor": 0.072,
       "importe": 29.78,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "d7f8d8cc",
@@ -2639,8 +2657,9 @@
       "p": 0.3371,
       "valor": 0.0451,
       "importe": 4.9,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-3"
      },
      {
       "id": "e638354b",
@@ -2677,7 +2696,7 @@
       "resultado": "0-1"
      }
     ],
-    "apostado_res": 43.2
+    "apostado_res": 116.33
    },
    {
     "id": "7250349b",
@@ -2692,7 +2711,7 @@
     "apostado": 57.32,
     "ganado": 0.0,
     "n": 2,
-    "resueltas": 1,
+    "resueltas": 2,
     "aciertos": 0,
     "activa": true,
     "nacida": "2026-12-20",
@@ -2716,8 +2735,9 @@
       "p": 0.6828,
       "valor": 0.072,
       "importe": 30.74,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "e1d45722",
@@ -2737,7 +2757,7 @@
       "resultado": "0-1"
      }
     ],
-    "apostado_res": 26.58
+    "apostado_res": 57.32
    },
    {
     "id": "31917878",
@@ -2777,7 +2797,7 @@
     "apostado": 45.38,
     "ganado": 10.0,
     "n": 5,
-    "resueltas": 2,
+    "resueltas": 5,
     "aciertos": 1,
     "activa": true,
     "nacida": "2026-12-20",
@@ -2801,8 +2821,9 @@
       "p": 0.7168,
       "valor": 0.0321,
       "importe": 7.25,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "2-2"
      },
      {
       "id": "253f4b47",
@@ -2817,8 +2838,9 @@
       "p": 0.7386,
       "valor": 0.0341,
       "importe": 8.4,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      },
      {
       "id": "33afe2b6",
@@ -2833,8 +2855,9 @@
       "p": 0.6828,
       "valor": 0.072,
       "importe": 12.34,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "e4f68250",
@@ -2871,7 +2894,7 @@
       "resultado": "0-1"
      }
     ],
-    "apostado_res": 17.39
+    "apostado_res": 45.38
    },
    {
     "id": "0384dc56",
@@ -2887,7 +2910,7 @@
     "apostado": 4.29,
     "ganado": 0.0,
     "n": 1,
-    "resueltas": 0,
+    "resueltas": 1,
     "aciertos": 0,
     "activa": true,
     "nacida": "2026-12-20",
@@ -2911,10 +2934,12 @@
       "p": 0.3371,
       "valor": 0.0451,
       "importe": 4.29,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-3"
      }
-    ]
+    ],
+    "apostado_res": 4.29
    },
    {
     "id": "5763bcf5",
@@ -2951,12 +2976,12 @@
      "cuota_max": 2.2
     },
     "inicial": 1000.0,
-    "saldo": 912.26,
+    "saldo": 938.51,
     "apostado": 121.06,
-    "ganado": 33.32,
+    "ganado": 59.57,
     "n": 11,
-    "resueltas": 4,
-    "aciertos": 3,
+    "resueltas": 11,
+    "aciertos": 5,
     "activa": true,
     "nacida": "2026-12-20",
     "padre": null,
@@ -2979,8 +3004,9 @@
       "p": 0.7168,
       "valor": 0.0321,
       "importe": 10.92,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "2-2"
      },
      {
       "id": "4aed3b56",
@@ -2995,8 +3021,9 @@
       "p": 0.7386,
       "valor": 0.0341,
       "importe": 12.6,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "0-1"
      },
      {
       "id": "6d263f05",
@@ -3011,8 +3038,9 @@
       "p": 0.6828,
       "valor": 0.072,
       "importe": 18.43,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "8eda05f0",
@@ -3027,8 +3055,9 @@
       "p": 0.6153,
       "valor": 0.0275,
       "importe": 5.88,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 9.82,
+      "resultado": "1-3"
      },
      {
       "id": "184cc8fc",
@@ -3043,8 +3072,9 @@
       "p": 0.7102,
       "valor": 0.0227,
       "importe": 7.33,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "faf4f9c1",
@@ -3059,8 +3089,9 @@
       "p": 0.8405,
       "valor": 0.0255,
       "importe": 16.33,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "perdida",
+      "premio": 0.0,
+      "resultado": "1-1"
      },
      {
       "id": "653c9050",
@@ -3075,8 +3106,9 @@
       "p": 0.774,
       "valor": 0.0294,
       "importe": 12.35,
-      "estado": "pendiente",
-      "premio": 0.0
+      "estado": "ganada",
+      "premio": 16.43,
+      "resultado": "1-4"
      },
      {
       "id": "4b54ffad",
@@ -3147,7 +3179,7 @@
       "resultado": "0-1"
      }
     ],
-    "apostado_res": 37.22
+    "apostado_res": 121.06
    }
   ],
   "retiradas": [],
