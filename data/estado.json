@@ -1,21 +1,21 @@
 {
  "version": "1.6.0",
- "actualizado": "2026-12-29T18:11+01:00",
+ "actualizado": "2026-12-30T04:01+01:00",
  "fuentes": {
   "BONO": {
    "ok": true,
    "recibidos": 10,
-   "nuevos": 0
+   "nuevos": 1
   },
   "LAPR": {
    "ok": true,
-   "recibidos": 5,
+   "recibidos": 4,
    "nuevos": 0
   },
   "EMIL": {
    "ok": true,
-   "recibidos": 2,
-   "nuevos": 0
+   "recibidos": 3,
+   "nuevos": 1
   },
   "ELGR": {
    "ok": true,
@@ -24,7 +24,7 @@
   },
   "LNAC": {
    "ok": true,
-   "recibidos": 11,
+   "recibidos": 10,
    "proximos": 5
   },
   "futbol": {
