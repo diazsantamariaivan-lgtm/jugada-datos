@@ -9,9 +9,9 @@
    "estrategia": "azar",
    "nombre": "Al azar",
    "inicial": 1000.0,
-   "apostado": 5.5,
+   "apostado": 6.0,
    "ganado": 0.5,
-   "n": 11,
+   "n": 12,
    "aciertos": {
     "R": 1
    },
@@ -212,6 +212,24 @@
      "extra": [],
      "reint": 1,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "0a5d9330ce",
+     "fecha": "2027-01-01",
+     "nums": [
+      18,
+      29,
+      33,
+      35,
+      46,
+      47
+     ],
+     "extra": [],
+     "reint": 7,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -225,9 +243,9 @@
    "estrategia": "fija",
    "nombre": "Siempre la misma",
    "inicial": 1000.0,
-   "apostado": 5.5,
+   "apostado": 6.0,
    "ganado": 0.5,
-   "n": 11,
+   "n": 12,
    "aciertos": {
     "R": 1
    },
@@ -428,6 +446,24 @@
      "extra": [],
      "reint": 7,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "2adf6e2bb0",
+     "fecha": "2027-01-01",
+     "nums": [
+      2,
+      16,
+      17,
+      25,
+      28,
+      42
+     ],
+     "extra": [],
+     "reint": 4,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -452,9 +488,9 @@
    "estrategia": "fechas",
    "nombre": "Fechas (≤ 31)",
    "inicial": 1000.0,
-   "apostado": 5.5,
+   "apostado": 6.0,
    "ganado": 0.0,
-   "n": 11,
+   "n": 12,
    "aciertos": {},
    "apuestas": [
     {
@@ -651,6 +687,24 @@
      "extra": [],
      "reint": 2,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "51b127c2e9",
+     "fecha": "2027-01-01",
+     "nums": [
+      3,
+      4,
+      9,
+      17,
+      24,
+      29
+     ],
+     "extra": [],
+     "reint": 4,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -664,9 +718,9 @@
    "estrategia": "antipop",
    "nombre": "Poco jugada",
    "inicial": 1000.0,
-   "apostado": 5.5,
+   "apostado": 6.0,
    "ganado": 0.0,
-   "n": 11,
+   "n": 12,
    "aciertos": {},
    "apuestas": [
     {
@@ -863,6 +917,24 @@
      "extra": [],
      "reint": 7,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "10dcf8a414",
+     "fecha": "2027-01-01",
+     "nums": [
+      3,
+      19,
+      22,
+      24,
+      45,
+      46
+     ],
+     "extra": [],
+     "reint": 9,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -876,9 +948,9 @@
    "estrategia": "calientes",
    "nombre": "Números calientes",
    "inicial": 1000.0,
-   "apostado": 5.5,
+   "apostado": 6.0,
    "ganado": 1.0,
-   "n": 11,
+   "n": 12,
    "aciertos": {
     "R": 2
    },
@@ -1081,6 +1153,24 @@
      "extra": [],
      "reint": 8,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "59eddf9eff",
+     "fecha": "2027-01-01",
+     "nums": [
+      2,
+      3,
+      13,
+      15,
+      28,
+      37
+     ],
+     "extra": [],
+     "reint": 0,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -1094,9 +1184,9 @@
    "estrategia": "frias",
    "nombre": "Números fríos",
    "inicial": 1000.0,
-   "apostado": 5.5,
+   "apostado": 6.0,
    "ganado": 1.5,
-   "n": 11,
+   "n": 12,
    "aciertos": {
     "R": 3
    },
@@ -1301,6 +1391,24 @@
      "extra": [],
      "reint": 6,
      "importe": 0.5,
+     "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "51aba91abf",
+     "fecha": "2027-01-01",
+     "nums": [
+      1,
+      10,
+      14,
+      26,
+      38,
+      43
+     ],
+     "extra": [],
+     "reint": 8,
+     "importe": 0.5,
      "estado": "pendiente",
      "cats": [],
      "premio": 0
@@ -1315,9 +1423,11 @@
    "nombre": "Al azar",
    "inicial": 1000.0,
    "apostado": 5.0,
-   "ganado": 0.0,
+   "ganado": 1.0,
    "n": 5,
-   "aciertos": {},
+   "aciertos": {
+    "R": 1
+   },
    "apuestas": [
     {
      "id": "d2cf5ff8b5",
@@ -1405,9 +1515,11 @@
      "extra": [],
      "reint": 2,
      "importe": 1.0,
-     "estado": "pendiente",
-     "cats": [],
-     "premio": 0
+     "estado": "resuelta",
+     "cats": [
+      "R"
+     ],
+     "premio": 1.0
     }
    ]
   },
@@ -1509,7 +1621,7 @@
      "extra": [],
      "reint": 1,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1624,7 +1736,7 @@
      "extra": [],
      "reint": 0,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1732,7 +1844,7 @@
      "extra": [],
      "reint": 6,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1836,7 +1948,7 @@
      "extra": [],
      "reint": 3,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1947,7 +2059,7 @@
      "extra": [],
      "reint": 0,
      "importe": 1.0,
-     "estado": "pendiente",
+     "estado": "resuelta",
      "cats": [],
      "premio": 0
     }
@@ -1960,9 +2072,9 @@
    "estrategia": "azar",
    "nombre": "Al azar",
    "inicial": 1000.0,
-   "apostado": 7.5,
+   "apostado": 10.0,
    "ganado": 0.0,
-   "n": 3,
+   "n": 4,
    "aciertos": {},
    "apuestas": [
     {
@@ -2024,6 +2136,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "157e061c14",
+     "fecha": "2027-01-01",
+     "nums": [
+      2,
+      24,
+      39,
+      46,
+      49
+     ],
+     "extra": [
+      9,
+      12
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -2034,9 +2166,9 @@
    "estrategia": "fija",
    "nombre": "Siempre la misma",
    "inicial": 1000.0,
-   "apostado": 7.5,
+   "apostado": 10.0,
    "ganado": 0.0,
-   "n": 3,
+   "n": 4,
    "aciertos": {},
    "apuestas": [
     {
@@ -2098,6 +2230,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "e6a12fd933",
+     "fecha": "2027-01-01",
+     "nums": [
+      4,
+      14,
+      29,
+      45,
+      49
+     ],
+     "extra": [
+      3,
+      7
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ],
    "fija": {
@@ -2121,9 +2273,9 @@
    "estrategia": "fechas",
    "nombre": "Fechas (≤ 31)",
    "inicial": 1000.0,
-   "apostado": 7.5,
+   "apostado": 10.0,
    "ganado": 0.0,
-   "n": 3,
+   "n": 4,
    "aciertos": {},
    "apuestas": [
     {
@@ -2185,6 +2337,26 @@
      "estado": "resuelta",
      "cats": [],
      "premio": 0
+    },
+    {
+     "id": "8271ed98ce",
+     "fecha": "2027-01-01",
+     "nums": [
+      2,
+      9,
+      15,
+      20,
+      22
+     ],
+     "extra": [
+      2,
+      8
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -2195,9 +2367,9 @@
    "estrategia": "antipop",
    "nombre": "Poco jugada",
    "inicial": 1000.0,
-   "apostado": 7.5,
+   "apostado": 10.0,
    "ganado": 4.24,
-   "n": 3,
+   "n": 4,
    "aciertos": {
     "2+0": 1
    },
@@ -2263,6 +2435,26 @@
       "2+0"
      ],
      "premio": 4.24
+    },
+    {
+     "id": "2f30d64ee9",
+     "fecha": "2027-01-01",
+     "nums": [
+      5,
+      27,
+      32,
+      35,
+      49
+     ],
+     "extra": [
+      2,
+      5
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -2273,9 +2465,9 @@
    "estrategia": "calientes",
    "nombre": "Números calientes",
    "inicial": 1000.0,
-   "apostado": 7.5,
+   "apostado": 10.0,
    "ganado": 6.28,
-   "n": 3,
+   "n": 4,
    "aciertos": {
     "2+1": 1
    },
@@ -2341,6 +2533,26 @@
       "2+1"
      ],
      "premio": 6.28
+    },
+    {
+     "id": "d84e50c9e3",
+     "fecha": "2027-01-01",
+     "nums": [
+      7,
+      13,
+      15,
+      39,
+      49
+     ],
+     "extra": [
+      4,
+      6
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
+     "cats": [],
+     "premio": 0
     }
    ]
   },
@@ -2351,9 +2563,9 @@
    "estrategia": "frias",
    "nombre": "Números fríos",
    "inicial": 1000.0,
-   "apostado": 7.5,
+   "apostado": 10.0,
    "ganado": 0.0,
-   "n": 3,
+   "n": 4,
    "aciertos": {},
    "apuestas": [
     {
@@ -2413,6 +2625,26 @@
      "reint": null,
      "importe": 2.5,
      "estado": "resuelta",
+     "cats": [],
+     "premio": 0
+    },
+    {
+     "id": "c7e0e92c3e",
+     "fecha": "2027-01-01",
+     "nums": [
+      6,
+      8,
+      9,
+      28,
+      40
+     ],
+     "extra": [
+      9,
+      12
+     ],
+     "reint": null,
+     "importe": 2.5,
+     "estado": "pendiente",
      "cats": [],
      "premio": 0
     }
@@ -2637,7 +2869,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-31T18:07+01:00",
+ "actualizado": "2027-01-01T04:16+01:00",
  "futbol": {
   "carteras": [
    {
@@ -2649,10 +2881,10 @@
      "cuota_max": 4.0
     },
     "inicial": 1000.0,
-    "saldo": 925.92,
-    "apostado": 345.77,
+    "saldo": 723.05,
+    "apostado": 548.64,
     "ganado": 271.69,
-    "n": 26,
+    "n": 43,
     "resueltas": 26,
     "aciertos": 14,
     "activa": true,
@@ -3105,6 +3337,278 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "10fcc218",
+      "clave": "E1|2027-01-01|Middlesbrough|Preston",
+      "liga": "Championship",
+      "fecha": "2027-01-01",
+      "hora": "15:00",
+      "partido": "Middlesbrough - Preston",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.31,
+      "p": 0.7825,
+      "valor": 0.0251,
+      "importe": 18.71,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "f8d2ff3c",
+      "clave": "E3|2027-01-01|Colchester|Rotherham",
+      "liga": "League Two",
+      "fecha": "2027-01-01",
+      "hora": "15:00",
+      "partido": "Colchester - Rotherham",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.4,
+      "p": 0.3013,
+      "valor": 0.0244,
+      "importe": 2.31,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "ffd8e52f",
+      "clave": "E3|2027-01-01|Crewe|Oldham",
+      "liga": "League Two",
+      "fecha": "2027-01-01",
+      "hora": "15:00",
+      "partido": "Crewe - Oldham",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.6,
+      "p": 0.2839,
+      "valor": 0.0219,
+      "importe": 1.91,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "35d312b1",
+      "clave": "EC|2027-01-02|Boston Utd|Eastleigh",
+      "liga": "Conference",
+      "fecha": "2027-01-02",
+      "hora": "15:00",
+      "partido": "Boston Utd - Eastleigh",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.8,
+      "p": 0.2723,
+      "valor": 0.0349,
+      "importe": 2.81,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "c15ba0a0",
+      "clave": "F1|2027-01-03|Paris FC|Le Havre",
+      "liga": "Ligue 1",
+      "fecha": "2027-01-03",
+      "hora": "16:15",
+      "partido": "Paris FC - Le Havre",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.36,
+      "p": 0.7543,
+      "valor": 0.0258,
+      "importe": 16.15,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "852e50b4",
+      "clave": "F1|2027-01-03|Lens|Paris SG",
+      "liga": "Ligue 1",
+      "fecha": "2027-01-03",
+      "hora": "19:45",
+      "partido": "Lens - Paris SG",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.61,
+      "p": 0.6377,
+      "valor": 0.0267,
+      "importe": 9.66,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "77b97e1d",
+      "clave": "I1|2027-01-02|Cagliari|Genoa",
+      "liga": "Serie A",
+      "fecha": "2027-01-02",
+      "hora": "11:30",
+      "partido": "Cagliari - Genoa",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.05,
+      "p": 0.3363,
+      "valor": 0.0257,
+      "importe": 2.74,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "9a5a2aea",
+      "clave": "I1|2027-01-02|Roma|Frosinone",
+      "liga": "Serie A",
+      "fecha": "2027-01-02",
+      "hora": "17:00",
+      "partido": "Roma - Frosinone",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6932,
+      "valor": 0.0259,
+      "importe": 11.78,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "232722d1",
+      "clave": "I1|2027-01-02|Monza|Milan",
+      "liga": "Serie A",
+      "fecha": "2027-01-02",
+      "hora": "19:45",
+      "partido": "Monza - Milan",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.77,
+      "p": 0.5765,
+      "valor": 0.0204,
+      "importe": 5.68,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "1113cf12",
+      "clave": "I1|2027-01-03|Inter|Sassuolo",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "11:30",
+      "partido": "Inter - Sassuolo",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.25,
+      "p": 0.8171,
+      "valor": 0.0214,
+      "importe": 18.28,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "721db43b",
+      "clave": "I1|2027-01-03|Como|Lecce",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "14:00",
+      "partido": "Como - Lecce",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.29,
+      "p": 0.8,
+      "valor": 0.032,
+      "importe": 23.04,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "62e01510",
+      "clave": "I1|2027-01-03|Parma|Napoli",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "17:00",
+      "partido": "Parma - Napoli",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.44,
+      "p": 0.7312,
+      "valor": 0.0529,
+      "importe": 24.45,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "fbb95281",
+      "clave": "P1|2027-01-02|Sp Lisbon|Santa Clara",
+      "liga": "Portugal",
+      "fecha": "2027-01-02",
+      "hora": "20:30",
+      "partido": "Sp Lisbon - Santa Clara",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.36,
+      "p": 0.7549,
+      "valor": 0.0267,
+      "importe": 14.6,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "7b0fef5d",
+      "clave": "SP1|2027-01-02|Sociedad|Osasuna",
+      "liga": "LaLiga",
+      "fecha": "2027-01-02",
+      "hora": "17:30",
+      "partido": "Sociedad - Osasuna",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.67,
+      "p": 0.6114,
+      "valor": 0.021,
+      "importe": 6.08,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "a4b15447",
+      "clave": "SP1|2027-01-02|Espanol|Barcelona",
+      "liga": "LaLiga",
+      "fecha": "2027-01-02",
+      "hora": "20:00",
+      "partido": "Espanol - Barcelona",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.2,
+      "p": 0.8637,
+      "valor": 0.0365,
+      "importe": 35.0,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "02b05161",
+      "clave": "SP1|2027-01-03|Santander|Ath Bilbao",
+      "liga": "LaLiga",
+      "fecha": "2027-01-03",
+      "hora": "17:30",
+      "partido": "Santander - Ath Bilbao",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.73,
+      "p": 0.5944,
+      "valor": 0.0283,
+      "importe": 7.09,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "6bbb766e",
+      "clave": "SP2|2027-01-02|Granada|Almeria",
+      "liga": "LaLiga Hypermotion",
+      "fecha": "2027-01-02",
+      "hora": "20:00",
+      "partido": "Granada - Almeria",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.3,
+      "p": 0.3129,
+      "valor": 0.0327,
+      "importe": 2.58,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 345.77
@@ -3118,10 +3622,10 @@
      "cuota_max": 6.0
     },
     "inicial": 1000.0,
-    "saldo": 936.62,
-    "apostado": 179.94,
+    "saldo": 837.53,
+    "apostado": 279.03,
     "ganado": 116.56,
-    "n": 12,
+    "n": 17,
     "resueltas": 12,
     "aciertos": 5,
     "activa": true,
@@ -3336,6 +3840,86 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "5ff37aa6",
+      "clave": "EC|2027-01-02|Boston Utd|Eastleigh",
+      "liga": "Conference",
+      "fecha": "2027-01-02",
+      "hora": "15:00",
+      "partido": "Boston Utd - Eastleigh",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.8,
+      "p": 0.2723,
+      "valor": 0.0349,
+      "importe": 2.92,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "65cc599d",
+      "clave": "I1|2027-01-03|Como|Lecce",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "14:00",
+      "partido": "Como - Lecce",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.29,
+      "p": 0.8,
+      "valor": 0.032,
+      "importe": 25.73,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "5636af73",
+      "clave": "I1|2027-01-03|Parma|Napoli",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "17:00",
+      "partido": "Parma - Napoli",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.44,
+      "p": 0.7312,
+      "valor": 0.0529,
+      "importe": 27.31,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "7102c4e4",
+      "clave": "SP1|2027-01-02|Espanol|Barcelona",
+      "liga": "LaLiga",
+      "fecha": "2027-01-02",
+      "hora": "20:00",
+      "partido": "Espanol - Barcelona",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.2,
+      "p": 0.8637,
+      "valor": 0.0365,
+      "importe": 40.15,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "86c11268",
+      "clave": "SP2|2027-01-02|Granada|Almeria",
+      "liga": "LaLiga Hypermotion",
+      "fecha": "2027-01-02",
+      "hora": "20:00",
+      "partido": "Granada - Almeria",
+      "sel": 1,
+      "signo": "X",
+      "cuota": 3.3,
+      "p": 0.3129,
+      "valor": 0.0327,
+      "importe": 2.98,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 179.94
@@ -3349,10 +3933,10 @@
      "cuota_max": 8.0
     },
     "inicial": 1000.0,
-    "saldo": 956.54,
-    "apostado": 73.82,
+    "saldo": 927.77,
+    "apostado": 102.59,
     "ganado": 30.36,
-    "n": 3,
+    "n": 4,
     "resueltas": 3,
     "aciertos": 1,
     "activa": true,
@@ -3414,6 +3998,22 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "68d0d319",
+      "clave": "I1|2027-01-03|Parma|Napoli",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "17:00",
+      "partido": "Parma - Napoli",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.44,
+      "p": 0.7312,
+      "valor": 0.0529,
+      "importe": 28.77,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 73.82
@@ -3452,10 +4052,10 @@
      "cuota_max": 3.0
     },
     "inicial": 1000.0,
-    "saldo": 974.58,
-    "apostado": 70.34,
+    "saldo": 934.89,
+    "apostado": 110.03,
     "ganado": 44.92,
-    "n": 9,
+    "n": 12,
     "resueltas": 9,
     "aciertos": 4,
     "activa": true,
@@ -3619,6 +4219,54 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "69751562",
+      "clave": "I1|2027-01-03|Como|Lecce",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "14:00",
+      "partido": "Como - Lecce",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.29,
+      "p": 0.8,
+      "valor": 0.032,
+      "importe": 10.74,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "107459c1",
+      "clave": "I1|2027-01-03|Parma|Napoli",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "17:00",
+      "partido": "Parma - Napoli",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.44,
+      "p": 0.7312,
+      "valor": 0.0529,
+      "importe": 11.59,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "f5ebde21",
+      "clave": "SP1|2027-01-02|Espanol|Barcelona",
+      "liga": "LaLiga",
+      "fecha": "2027-01-02",
+      "hora": "20:00",
+      "partido": "Espanol - Barcelona",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.2,
+      "p": 0.8637,
+      "valor": 0.0365,
+      "importe": 17.36,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 70.34
@@ -3754,10 +4402,10 @@
      "cuota_max": 2.2
     },
     "inicial": 1000.0,
-    "saldo": 952.94,
-    "apostado": 207.28,
+    "saldo": 829.3,
+    "apostado": 330.92,
     "ganado": 160.22,
-    "n": 21,
+    "n": 33,
     "resueltas": 21,
     "aciertos": 12,
     "activa": true,
@@ -4125,13 +4773,449 @@
       "estado": "perdida",
       "premio": 0.0,
       "resultado": "0-1"
+     },
+     {
+      "id": "c4f250a5",
+      "clave": "E1|2027-01-01|Middlesbrough|Preston",
+      "liga": "Championship",
+      "fecha": "2027-01-01",
+      "hora": "15:00",
+      "partido": "Middlesbrough - Preston",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.31,
+      "p": 0.7825,
+      "valor": 0.0251,
+      "importe": 11.56,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "110c343a",
+      "clave": "F1|2027-01-03|Paris FC|Le Havre",
+      "liga": "Ligue 1",
+      "fecha": "2027-01-03",
+      "hora": "16:15",
+      "partido": "Paris FC - Le Havre",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.36,
+      "p": 0.7543,
+      "valor": 0.0258,
+      "importe": 10.13,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "54da82dd",
+      "clave": "F1|2027-01-03|Lens|Paris SG",
+      "liga": "Ligue 1",
+      "fecha": "2027-01-03",
+      "hora": "19:45",
+      "partido": "Lens - Paris SG",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.61,
+      "p": 0.6377,
+      "valor": 0.0267,
+      "importe": 6.11,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "8d0bb4bf",
+      "clave": "I1|2027-01-02|Roma|Frosinone",
+      "liga": "Serie A",
+      "fecha": "2027-01-02",
+      "hora": "17:00",
+      "partido": "Roma - Frosinone",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.48,
+      "p": 0.6932,
+      "valor": 0.0259,
+      "importe": 7.5,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "7f9c8f38",
+      "clave": "I1|2027-01-02|Monza|Milan",
+      "liga": "Serie A",
+      "fecha": "2027-01-02",
+      "hora": "19:45",
+      "partido": "Monza - Milan",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.77,
+      "p": 0.5765,
+      "valor": 0.0204,
+      "importe": 3.64,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "0ff2290b",
+      "clave": "I1|2027-01-03|Inter|Sassuolo",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "11:30",
+      "partido": "Inter - Sassuolo",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.25,
+      "p": 0.8171,
+      "valor": 0.0214,
+      "importe": 11.73,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "bfb812e2",
+      "clave": "I1|2027-01-03|Como|Lecce",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "14:00",
+      "partido": "Como - Lecce",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.29,
+      "p": 0.8,
+      "valor": 0.032,
+      "importe": 14.92,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "4c7d050d",
+      "clave": "I1|2027-01-03|Parma|Napoli",
+      "liga": "Serie A",
+      "fecha": "2027-01-03",
+      "hora": "17:00",
+      "partido": "Parma - Napoli",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.44,
+      "p": 0.7312,
+      "valor": 0.0529,
+      "importe": 16.01,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "4e987879",
+      "clave": "P1|2027-01-02|Sp Lisbon|Santa Clara",
+      "liga": "Portugal",
+      "fecha": "2027-01-02",
+      "hora": "20:30",
+      "partido": "Sp Lisbon - Santa Clara",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.36,
+      "p": 0.7549,
+      "valor": 0.0267,
+      "importe": 9.68,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "f710f48a",
+      "clave": "SP1|2027-01-02|Sociedad|Osasuna",
+      "liga": "LaLiga",
+      "fecha": "2027-01-02",
+      "hora": "17:30",
+      "partido": "Sociedad - Osasuna",
+      "sel": 0,
+      "signo": "1",
+      "cuota": 1.67,
+      "p": 0.6114,
+      "valor": 0.021,
+      "importe": 4.06,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "c5af711c",
+      "clave": "SP1|2027-01-02|Espanol|Barcelona",
+      "liga": "LaLiga",
+      "fecha": "2027-01-02",
+      "hora": "20:00",
+      "partido": "Espanol - Barcelona",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.2,
+      "p": 0.8637,
+      "valor": 0.0365,
+      "importe": 23.46,
+      "estado": "pendiente",
+      "premio": 0.0
+     },
+     {
+      "id": "2544b258",
+      "clave": "SP1|2027-01-03|Santander|Ath Bilbao",
+      "liga": "LaLiga",
+      "fecha": "2027-01-03",
+      "hora": "17:30",
+      "partido": "Santander - Ath Bilbao",
+      "sel": 2,
+      "signo": "2",
+      "cuota": 1.73,
+      "p": 0.5944,
+      "valor": 0.0283,
+      "importe": 4.84,
+      "estado": "pendiente",
+      "premio": 0.0
      }
     ],
     "apostado_res": 207.28
    }
   ],
   "retiradas": [],
-  "quinielas": [],
+  "quinielas": [
+   {
+    "id": "1fe36cda",
+    "creada": "2027-01-01",
+    "hasta": "2027-01-04",
+    "estado": "pendiente",
+    "partidos": [
+     {
+      "clave": "SP1|2027-01-02|Vallecano|Ath Madrid",
+      "partido": "Vallecano - Ath Madrid",
+      "fecha": "2027-01-02",
+      "p": [
+       0.167,
+       0.234,
+       0.599
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-02|Levante|Valencia",
+      "partido": "Levante - Valencia",
+      "fecha": "2027-01-02",
+      "p": [
+       0.354,
+       0.299,
+       0.347
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-02|Sociedad|Osasuna",
+      "partido": "Sociedad - Osasuna",
+      "fecha": "2027-01-02",
+      "p": [
+       0.611,
+       0.223,
+       0.165
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-02|Espanol|Barcelona",
+      "partido": "Espanol - Barcelona",
+      "fecha": "2027-01-02",
+      "p": [
+       0.046,
+       0.09,
+       0.864
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-03|Villarreal|Sevilla",
+      "partido": "Villarreal - Sevilla",
+      "fecha": "2027-01-03",
+      "p": [
+       0.505,
+       0.252,
+       0.243
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-03|Real Madrid|Getafe",
+      "partido": "Real Madrid - Getafe",
+      "fecha": "2027-01-03",
+      "p": [
+       0.914,
+       0.058,
+       0.027
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-03|Malaga|Elche",
+      "partido": "Malaga - Elche",
+      "fecha": "2027-01-03",
+      "p": [
+       0.383,
+       0.277,
+       0.34
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-03|Santander|Ath Bilbao",
+      "partido": "Santander - Ath Bilbao",
+      "fecha": "2027-01-03",
+      "p": [
+       0.189,
+       0.217,
+       0.594
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-03|Celta|La Coruna",
+      "partido": "Celta - La Coruna",
+      "fecha": "2027-01-03",
+      "p": [
+       0.509,
+       0.277,
+       0.214
+      ]
+     },
+     {
+      "clave": "SP1|2027-01-04|Betis|Alaves",
+      "partido": "Betis - Alaves",
+      "fecha": "2027-01-04",
+      "p": [
+       0.594,
+       0.23,
+       0.176
+      ]
+     },
+     {
+      "clave": "SP2|2027-01-02|Eibar|Sociedad B",
+      "partido": "Eibar - Sociedad B",
+      "fecha": "2027-01-02",
+      "p": [
+       0.553,
+       0.25,
+       0.198
+      ]
+     },
+     {
+      "clave": "SP2|2027-01-02|Girona|Sabadell",
+      "partido": "Girona - Sabadell",
+      "fecha": "2027-01-02",
+      "p": [
+       0.512,
+       0.274,
+       0.213
+      ]
+     },
+     {
+      "clave": "SP2|2027-01-02|Valladolid|Burgos",
+      "partido": "Valladolid - Burgos",
+      "fecha": "2027-01-02",
+      "p": [
+       0.531,
+       0.271,
+       0.198
+      ]
+     },
+     {
+      "clave": "SP2|2027-01-02|Granada|Almeria",
+      "partido": "Granada - Almeria",
+      "fecha": "2027-01-02",
+      "p": [
+       0.347,
+       0.313,
+       0.341
+      ]
+     }
+    ],
+    "boletos": {
+     "La app (8 apuestas)": [
+      [
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "Favoritos (1 apuesta)": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "p14": 0.0010595138042545171,
+    "aciertos": {}
+   }
+  ],
   "ultima_evolucion": "2026-12-27"
  },
  "nacional": [
@@ -4171,8 +5255,9 @@
      "sorteo": "SORTEO DEL JUEVES",
      "numero": "60890",
      "importe": 3.0,
-     "estado": "pendiente",
-     "premio": 0.0
+     "estado": "resuelta",
+     "premio": 0.0,
+     "detalle": []
     }
    ]
   },
@@ -4210,8 +5295,9 @@
      "sorteo": "SORTEO DEL JUEVES",
      "numero": "52494",
      "importe": 3.0,
-     "estado": "pendiente",
-     "premio": 0.0
+     "estado": "resuelta",
+     "premio": 0.0,
+     "detalle": []
     }
    ]
   }
