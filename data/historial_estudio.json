@@ -98,12 +98,12 @@
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    5,
+    9,
     12,
-    14,
-    27,
-    34,
-    47
+    15,
+    17,
+    37,
+    40
    ],
    "calientes50": [
     2,
@@ -154,12 +154,12 @@
     34
    ],
    "equilibrada": [
-    5,
-    7,
-    27,
-    28,
-    30,
-    46
+    1,
+    17,
+    20,
+    21,
+    32,
+    48
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
@@ -264,12 +264,12 @@
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    10,
-    15,
-    16,
-    24,
+    2,
+    9,
+    22,
     34,
-    36
+    37,
+    46
    ],
    "calientes50": [
     4,
@@ -320,12 +320,12 @@
     41
    ],
    "equilibrada": [
-    9,
-    10,
-    18,
-    19,
-    28,
-    44
+    3,
+    8,
+    30,
+    32,
+    43,
+    45
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
@@ -430,11 +430,11 @@
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    1,
-    15,
-    21,
-    41,
-    47
+    16,
+    27,
+    38,
+    45,
+    46
    ],
    "calientes50": [
     7,
@@ -479,11 +479,11 @@
     44
    ],
    "equilibrada": [
-    4,
-    11,
-    14,
-    39,
-    50
+    1,
+    12,
+    16,
+    35,
+    48
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
@@ -588,10 +588,10 @@
   "mejora_real": false,
   "combinaciones": {
    "azar": [
-    20,
-    30,
-    35,
-    47,
+    2,
+    5,
+    17,
+    37,
     50
    ],
    "calientes50": [
@@ -637,15 +637,15 @@
     53
    ],
    "equilibrada": [
-    2,
-    21,
-    28,
-    42,
-    45
+    1,
+    20,
+    31,
+    32,
+    35
    ]
   },
   "conclusion": "Ningún método acierta más que el azar de forma clara: las diferencias son suerte.",
   "completo": true
  },
- "actualizado": "2027-01-01T04:16+01:00"
+ "actualizado": "2027-01-01T18:19+01:00"
 }
