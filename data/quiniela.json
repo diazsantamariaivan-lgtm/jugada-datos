@@ -1,5 +1,570 @@
 {
- "actualizado": "2027-01-02T03:56+01:00",
+ "actualizado": "2027-01-02T17:12+01:00",
+ "quiniela": {
+  "jornada": "33",
+  "temporada": "2026-2027",
+  "fecha": "2027-01-03",
+  "bote": "1100000",
+  "partidos": [
+   {
+    "pos": 1,
+    "local": "Rayo Vallecano",
+    "visitante": "At. Madrid",
+    "fecha": "2027-01-02 14:00",
+    "p": [
+     0.1671,
+     0.2342,
+     0.5988
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.1,
+     1.87
+    ],
+    "resultado": "2",
+    "marcador": "1 - 2",
+    "signo": "2",
+    "prob": 0.5988
+   },
+   {
+    "pos": 2,
+    "local": "Levante",
+    "visitante": "Valencia",
+    "fecha": "2027-01-02 16:15",
+    "p": [
+     0.3541,
+     0.2989,
+     0.347
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.36,
+     1.22
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.3541
+   },
+   {
+    "pos": 3,
+    "local": "Real Sociedad",
+    "visitante": "Osasuna",
+    "fecha": "2027-01-02 18:30",
+    "p": [
+     0.6114,
+     0.2233,
+     0.1653
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     2.12,
+     1.24
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.6114
+   },
+   {
+    "pos": 4,
+    "local": "Villarreal",
+    "visitante": "Sevilla",
+    "fecha": "2027-01-03 14:00",
+    "p": [
+     0.5053,
+     0.2519,
+     0.2428
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.99,
+     1.18
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.5053
+   },
+   {
+    "pos": 5,
+    "local": "Real Madrid",
+    "visitante": "Getafe",
+    "fecha": "2027-01-03 16:15",
+    "p": [
+     0.9144,
+     0.0582,
+     0.0274
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     2.2,
+     0.32
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.9144
+   },
+   {
+    "pos": 6,
+    "local": "Málaga",
+    "visitante": "Elche",
+    "fecha": "2027-01-03 18:30",
+    "p": [
+     0.3825,
+     0.2771,
+     0.3404
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.1,
+     1.76
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.3825
+   },
+   {
+    "pos": 7,
+    "local": "Racing Santander",
+    "visitante": "Athletic Club",
+    "fecha": "2027-01-03 18:30",
+    "p": [
+     0.1891,
+     0.2165,
+     0.5944
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.46,
+     2.11
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "2",
+    "prob": 0.5944
+   },
+   {
+    "pos": 8,
+    "local": "Celta",
+    "visitante": "Deportivo",
+    "fecha": "2027-01-03 21:00",
+    "p": [
+     0.5091,
+     0.2765,
+     0.2144
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.29,
+     0.85
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.5091
+   },
+   {
+    "pos": 9,
+    "local": "Betis",
+    "visitante": "Alavés",
+    "fecha": "2027-01-04 21:00",
+    "p": [
+     0.5941,
+     0.2298,
+     0.1761
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     1.86,
+     1.27
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.5941
+   },
+   {
+    "pos": 10,
+    "local": "Girona",
+    "visitante": "Sabadell",
+    "fecha": "2027-01-02 16:15",
+    "p": [
+     0.5122,
+     0.2743,
+     0.2135
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.29,
+     0.62
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.5122
+   },
+   {
+    "pos": 11,
+    "local": "R. Valladolid",
+    "visitante": "Burgos",
+    "fecha": "2027-01-02 18:30",
+    "p": [
+     0.5312,
+     0.2711,
+     0.1977
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.27,
+     1.17
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.5312
+   },
+   {
+    "pos": 12,
+    "local": "Granada",
+    "visitante": "Almería",
+    "fecha": "2027-01-02 21:00",
+    "p": [
+     0.3465,
+     0.3129,
+     0.3405
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.43,
+     1.35
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.3465
+   },
+   {
+    "pos": 13,
+    "local": "Las Palmas",
+    "visitante": "Tenerife",
+    "fecha": "2027-01-03 18:30",
+    "p": [
+     0.4542,
+     0.2965,
+     0.2493
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     1.58,
+     0.95
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "1",
+    "prob": 0.4542
+   },
+   {
+    "pos": 14,
+    "local": "R. Oviedo",
+    "visitante": "Castellón",
+    "fecha": "2027-01-03 18:30",
+    "p": [
+     0.229,
+     0.2744,
+     0.4966
+    ],
+    "con_datos": true,
+    "liga": "LaLiga Hypermotion",
+    "goles": [
+     0.74,
+     1.55
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "2",
+    "prob": 0.4966
+   },
+   {
+    "pos": 15,
+    "local": "Espanyol",
+    "visitante": "Barcelona",
+    "fecha": "2027-01-02 21:00",
+    "p": [
+     0.046,
+     0.0902,
+     0.8637
+    ],
+    "con_datos": true,
+    "liga": "LaLiga",
+    "goles": [
+     0.83,
+     2.41
+    ],
+    "resultado": null,
+    "marcador": null,
+    "signo": "2",
+    "prob": 0.8637
+   }
+  ],
+  "sin_datos": 0,
+  "columna": "21111121111112",
+  "p14_columna": 8.758833739826605e-05,
+  "boletos": {
+   "2": {
+    "apuestas": 2,
+    "coste": 1.5,
+    "marcas": [
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "12",
+     "1",
+     "2"
+    ],
+    "p14": 0.0001736599936294626
+   },
+   "8": {
+    "apuestas": 6,
+    "coste": 4.5,
+    "marcas": [
+     "2",
+     "12",
+     "1",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X2",
+     "1",
+     "2"
+    ],
+    "p14": 0.000500441886338997
+   },
+   "16": {
+    "apuestas": 12,
+    "coste": 9.0,
+    "marcas": [
+     "2",
+     "12",
+     "1",
+     "1",
+     "1",
+     "12",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X2",
+     "1",
+     "2"
+    ],
+    "p14": 0.0009458024565606819
+   },
+   "32": {
+    "apuestas": 27,
+    "coste": 20.25,
+    "marcas": [
+     "2",
+     "1X2",
+     "1",
+     "1",
+     "1",
+     "1X2",
+     "2",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1X2",
+     "1",
+     "2"
+    ],
+    "p14": 0.0018661315088949748
+   }
+  },
+  "pleno15": [
+   {
+    "r": "0-M",
+    "p": 0.1888
+   },
+   {
+    "r": "1-M",
+    "p": 0.1567
+   },
+   {
+    "r": "0-2",
+    "p": 0.1137
+   }
+  ]
+ },
+ "quinigol": {
+  "jornada": "35",
+  "fecha": "2027-01-03",
+  "bote": "40000",
+  "partidos": [
+   {
+    "pos": 1,
+    "local": "Rayo Vallecano",
+    "visitante": "At. Madrid",
+    "fecha": "2027-01-02 14:00",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "1-1",
+      "p": 0.1055
+     },
+     {
+      "r": "1-M",
+      "p": 0.1055
+     },
+     {
+      "r": "1-2",
+      "p": 0.0987
+     }
+    ],
+    "resultado": "1-2"
+   },
+   {
+    "pos": 2,
+    "local": "Espanyol",
+    "visitante": "Barcelona",
+    "fecha": "2027-01-02 21:00",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "0-M",
+      "p": 0.1888
+     },
+     {
+      "r": "1-M",
+      "p": 0.1567
+     },
+     {
+      "r": "0-2",
+      "p": 0.1137
+     }
+    ],
+    "resultado": null
+   },
+   {
+    "pos": 3,
+    "local": "Villarreal",
+    "visitante": "Sevilla",
+    "fecha": "2027-01-03 14:00",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "M-1",
+      "p": 0.1163
+     },
+     {
+      "r": "1-1",
+      "p": 0.0986
+     },
+     {
+      "r": "M-0",
+      "p": 0.0985
+     }
+    ],
+    "resultado": null
+   },
+   {
+    "pos": 4,
+    "local": "Real Madrid",
+    "visitante": "Getafe",
+    "fecha": "2027-01-03 16:15",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "M-0",
+      "p": 0.274
+     },
+     {
+      "r": "2-0",
+      "p": 0.1947
+     },
+     {
+      "r": "1-0",
+      "p": 0.177
+     }
+    ],
+    "resultado": null
+   },
+   {
+    "pos": 5,
+    "local": "Racing Santander",
+    "visitante": "Athletic Club",
+    "fecha": "2027-01-03 18:30",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "1-M",
+      "p": 0.1197
+     },
+     {
+      "r": "1-2",
+      "p": 0.0915
+     },
+     {
+      "r": "2-M",
+      "p": 0.0874
+     }
+    ],
+    "resultado": null
+   },
+   {
+    "pos": 6,
+    "local": "Celta",
+    "visitante": "Deportivo",
+    "fecha": "2027-01-03 21:00",
+    "con_datos": true,
+    "marcadores": [
+     {
+      "r": "1-0",
+      "p": 0.1518
+     },
+     {
+      "r": "1-1",
+      "p": 0.129
+     },
+     {
+      "r": "0-0",
+      "p": 0.1177
+     }
+    ],
+    "resultado": null
+   }
+  ]
+ },
  "resultados": {
   "32": {
    "jornada": "32",
